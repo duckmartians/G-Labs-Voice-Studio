@@ -93,7 +93,7 @@
 ## Возможности
 
 <p align="center">
-  <img alt="Интерфейс G-Labs Voice Studio" width="900" src="docs/screenshots/en/voicechange.webp" />
+  <img alt="Интерфейс G-Labs Voice Studio" width="900" src="docs/screenshots/en/cover.webp" />
 </p>
 
 - **Работает на вашем компьютере** - после загрузки моделей генерация голоса и расшифровка выполняются локально (NVIDIA GPU, Apple Metal или CPU); ваше аудио и текст не отправляются на сервер. Только вкладка перевода отправляет текст субтитров выбранному вами ИИ-провайдеру.

@@ -1,4 +1,4 @@
-<h1 align="center">G-Labs Voice Studio</h1>
+<h1 align="center">G-Labs Voice Studio: آپ کے کمپیوٹر پر AI آواز کلوننگ اور متن سے آواز</h1>
 
 <p align="center"><b>آپ کے اپنے کمپیوٹر پر چلنے والی AI آواز کی ڈیسک ٹاپ ایپ - چند سیکنڈ کی آڈیو سے آواز کلون کریں، کئی زبانوں میں متن پڑھوائیں، کئی آوازوں والے مکالمے بنائیں، آڈیو/ویڈیو سے سب ٹائٹل نکالیں اور AI سے سب ٹائٹل کا ترجمہ کریں۔</b></p>
 
@@ -16,21 +16,22 @@
 
 <p align="center">
   <a href="https://glab.duckmartians.info/download/voice/win"><img alt="Windows کے لیے ڈاؤن لوڈ کریں" src="https://img.shields.io/badge/Download-Windows-0078D6?style=for-the-badge&logo=data:image/svg%2bxml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0iI2ZmZiI%2BPHBhdGggZD0iTTAgMGgxMS40djExLjRIMHpNMTIuNiAwSDI0djExLjRIMTIuNnpNMCAxMi42aDExLjRWMjRIMHpNMTIuNiAxMi42SDI0VjI0SDEyLjZ6Ii8%2BPC9zdmc%2B&logoColor=white"></a>&nbsp;
-  <a href="https://apps.microsoft.com/detail/XPFMB54DHFL7QS"><img alt="Microsoft Store" src="https://img.shields.io/badge/Download-Microsoft%20Store-0067B8?style=for-the-badge&logo=data:image/svg%2bxml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0iI2ZmZiI%2BPHBhdGggZD0iTTAgMGgxMS40djExLjRIMHpNMTIuNiAwSDI0djExLjRIMTIuNnpNMCAxMi42aDExLjRWMjRIMHpNMTIuNiAxMi42SDI0VjI0SDEyLjZ6Ii8%2BPC9zdmc%2B&logoColor=white"></a><br>
-  <a href="https://glab.duckmartians.info/download/voice/mac-arm64"><img alt="macOS (Apple Silicon) کے لیے ڈاؤن لوڈ کریں" src="https://img.shields.io/badge/Download-macOS%20Apple%20Silicon-000000?style=for-the-badge&logo=apple&logoColor=white"></a><br>
-  <a href="https://www.youtube.com/watch?v=QRePw0wIGKI"><img alt="YouTube پر ٹیوٹوریل ویڈیو" src="https://img.shields.io/badge/YouTube-%D9%B9%DB%8C%D9%88%D9%B9%D9%88%D8%B1%DB%8C%D9%84%20%D9%88%DB%8C%DA%88%DB%8C%D9%88-FF0000?style=for-the-badge&logo=youtube&logoColor=white"></a>
-  <a href="https://duckspace.net/en/voice-studio/"><img alt="duckspace.net" src="https://img.shields.io/badge/Website-duckspace.net-E8590C?style=for-the-badge"></a>
+  <a href="https://apps.microsoft.com/detail/XPFMB54DHFL7QS"><img alt="Microsoft Store" src="https://img.shields.io/badge/Download-Microsoft%20Store-0067B8?style=for-the-badge&logo=data:image/svg%2bxml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0iI2ZmZiI%2BPHBhdGggZD0iTTAgMGgxMS40djExLjRIMHpNMTIuNiAwSDI0djExLjRIMTIuNnpNMCAxMi42aDExLjRWMjRIMHpNMTIuNiAxMi42SDI0VjI0SDEyLjZ6Ii8%2BPC9zdmc%2B&logoColor=white"></a>
+  <a href="https://glab.duckmartians.info/download/voice/mac-arm64"><img alt="macOS (Apple Silicon) کے لیے ڈاؤن لوڈ کریں" src="https://img.shields.io/badge/Download-macOS%20Apple%20Silicon-000000?style=for-the-badge&logo=apple&logoColor=white"></a>
+  <a href="https://duckspace.net/en/voice-studio/"><img alt="ویب سائٹ" src="https://img.shields.io/badge/%D9%88%DB%8C%D8%A8%20%D8%B3%D8%A7%D8%A6%D9%B9-duckspace.net-E8590C?style=for-the-badge"></a>
 </p>
 
 <p align="center"><a href="https://duckspace.net/en/voice-studio/"><img alt="G-Labs Voice Studio - Local AI voice cloning and text to speech" src="docs/screenshots/en/cover.webp" width="860"></a></p>
 
-<p align="center"><b><a href="https://duckspace.net/en/voice-studio/">duckspace.net/en/voice-studio</a></b></p>
+آپ کے کمپیوٹر پر چلنے والی AI آواز کی ایپ: 5-10 سیکنڈ کے نمونے سے آواز کلون کریں، کئی زبانوں میں متن پڑھوائیں، کئی آوازوں والے مکالمے بنائیں، سب ٹائٹل نکالیں اور ان کا ترجمہ کریں، AI ایجنٹس کے لیے MCP &amp; REST API۔
+
+**مکمل گائیڈ، اسکرین شاٹس اور ویڈیوز: [duckspace.net/en/voice-studio](https://duckspace.net/en/voice-studio/)**
 
 ---
 
-## انسٹال کریں
+## شروع کریں
 
-### مرحلہ 1 - اپنے کمپیوٹر کے لیے درست بلڈ منتخب کریں
+### ڈاؤن لوڈ
 
 تازہ ترین ورژن [duckspace.net](https://duckspace.net/en/voice-studio/) سے یا نیچے دیے گئے لنکس سے ڈاؤن لوڈ کریں:
 
@@ -41,7 +42,7 @@
 
 > **Intel Mac سپورٹ نہیں ہوتے** - صرف Apple Silicon بلڈ موجود ہے۔ معلوم نہیں آپ کے Mac میں کون سی چپ ہے؟  مینو → **About This Mac**: **Chip** والی سطر میں "Apple M…" ہو تو چلے گا؛ **Processor** والی سطر میں "Intel…" ہو تو نہیں۔
 
-### مرحلہ 2 - انسٹال کریں
+### انسٹال کریں
 
 <details open>
 <summary><b>🪟 Windows پر</b></summary>
@@ -73,22 +74,7 @@
 
 > 🔄 **اپ ڈیٹس:** ورژن 2.0.7 سے ایپ نئے ورژن پس منظر میں ڈاؤن لوڈ کرتی ہے اور تیار ہونے پر بتاتی ہے۔ **بند کریں اور نیا ورژن کھولیں** پر کلک کریں: Windows پر ایپ خود بند ہو کر اپ ڈیٹ ہوتی ہے اور دوبارہ کھلتی ہے؛ macOS پر نئی `.dmg` کھلتی ہے اور آپ پرانی کی جگہ رکھنے کے لیے ایپ کو Applications میں گھسیٹتے ہیں۔ Microsoft Store والا ورژن Store اپ ڈیٹ کرتا ہے۔
 
-### مرحلہ 3 - سائن اِن کریں اور پلان منتخب کریں
-
-ایپ آپ کا لائسنس چیک کر سکے، اس کے لیے **Google سے سائن اِن کرنا ضروری ہے** (**ترتیبات** → **اکاؤنٹ اور پلان** → **Google سے لاگ ان**)۔ ایک اکاؤنٹ **ایک وقت میں ایک ہی کمپیوٹر** پر چلتا ہے - کسی دوسرے ڈیوائس پر سائن اِن کرنے سے پرانے ڈیوائس کا سیشن ختم ہو جاتا ہے۔
-
-| پلان | شامل |
-|---|---|
-| **ٹرائل** (مفت) | ہر جنریشن میں محدود قطاریں (ڈیفالٹ 1) - خریدنے سے پہلے یہ دیکھنے کے لیے کافی کہ آپ کا کمپیوٹر ٹھیک چلتا ہے |
-| **پیڈ پلان** | لامحدود قطاریں، **رینڈر قطار**، **ترجمہ** صفحہ، **MCP & REST API** |
-
-- قیمتیں ایپ کے اندر دکھائی دیتی ہیں اور ادائیگی بھی وہیں ہوتی ہے: **ترتیبات** → **اکاؤنٹ اور پلان** → **پلان خریدیں**۔ پلان مدت کے حساب سے ہیں، خود بخود تجدید نہیں ہوتے، اور اسی Google اکاؤنٹ پر فعال ہوتے ہیں جس سے آپ سائن اِن کرتے ہیں۔
-- پیڈ پلان صرف Voice Studio کا ہے اور G-Labs Studio کے Plus/Max سے **الگ** ہے۔
-- ادائیگی کے بعد پہلے **24 گھنٹوں** کے اندر رقم کی واپسی ممکن ہے - دیکھیں [ریفنڈ پالیسی](https://duckspace.net/refunds.html#en)۔ پہلے مفت ٹرائل چلا کر یقین کر لیں کہ آپ کا کمپیوٹر اسے آسانی سے چلا لیتا ہے۔
-
----
-
-## پہلی بار چلانا
+### ابتدائی مراحل
 
 1. **ایپ کھولیں اور خوش آمدید اسکرین پر انٹرفیس کی زبان منتخب کریں** (بعد میں ترتیبات میں بدل سکتے ہیں)۔
 2. **Google سے سائن اِن کریں** - **ترتیبات** → **اکاؤنٹ اور پلان** → **Google سے لاگ ان**۔
@@ -96,13 +82,11 @@
 4. **متن پڑھیں ٹیب کھولیں**، **پڑھنے کی زبان** منتخب کریں اور لائبریری سے ایک آواز چنیں (30 بلٹ اِن آوازیں)۔
 5. متن پیسٹ کریں → **جدول میں شامل کریں** → **بنائیں**۔ ہر قطار سنیں، پھر فائل محفوظ کرنے کے لیے **ایکسپورٹ** پر کلک کریں (ڈیفالٹ طور پر `.srt` سب ٹائٹل کے ساتھ)۔
 
+[ویڈیو ٹیوٹوریل دیکھیں](https://www.youtube.com/watch?v=QRePw0wIGKI)
+
 ---
 
 ## خصوصیات
-
-<p align="center">
-  <img alt="G-Labs Voice Studio انٹرفیس" width="900" src="docs/screenshots/en/cover.webp" />
-</p>
 
 - **آپ کے کمپیوٹر پر چلتی ہے** - ماڈل ڈاؤن لوڈ ہونے کے بعد آواز بنانا اور ٹرانسکرپشن مقامی طور پر چلتے ہیں (NVIDIA GPU، Apple Metal یا CPU)؛ آپ کی آڈیو اور متن کسی سرور پر نہیں بھیجے جاتے۔ صرف ترجمے والا ٹیب سب ٹائٹل کا متن آپ کے منتخب AI فراہم کنندہ کو بھیجتا ہے۔
 - **آواز کلوننگ** - 5-10 سیکنڈ کے نمونے سے کوئی بھی متن بالکل اسی آواز میں پڑھوائیں۔
@@ -120,15 +104,11 @@
 - **ہارڈ ویئر سنبھالتی ہے** - غیر موافق گرافکس کارڈ ہونے پر واضح اطلاع کے ساتھ CPU پر منتقل ہو جاتی ہے؛ فارغ رہنے پر GPU میموری خود بخود خالی ہو جاتی ہے۔
 - **9 انٹرفیس زبانیں** - Tiếng Việt، English، Português، Türkçe، 简体中文، हिन्दी، বাংলা، اردو، Русский۔ ایپ آپ کے سسٹم کی لائٹ یا ڈارک تھیم کے مطابق چلتی ہے۔
 
----
-
-## صفحات
-
 صفحات بائیں سائیڈبار میں ہیں: متن پڑھیں، گروپ مکالمہ، آواز تبدیل کریں، سب ٹائٹل نکالیں، ترجمہ، آواز کلون، آواز لائبریری، ماڈل مینجمنٹ، MCP & REST API اور قطار؛ ترتیبات سب سے نیچے ہے۔ آواز والے صفحات ایک ہی ترتیب سے چلتے ہیں: ٹول بار میں **پڑھنے کی زبان** منتخب کریں → متن **اصل متن** میں پیسٹ کریں یا **.txt / .srt درآمد** کریں → **جدول میں شامل کریں** (ایپ آپ کے چنے ہوئے طریقے سے جملے تقسیم کرتی ہے، بطورِ طے شدہ **سمارٹ انضمام**) → **بنائیں** → سنیں اور الگ الگ سطریں درست کریں → **ایکسپورٹ**۔
 
 ### 🔊 آواز کلون
 
-![آواز کلون](docs/screenshots/en/clone.webp)
+<img alt="G-Labs Voice Studio: آواز کلون" src="docs/screenshots/en/clone.webp" width="760">
 
 نمونے کی آڈیو فائل لوڈ کرنے کے لیے **منتخب...** پر کلک کریں، پھر ویوفارم پر نمایاں باکس گھسیٹ کر 3-30 سیکنڈ کا حصہ چنیں (چھوڑنے پر کنارے خاموشی پر جم جاتے ہیں) یا **بہترین حصہ چنیں** دبائیں۔
 
@@ -139,7 +119,7 @@
 
 ### 🎛️ متن پڑھیں
 
-![متن پڑھیں](docs/screenshots/en/tts.webp)
+<img alt="G-Labs Voice Studio: متن پڑھیں" src="docs/screenshots/en/tts.webp" width="760">
 
 دائیں طرف **آواز** ٹیب میں لائبریری سے کوئی **محفوظ آواز** چنیں، یا *جنس، عمر اور سُر* سے نئی آواز بنانے کے لیے **بے ترتیب آواز** چنیں (انگریزی کا لہجہ **ترتیبات → عمومی سیٹنگ** میں ہے)۔ کسی ایک سطر کو دوبارہ بنانے پر وہی آواز رہتی ہے؛ پسند آنے والی آوازیں **محفوظ کریں** سے لائبریری میں رکھیں۔
 
@@ -147,7 +127,7 @@
 
 ### 💬 گروپ مکالمہ
 
-![گروپ مکالمہ](docs/screenshots/en/dialogue.webp)
+<img alt="G-Labs Voice Studio: گروپ مکالمہ" src="docs/screenshots/en/dialogue.webp" width="760">
 
 کئی کرداروں والا اسکرپٹ لکھیں - پوڈکاسٹ، آڈیو ڈرامہ اور انٹرویو کے لیے بہترین:
 
@@ -161,7 +141,7 @@
 
 ### 🔁 آواز تبدیل کریں
 
-![آواز تبدیل کریں](docs/screenshots/en/voicechange.webp)
+<img alt="G-Labs Voice Studio: آواز تبدیل کریں" src="docs/screenshots/en/voicechange.webp" width="760">
 
 ویڈیو یا آڈیو فائل لوڈ کر کے **بولی پہچانیں** دبائیں - یا سب ٹائٹل نکالیں / ترجمہ ٹیب سے **آواز تبدیل کریں میں بھیجیں** بٹن کے ذریعے سب ٹائٹل لائیں (اصل ویڈیو بھی ساتھ آتی ہے)۔ ہر سب ٹائٹل اپنے اصل وقت پر جڑی ایک سطر بن جاتا ہے؛ نئی آواز اور پڑھنے کی زبان چنیں، پھر **بنائیں** دبائیں - **سب ٹائٹل سے ملائیں** ہر سطر کو اس کے وقت کے خانے کے اندر رکھتا ہے۔
 
@@ -171,13 +151,13 @@
 
 ### 📝 سب ٹائٹل نکالیں
 
-![سب ٹائٹل نکالیں](docs/screenshots/en/asr.webp)
+<img alt="G-Labs Voice Studio: سب ٹائٹل نکالیں" src="docs/screenshots/en/asr.webp" width="760">
 
 آڈیو/ویڈیو فائل (MP3، WAV، M4A، FLAC، MP4، MOV…)، بولی جانے والی زبان اور ریکگنیشن ماڈل منتخب کریں (Tiny → Large v3، ہر ایک کے ساتھ درکار VRAM لکھا ہے) اور **ٹرانسکرائب کریں** پر کلک کریں۔ سب ٹائٹل کی قطاریں الفاظ کے ٹائم اسٹیمپ سے بنتی ہیں اور حقیقی وقفوں / جملے کے اختتام / حروف کی حد پر ٹوٹتی ہیں؛ **فی سطر زیادہ سے زیادہ**، **سب سے لمبی سطر** اور **وقفے پر توڑیں** بدلتے ہی ٹیبل فوراً اپ ڈیٹ ہو جاتا ہے، دوبارہ ٹرانسکرائب کرنے کی ضرورت نہیں۔ ٹیبل میں براہِ راست ترمیم کریں اور `.srt`، `.vtt` یا `.txt` ایکسپورٹ کریں۔
 
 ### 🌐 ترجمہ *(پیڈ پلان)*
 
-![ترجمہ](docs/screenshots/en/srt.webp)
+<img alt="G-Labs Voice Studio: ترجمہ" src="docs/screenshots/en/srt.webp" width="760">
 
 سب ٹائٹل کا کسی دوسری زبان میں ترجمہ کریں یا ہجے اور سطروں کی تقسیم درست کریں - **صرف متن بدلتا ہے؛ ٹائمنگ اور قطاروں کی تعداد وہی رہتی ہے**۔
 
@@ -190,13 +170,13 @@
 
 ### 🗂️ آواز لائبریری
 
-![آواز لائبریری](docs/screenshots/en/library.webp)
+<img alt="G-Labs Voice Studio: آواز لائبریری" src="docs/screenshots/en/library.webp" width="760">
 
 آپ کی تمام آوازیں ایک جگہ: نام / تفصیل / ٹیگ سے تلاش کریں، **سب / میری / بلٹ اِن / پسندیدہ** سے فلٹر کریں، پن کرنے کے لیے ⭐ پر کلک کریں۔ کوئی آواز چن کر اس کی تفصیل دیکھیں، اصل نمونہ سنیں (بلٹ اِن آوازوں کے لیے) یا کوئی سطر ٹائپ کر کے **بنائیں اور سنیں** دبائیں؛ **ٹیکسٹ ٹو اسپیچ میں استعمال** اسی آواز کو چن کر متن پڑھیں صفحے پر لے جاتا ہے۔ آوازوں کا بیک اپ لینے یا دوسرے کمپیوٹر پر لے جانے کے لیے `.vcp` فائلیں ایکسپورٹ / امپورٹ کریں۔
 
 ### 📚 ماڈل مینجمنٹ
 
-![ماڈل مینجمنٹ](docs/screenshots/en/model.webp)
+<img alt="G-Labs Voice Studio: ماڈل مینجمنٹ" src="docs/screenshots/en/model.webp" width="760">
 
 تین حصے: **AI ماڈل**، **سب ٹائٹل LLM** اور **ہارڈویئر** (GPU / CPU کا انتخاب، فارغ رہنے پر VRAM آزاد کرنا)۔ AI ماڈل کے تحت ہر ماڈل کی ایک قطار، سائز اور حالت کے ساتھ: AI آواز کا ماڈل اور ریکگنیشن سائز (Tiny، Base، Small، Turbo، Large v3)۔ صرف ضروری ماڈل ڈاؤن لوڈ کریں اور **ماڈل فولڈر** بدلیں (مثلاً C ڈرائیو بچانے کے لیے D ڈرائیو پر - پرانا ماڈل فولڈر کاپی کریں یا ایپ کو دوبارہ ڈاؤن لوڈ کرنے دیں)۔ ترجمے کے لیے **LLM** فراہم کنندہ اور **GPU میموری خالی کریں** ٹائمر بھی یہیں سیٹ ہوتے ہیں۔
 
@@ -204,9 +184,9 @@
 
 ایک اسکرپٹ جنریٹ کر کے ہاتھ سے ایکسپورٹ کرنے کے بجائے **قطار میں شامل کریں** پر کلک کریں - موجودہ اسکرپٹ + آواز + سیٹنگز **اپنے نام اور آؤٹ پٹ فولڈر** کے ساتھ ایک کام کے طور پر محفوظ ہو جاتی ہیں۔ **قطار چلائیں** کریں اور ایپ انہیں ایک ایک کر کے چلا کر فائلیں محفوظ کرتی ہے۔ ہر کام `X/N جملے` دکھاتا ہے، جس سے پتہ چلتا ہے کہ کس میں خرابی کی وجہ سے قطاریں رہ گئیں؛ **دوبارہ لوڈ کریں** کام کو درستی کے لیے اس کے ٹیب میں واپس لاتا ہے (ناکام قطاروں پر ❌)۔ ایپ بند کر کے دوبارہ کھولنے پر بھی قطار برقرار رہتی ہے۔
 
-### 🔗 MCP & REST API *(پیڈ پلان)*
+### 🔗 MCP &amp; REST API *(پیڈ پلان)*
 
-![MCP & REST API](docs/screenshots/en/webhook.webp)
+<img alt="G-Labs Voice Studio: MCP &amp; REST API" src="docs/screenshots/en/webhook.webp" width="760">
 
 صرف ایک جملہ پیسٹ کر کے AI ایجنٹس (Claude Code، Codex، Cursor، Claude Desktop...) کو **MCP** سے جوڑیں، یا REST API کال کریں۔
 
@@ -216,9 +196,7 @@
 
 مکمل حوالہ: [`docs/WEBHOOK_INTEGRATION.en.md`](docs/WEBHOOK_INTEGRATION.en.md)۔
 
----
-
-## مفید نکات
+### مفید نکات
 
 <details>
 <summary><b>آواز کی تکمیل - 6 پروسیسنگ موڈ</b></summary>
@@ -276,6 +254,36 @@
 ایپ کچھ دیر فارغ رہے (ڈیفالٹ 5 منٹ) تو کمپیوٹر ہلکا کرنے کے لیے AI ماڈل VRAM/RAM سے ہٹا دیا جاتا ہے؛ اگلی کارروائی پر دوبارہ لوڈ ہوتا ہے۔ وقت بدلیں یا بند کریں: **ماڈل مینجمنٹ → ہارڈویئر → GPU میموری خالی کریں**۔
 
 </details>
+
+---
+
+## پلان
+
+ایپ آپ کا لائسنس چیک کر سکے، اس کے لیے **Google سے سائن اِن کرنا ضروری ہے** (**ترتیبات** → **اکاؤنٹ اور پلان** → **Google سے لاگ ان**)۔ ایک اکاؤنٹ **ایک وقت میں ایک ہی کمپیوٹر** پر چلتا ہے - کسی دوسرے ڈیوائس پر سائن اِن کرنے سے پرانے ڈیوائس کا سیشن ختم ہو جاتا ہے۔
+
+| پلان | شامل |
+|---|---|
+| **ٹرائل** (مفت) | ہر جنریشن میں محدود قطاریں (ڈیفالٹ 1) - خریدنے سے پہلے یہ دیکھنے کے لیے کافی کہ آپ کا کمپیوٹر ٹھیک چلتا ہے |
+| **پیڈ پلان** | لامحدود قطاریں، **رینڈر قطار**، **ترجمہ** صفحہ، **MCP & REST API** |
+
+- قیمتیں ایپ کے اندر دکھائی دیتی ہیں اور ادائیگی بھی وہیں ہوتی ہے: **ترتیبات** → **اکاؤنٹ اور پلان** → **پلان خریدیں**۔ پلان مدت کے حساب سے ہیں، خود بخود تجدید نہیں ہوتے، اور اسی Google اکاؤنٹ پر فعال ہوتے ہیں جس سے آپ سائن اِن کرتے ہیں۔
+- پیڈ پلان صرف Voice Studio کا ہے اور G-Labs Studio کے Plus/Max سے **الگ** ہے۔
+- ادائیگی کے بعد پہلے **24 گھنٹوں** کے اندر رقم کی واپسی ممکن ہے - دیکھیں [ریفنڈ پالیسی](https://duckspace.net/refunds.html#en)۔ پہلے مفت ٹرائل چلا کر یقین کر لیں کہ آپ کا کمپیوٹر اسے آسانی سے چلا لیتا ہے۔
+
+---
+
+## ضروریات اور تفصیلات
+
+| | |
+|---|---|
+| **آپریٹنگ سسٹم** | Windows 10/11 64-bit · Apple Silicon پر macOS 12+ (Intel Mac سپورٹ نہیں ہوتے) |
+| **RAM اور ڈسک** | Windows پر کم از کم 8 GB RAM، Mac پر 16 GB · 16 GB یا زیادہ RAM اور SSD پر 20 GB خالی جگہ تجویز کی جاتی ہے |
+| **GPU** | Windows: CUDA والا NVIDIA کارڈ، RTX 2060 یا نیا (CUDA 12.8 والا ڈرائیور)؛ مستحکم چلنے کے لیے 12 GB VRAM والا RTX 3060 یا اس سے بہتر تجویز کیا جاتا ہے۔ Mac: Apple Silicon M1 یا نیا، 16 GB RAM کے ساتھ، Metal استعمال کرتے ہوئے۔ GTX 10 سیریز جیسے پرانے کارڈ CPU پر منتقل ہو جاتے ہیں - تقریباً 5-10 گنا سست، صرف ایپ آزمانے کے لیے ٹھیک۔ |
+| **AI ماڈل** | پہلی بار کھولنے پر چند GB ڈاؤن لوڈ ہوتے ہیں؛ اس کے بعد آواز بنانا اور ٹرانسکرپشن آپ کے کمپیوٹر پر چلتے ہیں |
+| **نیٹ ورک اور اکاؤنٹ** | لائسنس کی جانچ کے لیے انٹرنیٹ اور Google سائن اِن ضروری ہیں۔ ترجمہ ٹیب کے لیے ایک LLM فراہم کنندہ بھی درکار ہے (9Router، Claude CLI، Antigravity یا Codex)۔ |
+| **انٹرفیس کی زبانیں** | 9: Tiếng Việt, English, Português, Türkçe, 简体中文, हिन्दी, বাংলা, اردو, Русский |
+| **تقسیم** | Windows: ڈیجیٹل دستخط شدہ .exe انسٹالر · macOS: ایک .dmg۔ نئے ورژن پس منظر میں ڈاؤن لوڈ ہوتے ہیں اور ایپ بند کرنے پر انسٹال ہو جاتے ہیں۔ |
+| **انسٹال کرنا** | Windows پر ایپ پر DUCKMARTIANS کے ڈیجیٹل دستخط ہیں (اگر نئے ورژن پر پھر بھی SmartScreen آئے تو *More info → Run anyway* پر کلک کریں)؛ macOS پر پہلی بار رائٹ کلک → *Open* کریں۔ |
 
 ---
 
@@ -337,3 +345,64 @@
 📖 [پروڈکٹ صفحہ](https://duckspace.net/en/voice-studio/) · [تبدیلیوں کی فہرست](CHANGELOG.md) · [Discord](https://discord.gg/munMZEBMw5)
 
 © 2026 Duck Martians AI Labs. جملہ حقوق محفوظ ہیں۔
+
+---
+
+## عام سوالات
+
+**کیا میں اسے مفت استعمال کر سکتا/سکتی ہوں؟**<br>
+جی ہاں - ٹرائل کے لیے Google سائن اِن درکار ہے اور اس میں ہر جنریشن کی قطاریں محدود ہیں (ڈیفالٹ 1)، جو خریدنے سے پہلے یہ دیکھنے کے لیے کافی ہے کہ آپ کا کمپیوٹر اسے ٹھیک چلاتا ہے۔ پیڈ پلان یہ حد ختم کرتا ہے اور ترجمہ اور MCP &amp; REST API کھول دیتا ہے۔
+
+**کیا یہ NVIDIA کارڈ کے بغیر چلتی ہے؟**<br>
+جی ہاں - ایپ غیر موافق GPU کو پہچان کر اس کے بجائے ملٹی کور CPU پر چلتی ہے، جو GPU کے مقابلے میں تقریباً 5-10 گنا سست ہے۔ Mac پر صرف Apple Silicon (M1/M2/M3/M4…) سپورٹ ہوتا ہے۔
+
+**کیا میری آڈیو کسی سرور پر بھیجی جاتی ہے؟**<br>
+نہیں۔ ماڈل ڈاؤن لوڈ ہونے کے بعد آواز بنانا اور ٹرانسکرپشن آپ کے کمپیوٹر پر چلتے ہیں۔ صرف ترجمہ ٹیب سب ٹائٹل کا متن آپ کے منتخب LLM فراہم کنندہ کو بھیجتا ہے۔ لائسنس سرور کو صرف اکاؤنٹ کی معلومات اور ڈیوائس ID ملتی ہے - [پرائیویسی پالیسی](https://duckspace.net/privacy.html#en) دیکھیں۔
+
+**ایک اکاؤنٹ کتنے کمپیوٹرز پر چلتا ہے؟**<br>
+ایک وقت میں ایک - کسی دوسرے ڈیوائس پر سائن اِن کرنے سے پرانے ڈیوائس کا سیشن ختم ہو جاتا ہے۔
+
+**کیا مجھے G-Labs Studio کا Plus/Max چاہیے؟**<br>
+نہیں۔ Voice Studio کا اپنا پلان ہے، جو اسی Google اکاؤنٹ پر الگ سے خریدا اور تجدید کیا جاتا ہے۔
+
+**نتائج کہاں محفوظ ہوتے ہیں؟**<br>
+آپ کے Documents فولڈر میں: `Documents/G-Labs Voice Studio`، Windows اور macOS دونوں پر؛ آپ اسے ترتیبات میں بدل سکتے ہیں۔ سیٹنگز اور آواز کی لائبریری آپریٹنگ سسٹم کے ایپلیکیشن ڈیٹا فولڈر میں رہتی ہیں۔
+
+**پہلی بار کھلنے میں دیر کیوں لگتی ہے؟**<br>
+پہلی بار کھولنے پر Windows/macOS سیکیورٹی اسکین کرتے ہیں، جس میں 30-60 سیکنڈ لگ سکتے ہیں؛ بعد میں ایپ جلدی کھلتی ہے۔
+
+**macOS کہتا ہے کہ ایپ “damaged” ہے؟**<br>
+ایپ Apple سے دستخط شدہ نہیں ہے۔ رائٹ کلک → *Open* کریں، یا `xattr -cr "/Applications/G-Labs Voice Studio.app"` چلائیں۔
+
+**کیا میں n8n/Zapier جوڑ سکتا/سکتی ہوں؟**<br>
+جی ہاں، پیڈ پلان کے REST API کے ذریعے (ڈیفالٹ پورٹ 8766)۔ ڈیفالٹ طور پر صرف یہی کمپیوٹر اسے کال کر سکتا ہے؛ اگر آپ اسے اپنے LAN کے لیے کھولیں تو API key غیر انکرپٹڈ HTTP پر سفر کرتی ہے۔
+
+**قیمتیں کہاں دیکھوں اور ادائیگی کہاں کروں؟**<br>
+قیمتیں ایپ کے اندر دیکھیں اور وہیں خریدیں (ترتیبات → اکاؤنٹ اور پلان)۔ پلان اسی Google اکاؤنٹ پر فعال ہوتا ہے جس سے آپ سائن اِن کرتے ہیں۔
+
+**کیا مجھے رقم واپس مل سکتی ہے؟**<br>
+جی ہاں، ادائیگی کے بعد پہلے 24 گھنٹوں کے اندر - پہلے ٹرائل سے اپنا کمپیوٹر آزما لیں۔ تفصیلات [ریفنڈ پالیسی](https://duckspace.net/refunds.html#en) میں ہیں۔
+
+---
+
+## دستاویزات
+
+- [تفصیلی گائیڈ (انگریزی)](docs/GUIDE.md)
+- [تبدیلیوں کی فہرست (ویتنامی)](CHANGELOG.md)
+- [MCP اور REST API حوالہ (انگریزی)](WEBHOOK_INTEGRATION.en.md)
+
+---
+
+## مزید ٹولز
+
+- [G-Labs Voiceover](https://duckspace.net/en/voiceover/)
+- [G-Labs Story Machine](https://duckspace.net/en/story-machine/)
+- [G-Labs Studio](https://duckspace.net/en/g-labs-studio/)
+- [G-Labs Music Forge](https://duckspace.net/en/music-forge/)
+- [تمام ایپس دیکھیں](https://duckspace.net/en/apps/)
+
+---
+
+<p align="center"><a href="https://duckspace.net/en/">duckspace.net</a> · <a href="https://www.youtube.com/@duckmartians">YouTube</a> · <a href="https://t.me/+eXFkN4vi1Tg3Zjg9">Telegram</a></p>
+
+<sub>G-Labs Voice Studio ایک آزاد سافٹ ویئر ہے، جو NVIDIA، Apple، Google، Anthropic، OpenAI، n8n، Zapier یا Make سے وابستہ نہیں اور نہ ہی اسے ان کی توثیق حاصل ہے۔ مصنوعات کے نام اپنے اپنے مالکان کے ٹریڈ مارک ہیں۔ آپ جو بھی آواز کلون کریں، اس کے حقوق رکھنا آپ کی ذمہ داری ہے۔</sub>

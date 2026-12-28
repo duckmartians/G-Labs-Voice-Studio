@@ -1,4 +1,4 @@
-<h1 align="center">G-Labs Voice Studio</h1>
+<h1 align="center">G-Labs Voice Studio: Clonagem de voz e texto para fala com IA no seu computador</h1>
 
 <p align="center"><b>Um app desktop de voz com IA que roda no seu próprio computador - clone uma voz a partir de poucos segundos de áudio, leia textos em vários idiomas, crie diálogos com várias vozes, transcreva áudio/vídeo em legendas e traduza legendas com IA.</b></p>
 
@@ -16,21 +16,22 @@
 
 <p align="center">
   <a href="https://glab.duckmartians.info/download/voice/win"><img alt="Baixar para Windows" src="https://img.shields.io/badge/Baixar-Windows-0078D6?style=for-the-badge&logo=data:image/svg%2bxml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0iI2ZmZiI%2BPHBhdGggZD0iTTAgMGgxMS40djExLjRIMHpNMTIuNiAwSDI0djExLjRIMTIuNnpNMCAxMi42aDExLjRWMjRIMHpNMTIuNiAxMi42SDI0VjI0SDEyLjZ6Ii8%2BPC9zdmc%2B&logoColor=white"></a>&nbsp;
-  <a href="https://apps.microsoft.com/detail/XPFMB54DHFL7QS"><img alt="Microsoft Store" src="https://img.shields.io/badge/Baixar-Microsoft%20Store-0067B8?style=for-the-badge&logo=data:image/svg%2bxml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0iI2ZmZiI%2BPHBhdGggZD0iTTAgMGgxMS40djExLjRIMHpNMTIuNiAwSDI0djExLjRIMTIuNnpNMCAxMi42aDExLjRWMjRIMHpNMTIuNiAxMi42SDI0VjI0SDEyLjZ6Ii8%2BPC9zdmc%2B&logoColor=white"></a><br>
-  <a href="https://glab.duckmartians.info/download/voice/mac-arm64"><img alt="Baixar para macOS (Apple Silicon)" src="https://img.shields.io/badge/Baixar-macOS%20Apple%20Silicon-000000?style=for-the-badge&logo=apple&logoColor=white"></a><br>
-  <a href="https://www.youtube.com/watch?v=QRePw0wIGKI"><img alt="Vídeo tutorial no YouTube" src="https://img.shields.io/badge/YouTube-V%C3%ADdeo%20tutorial-FF0000?style=for-the-badge&logo=youtube&logoColor=white"></a>
-  <a href="https://duckspace.net/en/voice-studio/"><img alt="duckspace.net" src="https://img.shields.io/badge/Website-duckspace.net-E8590C?style=for-the-badge"></a>
+  <a href="https://apps.microsoft.com/detail/XPFMB54DHFL7QS"><img alt="Microsoft Store" src="https://img.shields.io/badge/Baixar-Microsoft%20Store-0067B8?style=for-the-badge&logo=data:image/svg%2bxml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0iI2ZmZiI%2BPHBhdGggZD0iTTAgMGgxMS40djExLjRIMHpNMTIuNiAwSDI0djExLjRIMTIuNnpNMCAxMi42aDExLjRWMjRIMHpNMTIuNiAxMi42SDI0VjI0SDEyLjZ6Ii8%2BPC9zdmc%2B&logoColor=white"></a>
+  <a href="https://glab.duckmartians.info/download/voice/mac-arm64"><img alt="Baixar para macOS (Apple Silicon)" src="https://img.shields.io/badge/Baixar-macOS%20Apple%20Silicon-000000?style=for-the-badge&logo=apple&logoColor=white"></a>
+  <a href="https://duckspace.net/en/voice-studio/"><img alt="Site" src="https://img.shields.io/badge/Site-duckspace.net-E8590C?style=for-the-badge"></a>
 </p>
 
 <p align="center"><a href="https://duckspace.net/en/voice-studio/"><img alt="G-Labs Voice Studio - Local AI voice cloning and text to speech" src="docs/screenshots/en/cover.webp" width="860"></a></p>
 
-<p align="center"><b><a href="https://duckspace.net/en/voice-studio/">duckspace.net/en/voice-studio</a></b></p>
+App de voz com IA que roda no seu computador: clone uma voz a partir de uma amostra de 5-10 segundos, fala multilíngue, diálogo com várias vozes, transcrição e tradução de legendas, MCP &amp; REST API para agentes de IA.
+
+**Guia completo, capturas de tela e vídeos: [duckspace.net/en/voice-studio](https://duckspace.net/en/voice-studio/)**
 
 ---
 
-## Instalação
+## Comece aqui
 
-### Passo 1 - Escolha a versão certa para o seu computador
+### Baixar
 
 Baixe a versão mais recente em [duckspace.net](https://duckspace.net/en/voice-studio/) ou pelos links abaixo:
 
@@ -41,7 +42,7 @@ Baixe a versão mais recente em [duckspace.net](https://duckspace.net/en/voice-s
 
 > **Macs com Intel não são suportados** - só existe versão para Apple Silicon. Não sabe qual chip o seu Mac tem? Clique no menu  → **Sobre Este Mac**: uma linha **Chip** com "Apple M…" funciona; uma linha **Processador** com "Intel…" não.
 
-### Passo 2 - Instalar
+### Instalação
 
 <details open>
 <summary><b>🪟 No Windows</b></summary>
@@ -73,22 +74,7 @@ Baixe a versão mais recente em [duckspace.net](https://duckspace.net/en/voice-s
 
 > 🔄 **Atualizações:** a partir da versão 2.0.7, o app baixa novas versões em segundo plano e avisa quando estão prontas. Clique em **Fechar e abrir a nova versão**: no Windows, o app fecha, atualiza e abre de novo sozinho; no macOS, o novo `.dmg` é aberto e você arrasta o app para Applications para substituir o antigo. A versão da Microsoft Store é atualizada pela Store.
 
-### Passo 3 - Entrar e escolher um plano
-
-**Você precisa entrar com o Google** (**Configurações** → **Conta e plano** → **Entrar com Google**) para o app verificar sua licença. Uma conta roda em **um computador por vez** - entrar em outro dispositivo encerra a sessão no anterior.
-
-| Plano | Inclui |
-|---|---|
-| **Avaliação** (grátis) | Linhas limitadas por geração (1 por padrão) - o bastante para checar se seu computador roda bem antes de comprar |
-| **Plano pago** | Linhas ilimitadas, **Fila de renderização**, página **Tradução**, **MCP & REST API** |
-
-- Os preços aparecem e são pagos dentro do app: **Configurações** → **Conta e plano** → **Assinar um plano**. Os planos são por período, não renovam automaticamente e são ativados na conta Google com que você entrou.
-- O plano pago é só do Voice Studio e é **separado** do Plus/Max do G-Labs Studio.
-- Reembolso disponível nas primeiras **24 horas** após o pagamento - veja a [Política de reembolso](https://duckspace.net/refunds.html#en). Rode a avaliação grátis antes para ter certeza de que seu computador dá conta.
-
----
-
-## Primeira execução
+### Primeiros passos
 
 1. **Abra o app e escolha o idioma da interface** na tela de boas-vindas (dá para mudar depois nas Configurações).
 2. **Entre com o Google** - **Configurações** → **Conta e plano** → **Entrar com Google**.
@@ -96,13 +82,11 @@ Baixe a versão mais recente em [duckspace.net](https://duckspace.net/en/voice-s
 4. **Abra a aba Ler Texto**, escolha o **Idioma da leitura** e uma voz da biblioteca (30 vozes prontas).
 5. Cole o texto → **Adicionar à tabela** → **Gerar**. Ouça cada linha e clique em **Exportar** para salvar o arquivo (com legenda `.srt` por padrão).
 
+[Assista ao tutorial em vídeo](https://www.youtube.com/watch?v=QRePw0wIGKI)
+
 ---
 
 ## Recursos
-
-<p align="center">
-  <img alt="Interface do G-Labs Voice Studio" width="900" src="docs/screenshots/en/cover.webp" />
-</p>
 
 - **Roda no seu computador** - depois de baixar os modelos, a geração de voz e a transcrição rodam localmente (GPU NVIDIA, Apple Metal ou CPU); seu áudio e texto não vão para um servidor. Só a aba de tradução envia o texto das legendas ao provedor de IA que você escolher.
 - **Clonagem de voz** - a partir de uma amostra de 5-10 segundos, leia qualquer texto exatamente com aquela voz.
@@ -120,15 +104,11 @@ Baixe a versão mais recente em [duckspace.net](https://duckspace.net/en/voice-s
 - **Cuida do seu hardware** - placa de vídeo incompatível passa para CPU com aviso claro; a memória da GPU é liberada automaticamente quando ocioso.
 - **9 idiomas de interface** - Tiếng Việt, English, Português, Türkçe, 简体中文, हिन्दी, বাংলা, اردو, Русский. O app segue o tema claro ou escuro do sistema.
 
----
-
-## Páginas
-
 As páginas ficam na barra lateral esquerda: Ler Texto, Diálogo em Grupo, Trocar voz, Extrair Legendas, Tradução, Clonar Voz, Biblioteca de vozes, Gerenciar Modelos, MCP & REST API e Fila, com Configurações embaixo. As páginas de voz seguem o mesmo ritmo: escolha o **Idioma da leitura** na barra de ferramentas → cole o texto em **Texto original** ou use **Importar** para um `.txt` / `.srt` → **Adicionar à tabela** (o app divide as frases do jeito que você escolher, **Mesclagem inteligente** por padrão) → **Gerar** → ouça e corrija linhas individuais → **Exportar**.
 
 ### 🔊 Clonar Voz
 
-![Clonar Voz](docs/screenshots/en/clone.webp)
+<img alt="G-Labs Voice Studio: Clonar Voz" src="docs/screenshots/en/clone.webp" width="760">
 
 Clique em **Selecionar...** para carregar um arquivo de áudio de amostra e arraste a caixa destacada na forma de onda para escolher um trecho de 3-30 segundos (ao soltar, as bordas se ajustam ao silêncio) ou clique em **Escolher o melhor trecho**.
 
@@ -139,7 +119,7 @@ Digite uma frase de teste, clique em **Iniciar**, ouça e então dê um nome à 
 
 ### 🎛️ Ler Texto
 
-![Ler Texto](docs/screenshots/en/tts.webp)
+<img alt="G-Labs Voice Studio: Ler Texto" src="docs/screenshots/en/tts.webp" width="760">
 
 Na aba **Voz**, à direita, escolha uma **Voz salva** da biblioteca ou **Voz aleatória** para criar uma nova por *gênero, idade e tom* (o sotaque do inglês fica em **Ajustes → Geral**). Gerar de novo uma única linha mantém a mesma voz; use **Salvar** para guardar na biblioteca as que você gostar.
 
@@ -147,7 +127,7 @@ Clique em uma linha para editar o texto, adicionar uma pausa antes dela (**Pausa
 
 ### 💬 Diálogo em Grupo
 
-![Diálogo em Grupo](docs/screenshots/en/dialogue.webp)
+<img alt="G-Labs Voice Studio: Diálogo em Grupo" src="docs/screenshots/en/dialogue.webp" width="760">
 
 Escreva um roteiro com vários personagens - ótimo para podcasts, audiodramas e entrevistas:
 
@@ -161,7 +141,7 @@ Coloque o nome do personagem entre `< >` no início da linha (o `:` é opcional,
 
 ### 🔁 Trocar voz
 
-![Trocar voz](docs/screenshots/en/voicechange.webp)
+<img alt="G-Labs Voice Studio: Trocar voz" src="docs/screenshots/en/voicechange.webp" width="760">
 
 Carregue um vídeo ou arquivo de áudio e clique em **Reconhecer fala** - ou receba legendas de Extrair Legendas / Tradução com o botão **Para Trocar voz** (o vídeo de origem vai junto). Cada legenda vira uma linha presa ao tempo original; escolha a nova voz e o idioma da leitura e clique em **Gerar** - **Ajustar à legenda** mantém cada fala dentro do seu intervalo.
 
@@ -171,13 +151,13 @@ O monitor permite comparar **Original / Nova voz / Nova voz + fundo** (a música
 
 ### 📝 Extrair Legendas
 
-![Extrair Legendas](docs/screenshots/en/asr.webp)
+<img alt="G-Labs Voice Studio: Extrair Legendas" src="docs/screenshots/en/asr.webp" width="760">
 
 Escolha um arquivo de áudio/vídeo (MP3, WAV, M4A, FLAC, MP4, MOV…), o idioma falado e um modelo de reconhecimento (Tiny → Large v3, cada um mostrando a VRAM necessária) e clique em **Transcrever**. As linhas de legenda são montadas a partir do tempo de cada palavra e quebram em pausas reais / fim de frase / limite de caracteres; altere os campos **Máximo por fala**, **Fala mais longa** e **Quebrar na pausa** e a tabela se atualiza na hora, sem transcrever de novo. Edite direto na tabela e exporte `.srt`, `.vtt` ou `.txt`.
 
 ### 🌐 Tradução *(plano pago)*
 
-![Tradução](docs/screenshots/en/srt.webp)
+<img alt="G-Labs Voice Studio: Tradução" src="docs/screenshots/en/srt.webp" width="760">
 
 Traduza legendas para outro idioma ou revise ortografia e quebras de linha - **só o texto muda; tempos e número de linhas ficam iguais**.
 
@@ -190,13 +170,13 @@ Traduza legendas para outro idioma ou revise ortografia e quebras de linha - **s
 
 ### 🗂️ Biblioteca de vozes
 
-![Biblioteca de vozes](docs/screenshots/en/library.webp)
+<img alt="G-Labs Voice Studio: Biblioteca de vozes" src="docs/screenshots/en/library.webp" width="760">
 
 Todas as suas vozes num só lugar: busque por nome / descrição / tags, filtre por **Todas / Minhas / Incluídas / Favoritas** e clique em ⭐ para fixar. Selecione uma voz para ver os detalhes, ouvir a amostra original (vozes prontas) ou digitar uma frase e clicar em **Gerar e ouvir**; **Usar em Texto para fala** leva ao Ler Texto com essa voz selecionada. Exporte / importe arquivos `.vcp` para fazer backup das vozes ou levá-las a outro computador.
 
 ### 📚 Gerenciar Modelos
 
-![Gerenciar Modelos](docs/screenshots/en/model.webp)
+<img alt="G-Labs Voice Studio: Gerenciar Modelos" src="docs/screenshots/en/model.webp" width="760">
 
 Três seções: **Modelos de IA**, **LLM de legendas** e **Hardware** (escolha de GPU / CPU, liberar VRAM quando ocioso). Em Modelos de IA, uma linha por modelo com tamanho e status: o modelo de voz de IA e os tamanhos de reconhecimento (Tiny, Base, Small, Turbo, Large v3). Baixe só o que precisar e mude a **pasta dos modelos** (por exemplo para o disco D, poupando o C - copie a pasta antiga de modelos ou deixe o app baixar de novo). Aqui também ficam o provedor **LLM** da tradução e o temporizador **Liberar memória da GPU após**.
 
@@ -204,9 +184,9 @@ Três seções: **Modelos de IA**, **LLM de legendas** e **Hardware** (escolha d
 
 Em vez de gerar um roteiro e exportar à mão, clique em **Adicionar à fila** para salvar o roteiro + voz + configurações atuais como uma tarefa com **nome e pasta de saída próprios**. Clique em **Executar fila** e o app processa uma por uma, salvando os arquivos. Cada tarefa mostra `X/N frases` para você ver qual ficou faltando linhas por erro; **Recarregar** traz a tarefa de volta à aba para corrigir (linhas com falha marcadas com ❌). A fila sobrevive a fechar e reabrir o app.
 
-### 🔗 MCP & REST API *(plano pago)*
+### 🔗 MCP &amp; REST API *(plano pago)*
 
-![MCP & REST API](docs/screenshots/en/webhook.webp)
+<img alt="G-Labs Voice Studio: MCP &amp; REST API" src="docs/screenshots/en/webhook.webp" width="760">
 
 Conecte agentes de IA (Claude Code, Codex, Cursor, Claude Desktop...) por **MCP** colando uma única frase, ou chame a REST API.
 
@@ -216,9 +196,7 @@ Conecte agentes de IA (Claude Code, Codex, Cursor, Claude Desktop...) por **MCP*
 
 Referência completa: [`docs/WEBHOOK_INTEGRATION.en.md`](docs/WEBHOOK_INTEGRATION.en.md).
 
----
-
-## Dicas
+### Dicas
 
 <details>
 <summary><b>Masterização de áudio - 6 modos de processamento</b></summary>
@@ -276,6 +254,36 @@ Texto com `%`, `$`, `°C`, `m²`, nomes de marcas…? Abra **Pronúncia** na bar
 Deixe o app ocioso por um tempo (5 minutos por padrão) e o modelo de IA é descarregado da VRAM/RAM para aliviar o computador; ele recarrega na próxima ação. Altere o tempo ou desative em **Gerenciar Modelos → Hardware → Liberar memória da GPU após**.
 
 </details>
+
+---
+
+## Planos
+
+**Você precisa entrar com o Google** (**Configurações** → **Conta e plano** → **Entrar com Google**) para o app verificar sua licença. Uma conta roda em **um computador por vez** - entrar em outro dispositivo encerra a sessão no anterior.
+
+| Plano | Inclui |
+|---|---|
+| **Avaliação** (grátis) | Linhas limitadas por geração (1 por padrão) - o bastante para checar se seu computador roda bem antes de comprar |
+| **Plano pago** | Linhas ilimitadas, **Fila de renderização**, página **Tradução**, **MCP & REST API** |
+
+- Os preços aparecem e são pagos dentro do app: **Configurações** → **Conta e plano** → **Assinar um plano**. Os planos são por período, não renovam automaticamente e são ativados na conta Google com que você entrou.
+- O plano pago é só do Voice Studio e é **separado** do Plus/Max do G-Labs Studio.
+- Reembolso disponível nas primeiras **24 horas** após o pagamento - veja a [Política de reembolso](https://duckspace.net/refunds.html#en). Rode a avaliação grátis antes para ter certeza de que seu computador dá conta.
+
+---
+
+## Requisitos e detalhes
+
+| | |
+|---|---|
+| **Sistema operacional** | Windows 10/11 64 bits · macOS 12+ em Apple Silicon (Macs com Intel não são suportados) |
+| **RAM e disco** | No mínimo 8 GB de RAM no Windows, 16 GB no Mac · recomendado: 16 GB de RAM ou mais e 20 GB livres em SSD |
+| **GPU** | Windows: uma placa NVIDIA com CUDA, RTX 2060 ou mais nova (driver com CUDA 12.8); para um uso estável, recomenda-se uma RTX 3060 com 12 GB de VRAM ou superior. Mac: Apple Silicon M1 ou mais novo com 16 GB de RAM, usando Metal. Placas mais antigas, como a série GTX 10, passam para a CPU - cerca de 5-10× mais lento, só serve para experimentar o app. |
+| **Modelos de IA** | Alguns GB para baixar na primeira abertura; depois disso, a geração de voz e a transcrição rodam no seu computador |
+| **Rede e conta** | Internet e login com o Google são necessários para a verificação da licença. A aba Tradução também precisa de um provedor de LLM (9Router, Claude CLI, Antigravity ou Codex). |
+| **Idiomas da interface** | 9: Tiếng Việt, English, Português, Türkçe, 简体中文, हिन्दी, বাংলা, اردو, Русский |
+| **Distribuição** | Windows: um instalador .exe assinado digitalmente · macOS: um .dmg. As novas versões são baixadas em segundo plano e instaladas quando você fecha o app. |
+| **Instalação** | No Windows, o app é assinado digitalmente por DUCKMARTIANS (se o SmartScreen ainda aparecer em uma versão nova, clique em *Mais informações → Executar assim mesmo*); no macOS, clique com o botão direito → *Abrir* na primeira vez. |
 
 ---
 
@@ -337,3 +345,64 @@ Para levar sua biblioteca de vozes a outro computador, use **backup/restauraçã
 📖 [Página do produto](https://duckspace.net/en/voice-studio/) · [Changelog](CHANGELOG.md) · [Discord](https://discord.gg/munMZEBMw5)
 
 © 2026 Duck Martians AI Labs. Todos os direitos reservados.
+
+---
+
+## Perguntas frequentes
+
+**Posso usar de graça?**<br>
+Sim - a avaliação exige login com o Google e limita as linhas por geração (1 por padrão), o bastante para checar se o seu computador roda bem antes de comprar. O plano pago remove o limite e desbloqueia a Tradução e o MCP &amp; REST API.
+
+**Funciona sem uma placa NVIDIA?**<br>
+Sim - o app detecta uma GPU incompatível e passa a rodar na CPU com vários núcleos, cerca de 5-10× mais lento do que em uma GPU. No Mac, só há suporte para Apple Silicon (M1/M2/M3/M4…).
+
+**Meu áudio é enviado para um servidor?**<br>
+Não. Depois que os modelos são baixados, a geração de voz e a transcrição rodam no seu computador. Só a aba Tradução envia o texto das legendas ao provedor de LLM que você escolher. O servidor de licenças recebe apenas dados da conta e um ID do dispositivo - veja a [Política de Privacidade](https://duckspace.net/privacy.html#en).
+
+**Quantos computadores por conta?**<br>
+Um por vez - entrar em outro dispositivo encerra a sessão no anterior.
+
+**Preciso do G-Labs Studio Plus/Max?**<br>
+Não. O Voice Studio tem seu próprio plano, comprado e renovado separadamente na mesma conta Google.
+
+**Onde os resultados são salvos?**<br>
+Na sua pasta Documentos: `Documents/G-Labs Voice Studio`, tanto no Windows quanto no macOS; você pode mudar isso nas Configurações. As configurações e a biblioteca de vozes ficam na pasta de dados de aplicativos do sistema operacional.
+
+**Por que a primeira abertura é lenta?**<br>
+Na primeira abertura, o Windows/macOS faz uma verificação de segurança que pode levar 30-60 segundos; as próximas são mais rápidas.
+
+**O macOS diz que o app está "danificado"?**<br>
+O app não é assinado pela Apple. Clique com o botão direito → *Abrir*, ou rode `xattr -cr "/Applications/G-Labs Voice Studio.app"`.
+
+**Posso conectar o n8n/Zapier?**<br>
+Sim, pela REST API do plano pago (porta padrão 8766). Por padrão, só este computador pode chamá-la; se você a abrir para a sua rede local, a chave de API trafega por HTTP sem criptografia.
+
+**Onde vejo os preços e faço o pagamento?**<br>
+Veja os preços e compre dentro do app (Configurações → Conta e plano). O plano é ativado na conta Google com que você entra.
+
+**Posso pedir reembolso?**<br>
+Sim, nas primeiras 24 horas após o pagamento - use antes a avaliação para testar o seu computador. Detalhes na [Política de Reembolso](https://duckspace.net/refunds.html#en).
+
+---
+
+## Documentação
+
+- [Guia detalhado (em inglês)](docs/GUIDE.md)
+- [Histórico de versões (em vietnamita)](CHANGELOG.md)
+- [Referência do MCP e da REST API (em inglês)](WEBHOOK_INTEGRATION.en.md)
+
+---
+
+## Mais ferramentas
+
+- [G-Labs Voiceover](https://duckspace.net/en/voiceover/)
+- [G-Labs Story Machine](https://duckspace.net/en/story-machine/)
+- [G-Labs Studio](https://duckspace.net/en/g-labs-studio/)
+- [G-Labs Music Forge](https://duckspace.net/en/music-forge/)
+- [Ver todos os apps](https://duckspace.net/en/apps/)
+
+---
+
+<p align="center"><a href="https://duckspace.net/en/">duckspace.net</a> · <a href="https://www.youtube.com/@duckmartians">YouTube</a> · <a href="https://t.me/+eXFkN4vi1Tg3Zjg9">Telegram</a></p>
+
+<sub>O G-Labs Voice Studio é um software independente, sem afiliação nem endosso da NVIDIA, Apple, Google, Anthropic, OpenAI, n8n, Zapier ou Make. Os nomes de produtos são marcas registradas de seus respectivos proprietários. Você é responsável por ter os direitos sobre qualquer voz que clonar.</sub>

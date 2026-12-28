@@ -1,4 +1,4 @@
-<h1 align="center">G-Labs Voice Studio</h1>
+<h1 align="center">G-Labs Voice Studio: 本地运行的 AI 声音克隆与文字转语音</h1>
 
 <p align="center"><b>在你自己电脑上运行的 AI 语音桌面应用--用几秒音频克隆声音、以多种语言朗读文本、制作多角色对话、把音视频转写成字幕，并用 AI 翻译字幕。</b></p>
 
@@ -16,21 +16,22 @@
 
 <p align="center">
   <a href="https://glab.duckmartians.info/download/voice/win"><img alt="下载 Windows 版" src="https://img.shields.io/badge/%E4%B8%8B%E8%BD%BD-Windows-0078D6?style=for-the-badge&logo=data:image/svg%2bxml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0iI2ZmZiI%2BPHBhdGggZD0iTTAgMGgxMS40djExLjRIMHpNMTIuNiAwSDI0djExLjRIMTIuNnpNMCAxMi42aDExLjRWMjRIMHpNMTIuNiAxMi42SDI0VjI0SDEyLjZ6Ii8%2BPC9zdmc%2B&logoColor=white"></a>&nbsp;
-  <a href="https://apps.microsoft.com/detail/XPFMB54DHFL7QS"><img alt="Microsoft Store" src="https://img.shields.io/badge/%E4%B8%8B%E8%BD%BD-Microsoft%20Store-0067B8?style=for-the-badge&logo=data:image/svg%2bxml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0iI2ZmZiI%2BPHBhdGggZD0iTTAgMGgxMS40djExLjRIMHpNMTIuNiAwSDI0djExLjRIMTIuNnpNMCAxMi42aDExLjRWMjRIMHpNMTIuNiAxMi42SDI0VjI0SDEyLjZ6Ii8%2BPC9zdmc%2B&logoColor=white"></a><br>
-  <a href="https://glab.duckmartians.info/download/voice/mac-arm64"><img alt="下载 macOS 版（Apple Silicon）" src="https://img.shields.io/badge/%E4%B8%8B%E8%BD%BD-macOS%20Apple%20Silicon-000000?style=for-the-badge&logo=apple&logoColor=white"></a><br>
-  <a href="https://www.youtube.com/watch?v=QRePw0wIGKI"><img alt="YouTube 教程视频" src="https://img.shields.io/badge/YouTube-%E6%95%99%E7%A8%8B%E8%A7%86%E9%A2%91-FF0000?style=for-the-badge&logo=youtube&logoColor=white"></a>
-  <a href="https://duckspace.net/en/voice-studio/"><img alt="duckspace.net" src="https://img.shields.io/badge/Website-duckspace.net-E8590C?style=for-the-badge"></a>
+  <a href="https://apps.microsoft.com/detail/XPFMB54DHFL7QS"><img alt="Microsoft Store" src="https://img.shields.io/badge/%E4%B8%8B%E8%BD%BD-Microsoft%20Store-0067B8?style=for-the-badge&logo=data:image/svg%2bxml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0iI2ZmZiI%2BPHBhdGggZD0iTTAgMGgxMS40djExLjRIMHpNMTIuNiAwSDI0djExLjRIMTIuNnpNMCAxMi42aDExLjRWMjRIMHpNMTIuNiAxMi42SDI0VjI0SDEyLjZ6Ii8%2BPC9zdmc%2B&logoColor=white"></a>
+  <a href="https://glab.duckmartians.info/download/voice/mac-arm64"><img alt="下载 macOS 版（Apple Silicon）" src="https://img.shields.io/badge/%E4%B8%8B%E8%BD%BD-macOS%20Apple%20Silicon-000000?style=for-the-badge&logo=apple&logoColor=white"></a>
+  <a href="https://duckspace.net/en/voice-studio/"><img alt="网站" src="https://img.shields.io/badge/%E7%BD%91%E7%AB%99-duckspace.net-E8590C?style=for-the-badge"></a>
 </p>
 
 <p align="center"><a href="https://duckspace.net/en/voice-studio/"><img alt="G-Labs Voice Studio - Local AI voice cloning and text to speech" src="docs/screenshots/en/cover.webp" width="860"></a></p>
 
-<p align="center"><b><a href="https://duckspace.net/en/voice-studio/">duckspace.net/en/voice-studio</a></b></p>
+在你的电脑上运行的 AI 语音应用：用 5-10 秒的样本克隆声音，多语言语音，多角色对话，转写并翻译字幕，以及面向 AI 智能体的 MCP &amp; REST API。
+
+**完整指南、截图和视频: [duckspace.net/en/voice-studio](https://duckspace.net/en/voice-studio/)**
 
 ---
 
-## 安装
+## 快速开始
 
-### 第 1 步--为你的电脑选择正确的版本
+### 下载
 
 请从 [duckspace.net](https://duckspace.net/en/voice-studio/) 或下方链接下载最新版本：
 
@@ -41,7 +42,7 @@
 
 > **不支持 Intel 芯片的 Mac**--只有 Apple Silicon 版本。不确定你的 Mac 是什么芯片？点击  菜单 →**关于本机**：**芯片**一栏显示 "Apple M…" 即可使用；**处理器**一栏显示 "Intel…" 则无法使用。
 
-### 第 2 步--安装
+### 安装
 
 <details open>
 <summary><b>🪟 Windows</b></summary>
@@ -73,22 +74,7 @@
 
 > 🔄 **更新：** 从 2.0.7 版起，应用会在后台下载新版本，准备好后通知你。点击 **关闭并打开新版本**：在 Windows 上，应用会自动关闭、更新并重新打开；在 macOS 上，会打开新的 `.dmg`，你把应用拖入 Applications 替换旧版本即可。Microsoft Store 版本由 Store 更新。
 
-### 第 3 步--登录并选择套餐
-
-**你需要用 Google 登录**（**设置** → **账户与套餐** → **用 Google 登录**），以便应用验证你的许可。一个账号**同一时间只能在一台电脑上**运行--在其他设备登录会结束旧设备上的会话。
-
-| 套餐 | 包含 |
-|---|---|
-| **试用**（免费） | 每次生成的行数有限（默认 1 行）--足以在购买前确认你的电脑运行流畅 |
-| **付费套餐** | 不限行数、**渲染队列**、**翻译字幕** 页面、**MCP & REST API** |
-
-- 价格在应用内显示并在应用内付款：**设置** → **账户与套餐** → **购买套餐**。套餐按时长计费，不会自动续费，并在你登录的 Google 账号上激活。
-- 付费套餐仅属于 Voice Studio，与 G-Labs Studio 的 Plus/Max **相互独立**。
-- 付款后 **24 小时**内可申请退款--见 [退款政策](https://duckspace.net/refunds.html#en)。请先运行免费试用，确认你的电脑能流畅运行。
-
----
-
-## 首次运行
+### 入门步骤
 
 1. **打开应用，在欢迎界面选择界面语言**（之后可在设置中更改）。
 2. **用 Google 登录**--**设置** → **账户与套餐** → **用 Google 登录**。
@@ -96,13 +82,11 @@
 4. **打开 文字转语音 选项卡**，选择**朗读语言**，并从声音库中挑选一个声音（内置 30 个声音）。
 5. 粘贴文本 → **添加到表格** → **生成**。逐行试听，然后点击 **导出** 保存文件（默认附带 `.srt` 字幕）。
 
+[观看视频教程](https://www.youtube.com/watch?v=QRePw0wIGKI)
+
 ---
 
 ## 功能
-
-<p align="center">
-  <img alt="G-Labs Voice Studio 界面" width="900" src="docs/screenshots/en/cover.webp" />
-</p>
 
 - **在你的电脑上运行**--模型下载后，语音生成和转写都在本地运行（NVIDIA GPU、Apple Metal 或 CPU）；你的音频和文本不会发送到服务器。只有翻译选项卡会把字幕文本发送给你选择的 AI 服务商。
 - **声音克隆**--用一段 5-10 秒的样本，以完全相同的声音朗读任何文本。
@@ -120,15 +104,11 @@
 - **自动适配硬件**--显卡不兼容时自动切换到 CPU 并明确提示；空闲时自动释放 GPU 显存。
 - **9 种界面语言**--Tiếng Việt、English、Português、Türkçe、简体中文、हिन्दी、বাংলা、اردو、Русский。界面跟随系统的浅色或深色主题。
 
----
-
-## 页面
-
 页面位于左侧边栏：文字转语音、多人对话、换声、提取字幕、翻译字幕、声音克隆、声音库、模型管理、MCP & REST API 和队列，设置位于底部。语音页面的流程相同：在工具栏选择**朗读语言** → 把文本粘贴到 **原文**，或点击 **导入 .txt / .srt**→ **添加到表格**（应用按你选择的方式拆分句子，默认 **智能合并**）→ **生成** → 试听并修改单独的行 → **导出**。
 
 ### 🔊 声音克隆
 
-![声音克隆](docs/screenshots/en/clone.webp)
+<img alt="G-Labs Voice Studio: 声音克隆" src="docs/screenshots/en/clone.webp" width="760">
 
 点击 **选择...** 载入样本音频，然后在波形上拖动高亮框选出 3-30 秒的片段（松开后边缘会吸附到静音处），或点击 **自动选最佳片段**。
 
@@ -139,7 +119,7 @@
 
 ### 🎛️ 文字转语音
 
-![文字转语音](docs/screenshots/en/tts.webp)
+<img alt="G-Labs Voice Studio: 文字转语音" src="docs/screenshots/en/tts.webp" width="760">
 
 在右侧的 **声音** 选项卡中，从声音库选择一个 **已有声音**，或选择 **随机声音**，按*性别、年龄和音调*创建新声音（英语口音在 **设置 → 常规设置** 中）。单独重新生成某一行时会保持同一个声音；喜欢的声音点击 **保存** 存入声音库。
 
@@ -147,7 +127,7 @@
 
 ### 💬 多人对话
 
-![多人对话](docs/screenshots/en/dialogue.webp)
+<img alt="G-Labs Voice Studio: 多人对话" src="docs/screenshots/en/dialogue.webp" width="760">
 
 编写多角色剧本--适合播客、有声剧和访谈：
 
@@ -161,7 +141,7 @@
 
 ### 🔁 换声
 
-![换声](docs/screenshots/en/voicechange.webp)
+<img alt="G-Labs Voice Studio: 换声" src="docs/screenshots/en/voicechange.webp" width="760">
 
 载入视频或音频文件并点击 **识别语音**，或用 **送到换声** 按钮从提取字幕 / 翻译字幕页面接收字幕（源视频会一起带过来）。每条字幕都会变成一行，固定在原来的时间位置；选好新声音和朗读语言后点击 **生成**--**对齐字幕** 会让每一行保持在自己的时间段内。
 
@@ -171,13 +151,13 @@
 
 ### 📝 提取字幕
 
-![提取字幕](docs/screenshots/en/asr.webp)
+<img alt="G-Labs Voice Studio: 提取字幕" src="docs/screenshots/en/asr.webp" width="760">
 
 选择音视频文件（MP3、WAV、M4A、FLAC、MP4、MOV…）、说话语言和识别模型（Tiny → Large v3，每个都标明所需显存），然后点击 **识别语音**。字幕行根据逐词时间戳构建，并在真实停顿 / 句末 / 字符上限处断开；修改**每句最多**、**每句最长**、**停顿时断句** 后表格立即更新，无需重新转写。可直接在表格中编辑，并导出 `.srt`、`.vtt` 或 `.txt`。
 
 ### 🌐 翻译字幕 *（付费套餐）*
 
-![翻译字幕 （付费套餐）](docs/screenshots/en/srt.webp)
+<img alt="G-Labs Voice Studio: 翻译字幕 （付费套餐）" src="docs/screenshots/en/srt.webp" width="760">
 
 把字幕翻译成其他语言，或校对拼写和断行--**只改文字，时间轴和行数保持不变**。
 
@@ -190,13 +170,13 @@
 
 ### 🗂️ 声音库
 
-![声音库](docs/screenshots/en/library.webp)
+<img alt="G-Labs Voice Studio: 声音库" src="docs/screenshots/en/library.webp" width="760">
 
 你的所有声音集中在一处：按名称 / 描述 / 标签搜索，用 **全部 / 我的 / 内置 / 收藏** 筛选，点击 ⭐ 置顶。选中一个声音可查看详情、播放原始样本（内置声音），或输入一句话后点击 **生成并播放** 试听；**在文本转语音中使用** 会跳转到文字转语音页面并选中该声音。导出 / 导入 `.vcp` 文件即可备份声音或转移到另一台电脑。
 
 ### 📚 模型管理
 
-![模型管理](docs/screenshots/en/model.webp)
+<img alt="G-Labs Voice Studio: 模型管理" src="docs/screenshots/en/model.webp" width="760">
 
 分为三个部分：**AI 模型**、**字幕 LLM** 和 **硬件**（选择 GPU / CPU，空闲时释放显存）。在 AI 模型下，每个模型一行，显示大小和状态：AI 语音模型以及各识别模型（Tiny、Base、Small、Turbo、Large v3）。只下载你需要的，并可更改**模型文件夹**（例如移到 D 盘以节省 C 盘空间--把旧模型文件夹复制过去，或让应用重新下载）。翻译用的 **LLM** 服务商和 **闲置多久后释放显存** 计时器也在这里设置。
 
@@ -204,9 +184,9 @@
 
 不必生成一个剧本再手动导出--点击 **添加到队列**，把当前剧本 + 声音 + 设置保存为一个任务，**拥有独立名称和输出文件夹**。点击 **运行队列**，应用会逐个处理并保存文件。每个任务显示 `X/N 句`，让你看出哪个任务因出错缺句；**重新加载** 可把任务载回其选项卡进行修改（失败的行标记 ❌）。关闭并重新打开应用后队列依然保留。
 
-### 🔗 MCP & REST API *（付费套餐）*
+### 🔗 MCP &amp; REST API *（付费套餐）*
 
-![MCP & REST API （付费套餐）](docs/screenshots/en/webhook.webp)
+<img alt="G-Labs Voice Studio: MCP &amp; REST API （付费套餐）" src="docs/screenshots/en/webhook.webp" width="760">
 
 只需粘贴一句话，即可通过 **MCP** 连接 AI 智能体（Claude Code、Codex、Cursor、Claude Desktop…），也可以调用 REST API。
 
@@ -216,9 +196,7 @@
 
 完整接口说明：[`docs/WEBHOOK_INTEGRATION.en.md`](docs/WEBHOOK_INTEGRATION.en.md)。
 
----
-
-## 使用技巧
+### 使用技巧
 
 <details>
 <summary><b>音频母带处理--6 种处理模式</b></summary>
@@ -276,6 +254,36 @@
 应用空闲一段时间（默认 5 分钟）后，AI 模型会从显存/内存中卸载以减轻电脑负担；下次操作时自动重新加载。可在 **模型管理 → 硬件 → 闲置多久后释放显存** 中修改时间或关闭。
 
 </details>
+
+---
+
+## 套餐
+
+**你需要用 Google 登录**（**设置** → **账户与套餐** → **用 Google 登录**），以便应用验证你的许可。一个账号**同一时间只能在一台电脑上**运行--在其他设备登录会结束旧设备上的会话。
+
+| 套餐 | 包含 |
+|---|---|
+| **试用**（免费） | 每次生成的行数有限（默认 1 行）--足以在购买前确认你的电脑运行流畅 |
+| **付费套餐** | 不限行数、**渲染队列**、**翻译字幕** 页面、**MCP & REST API** |
+
+- 价格在应用内显示并在应用内付款：**设置** → **账户与套餐** → **购买套餐**。套餐按时长计费，不会自动续费，并在你登录的 Google 账号上激活。
+- 付费套餐仅属于 Voice Studio，与 G-Labs Studio 的 Plus/Max **相互独立**。
+- 付款后 **24 小时**内可申请退款--见 [退款政策](https://duckspace.net/refunds.html#en)。请先运行免费试用，确认你的电脑能流畅运行。
+
+---
+
+## 系统要求与详细信息
+
+| | |
+|---|---|
+| **操作系统** | Windows 10/11 64 位 · Apple Silicon 上的 macOS 12 及以上（不支持 Intel Mac） |
+| **内存与磁盘** | Windows 至少 8 GB 内存，Mac 至少 16 GB · 推荐 16 GB 或以上内存和 20 GB 可用 SSD 空间 |
+| **GPU** | Windows：支持 CUDA 的 NVIDIA 显卡，RTX 2060 或更新（驱动需支持 CUDA 12.8）；要稳定运行，推荐 12 GB 显存的 RTX 3060 或更高。Mac：Apple Silicon M1 或更新，16 GB 内存，使用 Metal。GTX 10 系列等较旧显卡会改用 CPU 运行，大约慢 5-10 倍，仅适合试用。 |
+| **AI 模型** | 首次启动时需下载数 GB；之后语音生成和转写都在你的电脑上运行 |
+| **网络与账号** | 验证许可需要联网并用 Google 登录。翻译字幕选项卡还需要一个 LLM 服务商（9Router、Claude CLI、Antigravity 或 Codex）。 |
+| **界面语言** | 9 种：Tiếng Việt、English、Português、Türkçe、简体中文、हिन्दी、বাংলা、اردو、Русский |
+| **分发方式** | Windows：经过数字签名的 .exe 安装程序 · macOS：.dmg。新版本会在后台下载，并在你关闭应用时安装。 |
+| **安装** | 在 Windows 上，应用已由 DUCKMARTIANS 数字签名（如果新版本仍出现 SmartScreen 提示，请点击 *更多信息 → 仍要运行*）；在 macOS 上，首次打开请右键 → *打开*。 |
 
 ---
 
@@ -337,3 +345,64 @@
 📖 [产品页面](https://duckspace.net/en/voice-studio/) · [更新日志](CHANGELOG.md) · [Discord](https://discord.gg/munMZEBMw5)
 
 © 2026 Duck Martians AI Labs. 保留所有权利。
+
+---
+
+## 常见问题
+
+**可以免费使用吗？**<br>
+可以。试用需要用 Google 登录，并限制每次生成的行数（默认 1 行），足以在购买前确认你的电脑运行流畅。付费套餐会取消限制，并解锁翻译字幕和 MCP &amp; REST API。
+
+**没有 NVIDIA 显卡能用吗？**<br>
+可以。应用会检测到不兼容的 GPU，并改用多核 CPU 运行，大约比 GPU 慢 5-10 倍。Mac 仅支持 Apple Silicon（M1/M2/M3/M4…）。
+
+**我的音频会发送到服务器吗？**<br>
+不会。模型下载后，语音生成和转写都在你的电脑上运行。只有翻译字幕选项卡会把字幕文本发送给你选择的 LLM 服务商。许可证服务器只会收到账号信息和设备 ID，请参阅[隐私政策](https://duckspace.net/privacy.html#en)。
+
+**一个账号可以在几台电脑上使用？**<br>
+同一时间只能一台，在其他设备登录会结束旧设备上的会话。
+
+**需要 G-Labs Studio Plus/Max 吗？**<br>
+不需要。Voice Studio 有自己的套餐，在同一个 Google 账号上单独购买和续费。
+
+**结果保存在哪里？**<br>
+保存在你的“文档”文件夹中：`Documents/G-Labs Voice Studio`，Windows 和 macOS 都一样；可在设置中更改。设置和声音库存放在操作系统的应用数据文件夹中。
+
+**为什么首次启动很慢？**<br>
+首次启动时，Windows/macOS 会进行安全扫描，可能需要 30-60 秒；之后的启动会更快。
+
+**macOS 提示应用“已损坏”？**<br>
+应用未经 Apple 签名。请右键 → *打开*，或运行 `xattr -cr "/Applications/G-Labs Voice Studio.app"`。
+
+**可以连接 n8n/Zapier 吗？**<br>
+可以，通过付费套餐的 REST API（默认端口 8766）。默认只有这台电脑可以调用；如果向局域网开放，API 密钥会通过未加密的 HTTP 传输。
+
+**在哪里查看价格和付款？**<br>
+在应用内查看价格并购买（设置 → 账户与套餐）。套餐会在你登录的 Google 账号上激活。
+
+**可以退款吗？**<br>
+可以，付款后 24 小时内可以退款。请先用试用版测试你的电脑。详情请参阅[退款政策](https://duckspace.net/refunds.html#en)。
+
+---
+
+## 文档
+
+- [详细指南（英文）](docs/GUIDE.md)
+- [更新日志（越南文）](CHANGELOG.md)
+- [MCP 与 REST API 参考（英文）](WEBHOOK_INTEGRATION.en.md)
+
+---
+
+## 更多工具
+
+- [G-Labs Voiceover](https://duckspace.net/en/voiceover/)
+- [G-Labs Story Machine](https://duckspace.net/en/story-machine/)
+- [G-Labs Studio](https://duckspace.net/en/g-labs-studio/)
+- [G-Labs Music Forge](https://duckspace.net/en/music-forge/)
+- [查看所有应用](https://duckspace.net/en/apps/)
+
+---
+
+<p align="center"><a href="https://duckspace.net/en/">duckspace.net</a> · <a href="https://www.youtube.com/@duckmartians">YouTube</a> · <a href="https://t.me/+eXFkN4vi1Tg3Zjg9">Telegram</a></p>
+
+<sub>G-Labs Voice Studio 是独立软件，与 NVIDIA、Apple、Google、Anthropic、OpenAI、n8n、Zapier 或 Make 没有关联，也未获得其认可。产品名称是其各自所有者的商标。你有责任确保对所克隆的任何声音拥有相应权利。</sub>

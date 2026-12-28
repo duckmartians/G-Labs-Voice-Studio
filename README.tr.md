@@ -1,4 +1,4 @@
-<h1 align="center">G-Labs Voice Studio</h1>
+<h1 align="center">G-Labs Voice Studio: Yerel yapay zekâ ile ses klonlama ve metin okuma</h1>
 
 <p align="center"><b>Kendi bilgisayarınızda çalışan masaüstü yapay zekâ ses uygulaması - birkaç saniyelik sesten ses klonlayın, çok dilli metin okutun, çok sesli diyalog oluşturun, ses/videoyu altyazıya dönüştürün ve altyazıları yapay zekâyla çevirin.</b></p>
 
@@ -16,21 +16,22 @@
 
 <p align="center">
   <a href="https://glab.duckmartians.info/download/voice/win"><img alt="Windows için indir" src="https://img.shields.io/badge/%C4%B0ndir-Windows-0078D6?style=for-the-badge&logo=data:image/svg%2bxml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0iI2ZmZiI%2BPHBhdGggZD0iTTAgMGgxMS40djExLjRIMHpNMTIuNiAwSDI0djExLjRIMTIuNnpNMCAxMi42aDExLjRWMjRIMHpNMTIuNiAxMi42SDI0VjI0SDEyLjZ6Ii8%2BPC9zdmc%2B&logoColor=white"></a>&nbsp;
-  <a href="https://apps.microsoft.com/detail/XPFMB54DHFL7QS"><img alt="Microsoft Store" src="https://img.shields.io/badge/%C4%B0ndir-Microsoft%20Store-0067B8?style=for-the-badge&logo=data:image/svg%2bxml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0iI2ZmZiI%2BPHBhdGggZD0iTTAgMGgxMS40djExLjRIMHpNMTIuNiAwSDI0djExLjRIMTIuNnpNMCAxMi42aDExLjRWMjRIMHpNMTIuNiAxMi42SDI0VjI0SDEyLjZ6Ii8%2BPC9zdmc%2B&logoColor=white"></a><br>
-  <a href="https://glab.duckmartians.info/download/voice/mac-arm64"><img alt="macOS (Apple Silicon) için indir" src="https://img.shields.io/badge/%C4%B0ndir-macOS%20Apple%20Silicon-000000?style=for-the-badge&logo=apple&logoColor=white"></a><br>
-  <a href="https://www.youtube.com/watch?v=QRePw0wIGKI"><img alt="YouTube'da eğitim videosu" src="https://img.shields.io/badge/YouTube-E%C4%9Fitim%20videosu-FF0000?style=for-the-badge&logo=youtube&logoColor=white"></a>
-  <a href="https://duckspace.net/en/voice-studio/"><img alt="duckspace.net" src="https://img.shields.io/badge/Website-duckspace.net-E8590C?style=for-the-badge"></a>
+  <a href="https://apps.microsoft.com/detail/XPFMB54DHFL7QS"><img alt="Microsoft Store" src="https://img.shields.io/badge/%C4%B0ndir-Microsoft%20Store-0067B8?style=for-the-badge&logo=data:image/svg%2bxml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0iI2ZmZiI%2BPHBhdGggZD0iTTAgMGgxMS40djExLjRIMHpNMTIuNiAwSDI0djExLjRIMTIuNnpNMCAxMi42aDExLjRWMjRIMHpNMTIuNiAxMi42SDI0VjI0SDEyLjZ6Ii8%2BPC9zdmc%2B&logoColor=white"></a>
+  <a href="https://glab.duckmartians.info/download/voice/mac-arm64"><img alt="macOS (Apple Silicon) için indir" src="https://img.shields.io/badge/%C4%B0ndir-macOS%20Apple%20Silicon-000000?style=for-the-badge&logo=apple&logoColor=white"></a>
+  <a href="https://duckspace.net/en/voice-studio/"><img alt="Web sitesi" src="https://img.shields.io/badge/Web%20sitesi-duckspace.net-E8590C?style=for-the-badge"></a>
 </p>
 
 <p align="center"><a href="https://duckspace.net/en/voice-studio/"><img alt="G-Labs Voice Studio - Local AI voice cloning and text to speech" src="docs/screenshots/en/cover.webp" width="860"></a></p>
 
-<p align="center"><b><a href="https://duckspace.net/en/voice-studio/">duckspace.net/en/voice-studio</a></b></p>
+Bilgisayarınızda çalışan yapay zekâ ses uygulaması: 5-10 saniyelik örnekten ses klonlama, çok dilli seslendirme, çok sesli diyalog, yazıya dökme ve altyazı çevirisi, yapay zekâ ajanları için MCP &amp; REST API.
+
+**Tam kılavuz, ekran görüntüleri ve videolar: [duckspace.net/en/voice-studio](https://duckspace.net/en/voice-studio/)**
 
 ---
 
-## Kurulum
+## Başlarken
 
-### Adım 1 - Bilgisayarınıza uygun sürümü seçin
+### İndir
 
 En son sürümü [duckspace.net](https://duckspace.net/en/voice-studio/) adresinden veya aşağıdaki bağlantılardan indirin:
 
@@ -41,7 +42,7 @@ En son sürümü [duckspace.net](https://duckspace.net/en/voice-studio/) adresin
 
 > **Intel Mac desteklenmez** - yalnızca Apple Silicon sürümü vardır. Mac'inizin çipinden emin değil misiniz?  menüsü → **Bu Mac Hakkında**: **Çip** satırında "Apple M…" yazıyorsa çalışır; **İşlemci** satırında "Intel…" yazıyorsa çalışmaz.
 
-### Adım 2 - Kurulum
+### Kurulum
 
 <details open>
 <summary><b>🪟 Windows'ta</b></summary>
@@ -73,22 +74,7 @@ En son sürümü [duckspace.net](https://duckspace.net/en/voice-studio/) adresin
 
 > 🔄 **Güncellemeler:** 2.0.7 sürümünden itibaren uygulama yeni sürümleri arka planda indirir ve hazır olduğunda haber verir. **Kapat ve yeni sürümü aç**'a tıklayın: Windows'ta uygulama kapanır, güncellenir ve kendiliğinden yeniden açılır; macOS'ta yeni `.dmg` açılır ve eskisinin yerine geçmesi için uygulamayı Applications klasörüne sürüklersiniz. Microsoft Store sürümünü Store günceller.
 
-### Adım 3 - Giriş yapın ve plan seçin
-
-Uygulamanın lisansınızı doğrulayabilmesi için **Google ile giriş yapmanız gerekir** (**Ayarlar** → **Hesap ve plan** → **Google ile giriş yap**). Bir hesap **aynı anda tek bilgisayarda** çalışır - başka bir cihazda giriş yapmak eski cihazdaki oturumu sonlandırır.
-
-| Plan | İçerik |
-|---|---|
-| **Deneme** (ücretsiz) | Üretim başına sınırlı satır (varsayılan 1) - satın almadan önce bilgisayarınızın iyi çalıştığını görmeye yeter |
-| **Ücretli plan** | Sınırsız satır, **Oluşturma kuyruğu**, **Çeviri** sayfası, **MCP & REST API** |
-
-- Fiyatlar uygulama içinde görünür ve ödeme orada yapılır: **Ayarlar** → **Hesap ve plan** → **Plan satın al**. Planlar süre bazlıdır, otomatik yenilenmez ve giriş yaptığınız Google hesabında etkinleşir.
-- Ücretli plan yalnızca Voice Studio'ya aittir ve G-Labs Studio Plus/Max'tan **ayrıdır**.
-- Ödemeden sonraki ilk **24 saat** içinde iade mümkündür - bkz. [İade politikası](https://duckspace.net/refunds.html#en). Bilgisayarınızın kaldırabildiğinden emin olmak için önce ücretsiz denemeyi çalıştırın.
-
----
-
-## İlk çalıştırma
+### İlk adımlar
 
 1. **Uygulamayı açın ve karşılama ekranında arayüz dilini seçin** (daha sonra Ayarlar'dan değiştirebilirsiniz).
 2. **Google ile giriş yapın** - **Ayarlar** → **Hesap ve plan** → **Google ile giriş yap**.
@@ -96,13 +82,11 @@ Uygulamanın lisansınızı doğrulayabilmesi için **Google ile giriş yapmanı
 4. **Metin Okuma sekmesini açın**, **Okuma dili**ni seçin ve kitaplıktan bir ses seçin (30 hazır ses).
 5. Metninizi yapıştırın → **Tabloya ekle** → **Üret**. Her satırı dinleyin, ardından dosyayı kaydetmek için **Dışa aktar**'a tıklayın (varsayılan olarak `.srt` altyazısıyla).
 
+[Eğitim videosunu izle](https://www.youtube.com/watch?v=QRePw0wIGKI)
+
 ---
 
 ## Özellikler
-
-<p align="center">
-  <img alt="G-Labs Voice Studio arayüzü" width="900" src="docs/screenshots/en/cover.webp" />
-</p>
 
 - **Bilgisayarınızda çalışır** - modeller indirildikten sonra ses üretimi ve yazıya dökme yerel olarak çalışır (NVIDIA GPU, Apple Metal veya CPU); sesiniz ve metniniz sunucuya gönderilmez. Yalnızca çeviri sekmesi altyazı metnini seçtiğiniz yapay zekâ sağlayıcısına gönderir.
 - **Ses klonlama** - 5-10 saniyelik bir örnekten, herhangi bir metni tam o sesle okutun.
@@ -120,15 +104,11 @@ Uygulamanın lisansınızı doğrulayabilmesi için **Google ile giriş yapmanı
 - **Donanımınızla başa çıkar** - uyumsuz bir ekran kartı net bir bildirimle CPU'ya geçer; GPU belleği boştayken otomatik serbest bırakılır.
 - **9 arayüz dili** - Tiếng Việt, English, Português, Türkçe, 简体中文, हिन्दी, বাংলা, اردو, Русский. Uygulama, sisteminizin açık veya koyu temasını izler.
 
----
-
-## Sayfalar
-
 Sayfalar sol kenar çubuğundadır: Metin Okuma, Grup Diyaloğu, Ses değiştir, Altyazı Çıkar, Çeviri, Ses Klonu, Ses kitaplığı, Model Yönetimi, MCP & REST API ve Kuyruk; Ayarlar en alttadır. Ses sayfaları aynı akışı izler: araç çubuğundan **Okuma dili**ni seçin → metni **Kaynak metin** alanına yapıştırın veya bir `.txt` / `.srt` dosyasını **İçe aktar** ile alın → **Tabloya ekle** (uygulama cümleleri seçtiğiniz biçimde böler, varsayılan **Akıllı birleştirme**) → **Üret** → dinleyin ve tek tek satırları düzeltin → **Dışa aktar**.
 
 ### 🔊 Ses Klonu
 
-![Ses Klonu](docs/screenshots/en/clone.webp)
+<img alt="G-Labs Voice Studio: Ses Klonu" src="docs/screenshots/en/clone.webp" width="760">
 
 Örnek ses dosyasını yüklemek için **Seç...**'e tıklayın, ardından dalga formu üzerindeki vurgulu kutuyu sürükleyerek 3-30 saniyelik bir bölüm seçin (bıraktığınızda kenarlar sessizliğe oturur) veya **En iyi bölümü seç**'e basın.
 
@@ -139,7 +119,7 @@ Bir deneme cümlesi yazın, **Başlat**'a basın, dinleyin; ardından sağ panel
 
 ### 🎛️ Metin Okuma
 
-![Metin Okuma](docs/screenshots/en/tts.webp)
+<img alt="G-Labs Voice Studio: Metin Okuma" src="docs/screenshots/en/tts.webp" width="760">
 
 Sağdaki **Ses** sekmesinde kitaplıktan bir **Kayıtlı ses** seçin ya da *cinsiyet, yaş ve perde*ye göre yeni bir ses tasarlamak için **Rastgele ses**'i seçin (İngilizce aksanı **Ayarlar → Genel ayarlar** içindedir). Tek bir satırı yeniden üretmek aynı sesi korur; beğendiklerinizi **Kaydet** ile kitaplığa ekleyin.
 
@@ -147,7 +127,7 @@ Metnini düzenlemek, öncesine bir duraklama eklemek (**Önce ara**) veya yalnı
 
 ### 💬 Grup Diyaloğu
 
-![Grup Diyaloğu](docs/screenshots/en/dialogue.webp)
+<img alt="G-Labs Voice Studio: Grup Diyaloğu" src="docs/screenshots/en/dialogue.webp" width="760">
 
 Çok karakterli bir senaryo yazın - podcast, sesli drama ve röportajlar için ideal:
 
@@ -161,7 +141,7 @@ Karakter adını satır başında `< >` içine yazın (`:` isteğe bağlıdır, 
 
 ### 🔁 Ses değiştir
 
-![Ses değiştir](docs/screenshots/en/voicechange.webp)
+<img alt="G-Labs Voice Studio: Ses değiştir" src="docs/screenshots/en/voicechange.webp" width="760">
 
 Bir video veya ses dosyası yükleyip **Konuşmayı tanı**'ya basın - ya da Altyazı Çıkar / Çeviri sayfalarından **Ses değiştir'e gönder** düğmesiyle altyazıları alın (kaynak video da birlikte gelir). Her altyazı, özgün zamanlamasına sabitlenmiş bir satır olur; yeni sesi ve okuma dilini seçip **Üret**'e basın - **Altyazıya uydur** her satırı kendi zaman aralığında tutar.
 
@@ -171,13 +151,13 @@ Monitör, **Orijinal / Yeni ses / Yeni ses + fon** seçeneklerini karşılaştı
 
 ### 📝 Altyazı Çıkar
 
-![Altyazı Çıkar](docs/screenshots/en/asr.webp)
+<img alt="G-Labs Voice Studio: Altyazı Çıkar" src="docs/screenshots/en/asr.webp" width="760">
 
 Bir ses/video dosyası (MP3, WAV, M4A, FLAC, MP4, MOV…), konuşulan dili ve bir tanıma modeli seçin (Tiny → Large v3; her biri gereken VRAM'i gösterir) ve **Yazıya dök**'e tıklayın. Altyazı satırları kelime zaman damgalarından oluşturulur ve gerçek duraklamalarda / cümle sonlarında / karakter sınırında bölünür; **Satır başına en fazla**, **En uzun satır** ve **Duraklamada böl** kutularını değiştirdiğinizde tablo anında güncellenir, yeniden yazıya dökmek gerekmez. Doğrudan tabloda düzenleyin ve `.srt`, `.vtt` veya `.txt` olarak dışa aktarın.
 
 ### 🌐 Çeviri *(ücretli plan)*
 
-![Çeviri](docs/screenshots/en/srt.webp)
+<img alt="G-Labs Voice Studio: Çeviri" src="docs/screenshots/en/srt.webp" width="760">
 
 Altyazıları başka bir dile çevirin veya yazım ve satır sonlarını düzeltin - **yalnızca metin değişir; zamanlamalar ve satır sayısı aynı kalır**.
 
@@ -190,13 +170,13 @@ Altyazıları başka bir dile çevirin veya yazım ve satır sonlarını düzelt
 
 ### 🗂️ Ses kitaplığı
 
-![Ses kitaplığı](docs/screenshots/en/library.webp)
+<img alt="G-Labs Voice Studio: Ses kitaplığı" src="docs/screenshots/en/library.webp" width="760">
 
 Tüm sesleriniz tek yerde: ad / açıklama / etiketlere göre arayın, **Tümü / Benim / Hazır / Favoriler** ile filtreleyin, sabitlemek için ⭐'a tıklayın. Ayrıntıları görmek için bir ses seçin, özgün örneği çalın (hazır sesler) ya da bir cümle yazıp **Üret ve dinle**'ye basın; **Metin okumada kullan** o sesi seçili hâlde Metin Okuma'ya götürür. Sesleri yedeklemek veya başka bir bilgisayara taşımak için `.vcp` dosyalarını dışa/içe aktarın.
 
 ### 📚 Model Yönetimi
 
-![Model Yönetimi](docs/screenshots/en/model.webp)
+<img alt="G-Labs Voice Studio: Model Yönetimi" src="docs/screenshots/en/model.webp" width="760">
 
 Üç bölüm: **Yapay zeka modelleri**, **Altyazı LLM** ve **Donanım** (GPU / CPU seçimi, boştayken VRAM'i serbest bırakma). Yapay zeka modelleri altında her model için boyut ve durumuyla bir satır: yapay zekâ ses modeli ve tanıma boyutları (Tiny, Base, Small, Turbo, Large v3). Yalnızca ihtiyacınız olanı indirin ve **model klasörünü** değiştirin (ör. C sürücüsünü rahatlatmak için D'ye - eski model klasörünü kopyalayın veya uygulamanın yeniden indirmesine izin verin). Çeviri için **LLM** sağlayıcısı ve **GPU belleğini boşalt** zamanlayıcısı da burada ayarlanır.
 
@@ -204,9 +184,9 @@ Tüm sesleriniz tek yerde: ad / açıklama / etiketlere göre arayın, **Tümü 
 
 Bir senaryoyu üretip elle dışa aktarmak yerine, mevcut senaryo + ses + ayarları **kendi adı ve çıkış klasörü** olan bir iş olarak kaydetmek için **Kuyruğa ekle**'a tıklayın. **Kuyruğu çalıştır** ile uygulama işleri tek tek yapar ve dosyaları kaydeder. Her iş `X/N cümle` gösterir; böylece hangisinde hata nedeniyle satır eksik kaldığını görürsünüz; **Yeniden yükle** işi düzeltmek için sekmesine geri getirir (başarısız satırlar ❌ ile işaretlenir). Kuyruk, uygulamayı kapatıp yeniden açtığınızda da korunur.
 
-### 🔗 MCP & REST API *(ücretli plan)*
+### 🔗 MCP &amp; REST API *(ücretli plan)*
 
-![MCP & REST API](docs/screenshots/en/webhook.webp)
+<img alt="G-Labs Voice Studio: MCP &amp; REST API" src="docs/screenshots/en/webhook.webp" width="760">
 
 Yapay zekâ ajanlarını (Claude Code, Codex, Cursor, Claude Desktop...) tek bir cümle yapıştırarak **MCP** ile bağlayın ya da REST API'yi çağırın.
 
@@ -216,9 +196,7 @@ Yapay zekâ ajanlarını (Claude Code, Codex, Cursor, Claude Desktop...) tek bir
 
 Tam başvuru: [`docs/WEBHOOK_INTEGRATION.en.md`](docs/WEBHOOK_INTEGRATION.en.md).
 
----
-
-## İpuçları
+### İpuçları
 
 <details>
 <summary><b>Ses ustalama - 6 işleme modu</b></summary>
@@ -276,6 +254,36 @@ Metinde `%`, `$`, `°C`, `m²`, marka adları… mı var? Sözlüğü görmek ve
 Uygulamayı bir süre boşta bırakın (varsayılan 5 dakika); yapay zekâ modeli bilgisayarınızı rahatlatmak için VRAM/RAM'den kaldırılır ve bir sonraki işleminizde yeniden yüklenir. Süreyi değiştirin veya kapatın: **Model Yönetimi → Donanım → GPU belleğini boşalt**.
 
 </details>
+
+---
+
+## Planlar
+
+Uygulamanın lisansınızı doğrulayabilmesi için **Google ile giriş yapmanız gerekir** (**Ayarlar** → **Hesap ve plan** → **Google ile giriş yap**). Bir hesap **aynı anda tek bilgisayarda** çalışır - başka bir cihazda giriş yapmak eski cihazdaki oturumu sonlandırır.
+
+| Plan | İçerik |
+|---|---|
+| **Deneme** (ücretsiz) | Üretim başına sınırlı satır (varsayılan 1) - satın almadan önce bilgisayarınızın iyi çalıştığını görmeye yeter |
+| **Ücretli plan** | Sınırsız satır, **Oluşturma kuyruğu**, **Çeviri** sayfası, **MCP & REST API** |
+
+- Fiyatlar uygulama içinde görünür ve ödeme orada yapılır: **Ayarlar** → **Hesap ve plan** → **Plan satın al**. Planlar süre bazlıdır, otomatik yenilenmez ve giriş yaptığınız Google hesabında etkinleşir.
+- Ücretli plan yalnızca Voice Studio'ya aittir ve G-Labs Studio Plus/Max'tan **ayrıdır**.
+- Ödemeden sonraki ilk **24 saat** içinde iade mümkündür - bkz. [İade politikası](https://duckspace.net/refunds.html#en). Bilgisayarınızın kaldırabildiğinden emin olmak için önce ücretsiz denemeyi çalıştırın.
+
+---
+
+## Gereksinimler ve ayrıntılar
+
+| | |
+|---|---|
+| **İşletim sistemi** | Windows 10/11 64-bit · Apple Silicon üzerinde macOS 12+ (Intel Mac desteklenmez) |
+| **RAM ve disk** | Windows'ta en az 8 GB, Mac'te en az 16 GB RAM · 16 GB veya daha fazla RAM ve 20 GB boş SSD alanı önerilir |
+| **Ekran kartı** | Windows: CUDA destekli NVIDIA kart, RTX 2060 veya daha yeni (CUDA 12.8 destekli sürücü); kararlı çalışma için 12 GB VRAM'li RTX 3060 veya üzeri önerilir. Mac: 16 GB RAM'li Apple Silicon M1 veya daha yenisi, Metal ile. GTX 10 serisi gibi eski kartlar CPU'ya düşer - yaklaşık 5-10 kat yavaş, yalnızca uygulamayı denemek için uygundur. |
+| **Yapay zekâ modelleri** | İlk açılışta birkaç GB indirilir; sonrasında ses üretimi ve yazıya dökme bilgisayarınızda çalışır |
+| **Ağ ve hesap** | Lisans denetimi için internet ve Google ile giriş gerekir. Çeviri sekmesi ayrıca bir LLM sağlayıcısı ister (9Router, Claude CLI, Antigravity veya Codex). |
+| **Arayüz dilleri** | 9: Tiếng Việt, English, Português, Türkçe, 简体中文, हिन्दी, বাংলা, اردو, Русский |
+| **Dağıtım** | Windows: dijital olarak imzalı bir .exe yükleyici · macOS: bir .dmg. Yeni sürümler arka planda indirilir ve uygulamayı kapattığınızda kurulur. |
+| **Kurulum** | Windows'ta uygulama DUCKMARTIANS tarafından dijital olarak imzalıdır (yeni bir sürümde yine de SmartScreen çıkarsa *Ek bilgi → Yine de çalıştır* seçeneğine tıklayın); macOS'ta ilk seferde sağ tıklayın → *Aç*. |
 
 ---
 
@@ -337,3 +345,64 @@ Ses kitaplığınızı başka bir bilgisayara taşımak için ses kitaplığı p
 📖 [Ürün sayfası](https://duckspace.net/en/voice-studio/) · [Değişiklik günlüğü](CHANGELOG.md) · [Discord](https://discord.gg/munMZEBMw5)
 
 © 2026 Duck Martians AI Labs. Tüm hakları saklıdır.
+
+---
+
+## Sık sorulan sorular
+
+**Ücretsiz kullanabilir miyim?**<br>
+Evet - deneme sürümü Google ile giriş ister ve üretim başına satır sayısını sınırlar (varsayılan 1); satın almadan önce bilgisayarınızda iyi çalıştığını görmeye yeter. Ücretli plan sınırı kaldırır, Çeviri ile MCP &amp; REST API'yi açar.
+
+**NVIDIA kart olmadan çalışır mı?**<br>
+Evet - uygulama uyumsuz ekran kartını algılar ve onun yerine çok çekirdekli CPU'da çalışır; GPU'ya göre yaklaşık 5-10 kat yavaştır. Mac'te yalnızca Apple Silicon (M1/M2/M3/M4…) desteklenir.
+
+**Sesim bir sunucuya gönderiliyor mu?**<br>
+Hayır. Modeller indirildikten sonra ses üretimi ve yazıya dökme bilgisayarınızda çalışır. Yalnızca Çeviri sekmesi altyazı metnini seçtiğiniz LLM sağlayıcısına gönderir. Lisans sunucusu yalnızca hesap bilgilerini ve bir cihaz kimliğini alır - bkz. [Gizlilik Politikası](https://duckspace.net/privacy.html#en).
+
+**Bir hesap kaç bilgisayarda çalışır?**<br>
+Aynı anda bir tanesinde - başka bir cihazda giriş yapmak eski cihazdaki oturumu sonlandırır.
+
+**G-Labs Studio Plus/Max gerekiyor mu?**<br>
+Hayır. Voice Studio'nun kendi planı vardır; aynı Google hesabında ayrıca satın alınır ve yenilenir.
+
+**Sonuçlar nereye kaydediliyor?**<br>
+Belgeler klasörünüze: hem Windows'ta hem macOS'ta `Documents/G-Labs Voice Studio`; Ayarlar'dan değiştirebilirsiniz. Ayarlar ve ses kitaplığı, işletim sisteminin uygulama verileri klasöründe durur.
+
+**İlk açılış neden yavaş?**<br>
+İlk açılışta Windows/macOS 30-60 saniye sürebilen bir güvenlik taraması yapar; sonraki açılışlar daha hızlıdır.
+
+**macOS uygulamanın "hasarlı" olduğunu mu söylüyor?**<br>
+Uygulama Apple tarafından imzalanmamıştır. Sağ tıklayın → *Aç* ya da `xattr -cr "/Applications/G-Labs Voice Studio.app"` komutunu çalıştırın.
+
+**n8n/Zapier bağlayabilir miyim?**<br>
+Evet, ücretli plandaki REST API ile (varsayılan bağlantı noktası 8766). Varsayılan olarak yalnızca bu bilgisayar çağırabilir; yerel ağınıza açarsanız API anahtarı şifrelenmemiş HTTP üzerinden gider.
+
+**Fiyatları nerede görüp ödeme yapabilirim?**<br>
+Fiyatları uygulama içinde görür ve oradan satın alırsınız (Ayarlar → Hesap ve plan). Plan, giriş yaptığınız Google hesabında etkinleşir.
+
+**Para iadesi alabilir miyim?**<br>
+Evet, ödemeden sonraki ilk 24 saat içinde - önce deneme sürümüyle bilgisayarınızı test edin. Ayrıntılar [İade Politikası](https://duckspace.net/refunds.html#en) sayfasında.
+
+---
+
+## Belgeler
+
+- [Ayrıntılı kılavuz (İngilizce)](docs/GUIDE.md)
+- [Değişiklik günlüğü (Vietnamca)](CHANGELOG.md)
+- [MCP ve REST API başvurusu (İngilizce)](WEBHOOK_INTEGRATION.en.md)
+
+---
+
+## Diğer araçlar
+
+- [G-Labs Voiceover](https://duckspace.net/en/voiceover/)
+- [G-Labs Story Machine](https://duckspace.net/en/story-machine/)
+- [G-Labs Studio](https://duckspace.net/en/g-labs-studio/)
+- [G-Labs Music Forge](https://duckspace.net/en/music-forge/)
+- [Tüm uygulamaları gör](https://duckspace.net/en/apps/)
+
+---
+
+<p align="center"><a href="https://duckspace.net/en/">duckspace.net</a> · <a href="https://www.youtube.com/@duckmartians">YouTube</a> · <a href="https://t.me/+eXFkN4vi1Tg3Zjg9">Telegram</a></p>
+
+<sub>G-Labs Voice Studio bağımsız bir yazılımdır; NVIDIA, Apple, Google, Anthropic, OpenAI, n8n, Zapier veya Make ile bağlantılı değildir ve onlar tarafından onaylanmaz. Ürün adları ilgili sahiplerinin ticari markalarıdır. Klonladığınız her ses için gerekli haklara sahip olmak sizin sorumluluğunuzdadır.</sub>

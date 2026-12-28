@@ -3,8 +3,8 @@
 <p align="center"><b>آپ کے اپنے کمپیوٹر پر چلنے والی AI آواز کی ڈیسک ٹاپ ایپ - چند سیکنڈ کی آڈیو سے آواز کلون کریں، کئی زبانوں میں متن پڑھوائیں، کئی آوازوں والے مکالمے بنائیں، آڈیو/ویڈیو سے سب ٹائٹل نکالیں اور AI سے سب ٹائٹل کا ترجمہ کریں۔</b></p>
 
 <p align="center">
-  <a href="README.md">Tiếng Việt</a> ·
-  <a href="README.en.md">English</a> ·
+  <a href="README.md">English</a> ·
+  <a href="README.vi.md">Tiếng Việt</a> ·
   <a href="README.pt-BR.md">Português</a> ·
   <a href="README.tr.md">Türkçe</a> ·
   <a href="README.zh-CN.md">简体中文</a> ·
@@ -19,7 +19,12 @@
   <a href="https://apps.microsoft.com/detail/XPFMB54DHFL7QS"><img alt="Microsoft Store" src="https://img.shields.io/badge/Download-Microsoft%20Store-0067B8?style=for-the-badge&logo=data:image/svg%2bxml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0iI2ZmZiI%2BPHBhdGggZD0iTTAgMGgxMS40djExLjRIMHpNMTIuNiAwSDI0djExLjRIMTIuNnpNMCAxMi42aDExLjRWMjRIMHpNMTIuNiAxMi42SDI0VjI0SDEyLjZ6Ii8%2BPC9zdmc%2B&logoColor=white"></a><br>
   <a href="https://glab.duckmartians.info/download/voice/mac-arm64"><img alt="macOS (Apple Silicon) کے لیے ڈاؤن لوڈ کریں" src="https://img.shields.io/badge/Download-macOS%20Apple%20Silicon-000000?style=for-the-badge&logo=apple&logoColor=white"></a><br>
   <a href="https://www.youtube.com/watch?v=QRePw0wIGKI"><img alt="YouTube پر ٹیوٹوریل ویڈیو" src="https://img.shields.io/badge/YouTube-%D9%B9%DB%8C%D9%88%D9%B9%D9%88%D8%B1%DB%8C%D9%84%20%D9%88%DB%8C%DA%88%DB%8C%D9%88-FF0000?style=for-the-badge&logo=youtube&logoColor=white"></a>
+  <a href="https://duckspace.net/en/voice-studio/"><img alt="duckspace.net" src="https://img.shields.io/badge/Website-duckspace.net-E8590C?style=for-the-badge"></a>
 </p>
+
+<p align="center"><a href="https://duckspace.net/en/voice-studio/"><img alt="G-Labs Voice Studio - Local AI voice cloning and text to speech" src="docs/screenshots/en/cover.webp" width="860"></a></p>
+
+<p align="center"><b><a href="https://duckspace.net/en/voice-studio/">duckspace.net/en/voice-studio</a></b></p>
 
 ---
 

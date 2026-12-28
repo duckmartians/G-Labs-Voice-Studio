@@ -18,7 +18,7 @@
   <a href="https://glab.duckmartians.info/download/voice/win"><img alt="Windows کے لیے ڈاؤن لوڈ کریں" src="https://img.shields.io/badge/Download-Windows-0078D6?style=for-the-badge&logo=data:image/svg%2bxml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0iI2ZmZiI%2BPHBhdGggZD0iTTAgMGgxMS40djExLjRIMHpNMTIuNiAwSDI0djExLjRIMTIuNnpNMCAxMi42aDExLjRWMjRIMHpNMTIuNiAxMi42SDI0VjI0SDEyLjZ6Ii8%2BPC9zdmc%2B&logoColor=white"></a>&nbsp;
   <a href="https://apps.microsoft.com/detail/XPFMB54DHFL7QS"><img alt="Microsoft Store" src="https://img.shields.io/badge/Download-Microsoft%20Store-0067B8?style=for-the-badge&logo=data:image/svg%2bxml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0iI2ZmZiI%2BPHBhdGggZD0iTTAgMGgxMS40djExLjRIMHpNMTIuNiAwSDI0djExLjRIMTIuNnpNMCAxMi42aDExLjRWMjRIMHpNMTIuNiAxMi42SDI0VjI0SDEyLjZ6Ii8%2BPC9zdmc%2B&logoColor=white"></a>
   <a href="https://glab.duckmartians.info/download/voice/mac-arm64"><img alt="macOS (Apple Silicon) کے لیے ڈاؤن لوڈ کریں" src="https://img.shields.io/badge/Download-macOS%20Apple%20Silicon-000000?style=for-the-badge&logo=apple&logoColor=white"></a>
-  <a href="https://duckspace.net/en/voice-studio/"><img alt="ویب سائٹ" src="https://img.shields.io/badge/%D9%88%DB%8C%D8%A8%20%D8%B3%D8%A7%D8%A6%D9%B9-duckspace.net-E8590C?style=for-the-badge"></a>
+  <a href="https://duckspace.net/en/voice-studio/"><img alt="ویب سائٹ" src="https://img.shields.io/badge/Website-duckspace.net-E8590C?style=for-the-badge"></a>
 </p>
 
 <p align="center"><a href="https://duckspace.net/en/voice-studio/"><img alt="G-Labs Voice Studio - Local AI voice cloning and text to speech" src="docs/screenshots/en/cover.webp" width="860"></a></p>

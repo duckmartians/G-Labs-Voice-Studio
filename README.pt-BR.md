@@ -125,6 +125,8 @@ Na aba **Voz**, à direita, escolha uma **Voz salva** da biblioteca ou **Voz ale
 
 Clique em uma linha para editar o texto, adicionar uma pausa antes dela (**Pausa antes**) ou gerar de novo só essa linha (**Gerar de novo**); a linha do tempo abaixo reproduz a peça inteira, e você arrasta o cursor de reprodução para saltar pelo áudio. **Pronúncia** ensina o app a ler coisas como `25°C` ou `100%` (fica salvo para todos os roteiros futuros); **Etiquetas de expressão** inserem `[laughter]`, `[sigh]`… no texto. A velocidade de leitura e os 6 estilos de som ficam na aba **Ajustes**.
 
+<img alt="G-Labs Voice Studio: Ler Texto" src="docs/screenshots/en/tune.webp" width="760">
+
 ### 💬 Diálogo em Grupo
 
 <img alt="G-Labs Voice Studio: Diálogo em Grupo" src="docs/screenshots/en/dialogue.webp" width="760">
@@ -183,6 +185,8 @@ Três seções: **Modelos de IA**, **LLM de legendas** e **Hardware** (escolha d
 ### 🗒 Fila de renderização *(plano pago)*
 
 Em vez de gerar um roteiro e exportar à mão, clique em **Adicionar à fila** para salvar o roteiro + voz + configurações atuais como uma tarefa com **nome e pasta de saída próprios**. Clique em **Executar fila** e o app processa uma por uma, salvando os arquivos. Cada tarefa mostra `X/N frases` para você ver qual ficou faltando linhas por erro; **Recarregar** traz a tarefa de volta à aba para corrigir (linhas com falha marcadas com ❌). A fila sobrevive a fechar e reabrir o app.
+
+<img alt="G-Labs Voice Studio: Fila de renderização" src="docs/screenshots/en/queue.webp" width="760">
 
 ### 🔗 MCP &amp; REST API *(plano pago)*
 

@@ -125,6 +125,8 @@ Sağdaki **Ses** sekmesinde kitaplıktan bir **Kayıtlı ses** seçin ya da *cin
 
 Metnini düzenlemek, öncesine bir duraklama eklemek (**Önce ara**) veya yalnızca o satırı yeniden üretmek (**Yeniden üret**) için bir satıra tıklayın; aşağıdaki zaman çizelgesi parçanın tamamını çalar, oynatma imlecini sürükleyerek istediğiniz yere atlayın. **Telaffuz**, uygulamaya `25°C` veya `100%` gibi ifadelerin nasıl okunacağını öğretir (sonraki tüm senaryolar için saklanır); **İfade etiketleri** metne `[laughter]`, `[sigh]`… ekler. Okuma hızı ve 6 ses stili **Ayarlar** sekmesindedir.
 
+<img alt="G-Labs Voice Studio: Metin Okuma" src="docs/screenshots/en/tune.webp" width="760">
+
 ### 💬 Grup Diyaloğu
 
 <img alt="G-Labs Voice Studio: Grup Diyaloğu" src="docs/screenshots/en/dialogue.webp" width="760">
@@ -183,6 +185,8 @@ Tüm sesleriniz tek yerde: ad / açıklama / etiketlere göre arayın, **Tümü 
 ### 🗒 Oluşturma kuyruğu *(ücretli plan)*
 
 Bir senaryoyu üretip elle dışa aktarmak yerine, mevcut senaryo + ses + ayarları **kendi adı ve çıkış klasörü** olan bir iş olarak kaydetmek için **Kuyruğa ekle**'a tıklayın. **Kuyruğu çalıştır** ile uygulama işleri tek tek yapar ve dosyaları kaydeder. Her iş `X/N cümle` gösterir; böylece hangisinde hata nedeniyle satır eksik kaldığını görürsünüz; **Yeniden yükle** işi düzeltmek için sekmesine geri getirir (başarısız satırlar ❌ ile işaretlenir). Kuyruk, uygulamayı kapatıp yeniden açtığınızda da korunur.
+
+<img alt="G-Labs Voice Studio: Oluşturma kuyruğu" src="docs/screenshots/en/queue.webp" width="760">
 
 ### 🔗 MCP &amp; REST API *(ücretli plan)*
 

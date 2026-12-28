@@ -137,9 +137,13 @@ Claude Code, Codex, Cursor and Claude Desktop can run the app over MCP; paste on
 
 13 expression tags such as `[laughter]` and `[sigh]` inserted right into the text; 6 audio modes (Broadcast, Cinematic, Podcast, Warm, Bright, Raw); a pronunciation dictionary that remembers how to read things like `25°C` or `m²`.
 
+<img alt="G-Labs Voice Studio: Audio fine-tuning" src="docs/screenshots/en/tune.webp" width="760">
+
 ### Render queue
 
 Queue several jobs, each with its own script, voice, settings and output folder; the app runs them one by one and saves the files, and the queue survives an app restart (paid plan).
+
+<img alt="G-Labs Voice Studio: Render queue" src="docs/screenshots/en/queue.webp" width="760">
 
 ---
 

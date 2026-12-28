@@ -137,9 +137,13 @@ Claude Code, Codex, Cursor, Claude Desktop điều khiển ứng dụng tạo gi
 
 13 thẻ biểu cảm như `[laughter]`, `[sigh]` chèn thẳng vào văn bản; 6 chế độ âm thanh (Phát thanh, Điện ảnh, Podcast, Ấm, Sáng, Nguyên bản); từ điển phát âm ghi nhớ cách đọc những ký hiệu như `25°C`, `m²`.
 
+<img alt="G-Labs Voice Studio: Tinh chỉnh âm thanh" src="docs/screenshots/vi/tune.webp" width="760">
+
 ### Hàng chờ tạo
 
 Xếp nhiều việc, mỗi việc có kịch bản, giọng, cài đặt và thư mục lưu riêng; ứng dụng tự chạy lần lượt và lưu tệp, đóng ứng dụng mở lại hàng chờ vẫn còn (gói trả phí).
+
+<img alt="G-Labs Voice Studio: Hàng chờ tạo" src="docs/screenshots/vi/queue.webp" width="760">
 
 ---
 

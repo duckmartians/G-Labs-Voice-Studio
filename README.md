@@ -18,7 +18,7 @@
   <a href="https://glab.duckmartians.info/download/voice/win"><img alt="Tải về cho Windows" src="https://img.shields.io/badge/T%E1%BA%A3i%20v%E1%BB%81-Windows-0078D6?style=for-the-badge&logo=data:image/svg%2bxml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0iI2ZmZiI%2BPHBhdGggZD0iTTAgMGgxMS40djExLjRIMHpNMTIuNiAwSDI0djExLjRIMTIuNnpNMCAxMi42aDExLjRWMjRIMHpNMTIuNiAxMi42SDI0VjI0SDEyLjZ6Ii8%2BPC9zdmc%2B&logoColor=white"></a>&nbsp;
   <a href="https://apps.microsoft.com/detail/XPFMB54DHFL7QS"><img alt="Tải về từ Microsoft Store" src="https://img.shields.io/badge/T%E1%BA%A3i%20v%E1%BB%81-Microsoft%20Store-0067B8?style=for-the-badge&logo=data:image/svg%2bxml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0iI2ZmZiI%2BPHBhdGggZD0iTTAgMGgxMS40djExLjRIMHpNMTIuNiAwSDI0djExLjRIMTIuNnpNMCAxMi42aDExLjRWMjRIMHpNMTIuNiAxMi42SDI0VjI0SDEyLjZ6Ii8%2BPC9zdmc%2B&logoColor=white"></a><br>
   <a href="https://glab.duckmartians.info/download/voice/mac-arm64"><img alt="Tải về cho macOS (Apple Silicon)" src="https://img.shields.io/badge/T%E1%BA%A3i%20v%E1%BB%81-macOS%20Apple%20Silicon-000000?style=for-the-badge&logo=apple&logoColor=white"></a><br>
-  <a href="https://www.youtube.com/watch?v=3J8GdUEfFlI"><img alt="Video hướng dẫn trên YouTube" src="https://img.shields.io/badge/YouTube-Video%20h%C6%B0%E1%BB%9Bng%20d%E1%BA%ABn-FF0000?style=for-the-badge&logo=youtube&logoColor=white"></a>
+  <a href="https://www.youtube.com/watch?v=QRePw0wIGKI"><img alt="Video hướng dẫn trên YouTube" src="https://img.shields.io/badge/YouTube-Video%20h%C6%B0%E1%BB%9Bng%20d%E1%BA%ABn-FF0000?style=for-the-badge&logo=youtube&logoColor=white"></a>
 </p>
 
 ---

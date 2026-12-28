@@ -15,9 +15,9 @@
 </p>
 
 <p align="center">
-  <a href="https://drive.google.com/drive/u/0/folders/1BOH-3lF_rGu8QU4b07pt203a-WdOAb-G"><img alt="Download for Windows" src="https://img.shields.io/badge/Download-Windows-0078D6?style=for-the-badge&logo=data:image/svg%2bxml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0iI2ZmZiI%2BPHBhdGggZD0iTTAgMGgxMS40djExLjRIMHpNMTIuNiAwSDI0djExLjRIMTIuNnpNMCAxMi42aDExLjRWMjRIMHpNMTIuNiAxMi42SDI0VjI0SDEyLjZ6Ii8%2BPC9zdmc%2B&logoColor=white"></a>&nbsp;
+  <a href="https://glab.duckmartians.info/download/voice/win"><img alt="Download for Windows" src="https://img.shields.io/badge/Download-Windows-0078D6?style=for-the-badge&logo=data:image/svg%2bxml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0iI2ZmZiI%2BPHBhdGggZD0iTTAgMGgxMS40djExLjRIMHpNMTIuNiAwSDI0djExLjRIMTIuNnpNMCAxMi42aDExLjRWMjRIMHpNMTIuNiAxMi42SDI0VjI0SDEyLjZ6Ii8%2BPC9zdmc%2B&logoColor=white"></a>&nbsp;
   <a href="https://apps.microsoft.com/detail/XPFMB54DHFL7QS"><img alt="Download from Microsoft Store" src="https://img.shields.io/badge/Download-Microsoft%20Store-0067B8?style=for-the-badge&logo=data:image/svg%2bxml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0iI2ZmZiI%2BPHBhdGggZD0iTTAgMGgxMS40djExLjRIMHpNMTIuNiAwSDI0djExLjRIMTIuNnpNMCAxMi42aDExLjRWMjRIMHpNMTIuNiAxMi42SDI0VjI0SDEyLjZ6Ii8%2BPC9zdmc%2B&logoColor=white"></a><br>
-  <a href="https://drive.google.com/drive/u/0/folders/1iEAUo5XOcr_3VmDoqIaiuq-zG8BLnxta"><img alt="Download for macOS (Apple Silicon)" src="https://img.shields.io/badge/Download-macOS%20Apple%20Silicon-000000?style=for-the-badge&logo=apple&logoColor=white"></a><br>
+  <a href="https://glab.duckmartians.info/download/voice/mac-arm64"><img alt="Download for macOS (Apple Silicon)" src="https://img.shields.io/badge/Download-macOS%20Apple%20Silicon-000000?style=for-the-badge&logo=apple&logoColor=white"></a><br>
   <a href="https://www.youtube.com/watch?v=3J8GdUEfFlI"><img alt="Tutorial video on YouTube" src="https://img.shields.io/badge/YouTube-Tutorial%20video-FF0000?style=for-the-badge&logo=youtube&logoColor=white"></a>
 </p>
 
@@ -27,12 +27,12 @@
 
 ### Step 1 - Choose the right build for your computer
 
-Builds are distributed through the official Google Drive folders:
+Get the latest version from [duckspace.net](https://duckspace.net/en/voice-studio/) or with the links below:
 
-| Your computer | Google Drive | Note |
+| Your computer | Download | Note |
 |---|---|---|
-| 🪟 **Windows 10/11 (64-bit)** | [Windows](https://drive.google.com/drive/u/0/folders/1BOH-3lF_rGu8QU4b07pt203a-WdOAb-G) | A `.zip` - extract and run, no installer |
-| 🍎 **Mac with Apple chip (M1/M2/M3/M4…)** | [macOS Apple Silicon](https://drive.google.com/drive/u/0/folders/1iEAUo5XOcr_3VmDoqIaiuq-zG8BLnxta) | A `.dmg`, requires macOS 12 or later |
+| 🪟 **Windows 10/11 (64-bit)** | [Windows](https://glab.duckmartians.info/download/voice/win) · [Microsoft Store](https://apps.microsoft.com/detail/XPFMB54DHFL7QS) | Signed installer, no administrator rights needed |
+| 🍎 **Mac with Apple chip (M1/M2/M3/M4…)** | [macOS Apple Silicon](https://glab.duckmartians.info/download/voice/mac-arm64) | A `.dmg`, requires macOS 12 or later |
 
 > **Intel Macs are not supported** - there is only an Apple Silicon build. Not sure which chip your Mac has? Click the  menu → **About This Mac**: a **Chip** line reading "Apple M…" works; a **Processor** line reading "Intel…" does not.
 
@@ -41,12 +41,13 @@ Builds are distributed through the official Google Drive folders:
 <details open>
 <summary><b>🪟 On Windows</b></summary>
 
-1. Download the Windows `.zip` (for example `G-Labs-Voice-Studio-v2.0.3-win.zip`) and **extract** it to any folder - the drive needs at least 10 GB free (the AI models downloaded later take several GB).
-2. Open the extracted folder and run **`G-Labs-Voice-Studio.exe`** (the exe sits next to the files it needs in this folder - don't move or delete them).
-3. `G-Labs-Voice-Studio.exe` is digitally signed by **DUCKMARTIANS**. If **"Windows protected your PC"** (SmartScreen) still appears for a brand-new version, check that the publisher shows DUCKMARTIANS, then click **More info** → **Run anyway**.
-4. **Create a shortcut:** right-click `G-Labs-Voice-Studio.exe` → **Send to** → **Desktop (create shortcut)** so you can open it quickly next time.
+1. Open the downloaded **`G-Labs-Voice-Studio-setup.exe`** and follow the installer to the end. It installs for your Windows account only, so it needs no administrator rights. The drive needs at least 10 GB free (the AI models downloaded later take several GB).
+2. The installer is digitally signed by **DUCKMARTIANS**. If **"Windows protected your PC"** (SmartScreen) still appears for a brand-new version, check that the publisher shows DUCKMARTIANS, then click **More info** → **Run anyway**.
+3. Open the app from the **Start Menu**. If you also want a Desktop shortcut, tick that option in the installer.
 
 > ⏳ **The first launch can take 30-60 seconds** (the splash screen sits still) while Windows security-scans the app and the graphics libraries. Wait, don't close it - later launches are faster.
+
+> 📦 **Using an older zip version?** Just run the installer: your settings, voices and downloaded models are kept. Move any audio you need out of the `output` folder inside the old extracted folder, then you can delete that folder.
 
 </details>
 
@@ -65,17 +66,19 @@ Builds are distributed through the official Google Drive folders:
 
 </details>
 
+> 🔄 **Updates:** from version 2.0.7 the app downloads new versions in the background and tells you when one is ready. Click **Close and open the new version**: on Windows the app closes, updates and opens again by itself; on macOS the new `.dmg` opens and you drag the app into Applications to replace the old one. The Microsoft Store version is updated by the Store.
+
 ### Step 3 - Sign in & choose a plan
 
-**You need to sign in with Google** (Settings ⚙️ → **License Accounts** tab → **Login with Google**) so the app can check your license. One account runs on **one computer at a time** - signing in on another device ends the session on the old one.
+**You need to sign in with Google** (**Settings** → **Account and plan** → **Login with Google**) so the app can check your license. One account runs on **one computer at a time** - signing in on another device ends the session on the old one.
 
-| Plan | Price | Includes |
-|---|---|---|
-| **Trial** | Free | Limited rows per generation (1 by default) - enough to check your machine runs well before buying |
-| **Studio plan** | 1 month $5 · 6 months $25 · 1 year $50 (100,000đ / 500,000đ / 1,000,000đ by VietQR) | Unlimited rows, **Render queue**, **Translate** tab, **Webhook API** |
+| Plan | Includes |
+|---|---|
+| **Trial** (free) | Limited rows per generation (1 by default) - enough to check your machine runs well before buying |
+| **Paid plan** | Unlimited rows, **Render queue**, **Translate** page, **MCP & REST API** |
 
-- Buy inside the app (Settings → **License Accounts**) by **VietQR bank transfer**, **PayPal** (international card) or **USDT**. Plans are time-based, don't auto-renew, and are activated on the Google account you sign in with.
-- The Studio plan belongs to Voice Studio only and is **separate** from G-Labs Studio Plus/Max.
+- Prices are shown and paid inside the app: **Settings** → **Account and plan** → **Get a plan**. Plans are time-based, don't auto-renew, and are activated on the Google account you sign in with.
+- The paid plan belongs to Voice Studio only and is **separate** from G-Labs Studio Plus/Max.
 - Refunds are available within the first **24 hours** after payment - see the [Refund policy](https://duckspace.net/refunds.html#en). Run the free trial first to make sure your machine handles it smoothly.
 
 ---
@@ -83,10 +86,10 @@ Builds are distributed through the official Google Drive folders:
 ## First run
 
 1. **Open the app and pick an interface language** on the welcome screen (change it later in Settings).
-2. **Sign in with Google** - Settings ⚙️ → **License Accounts** → **Login with Google**.
+2. **Sign in with Google** - **Settings** → **Account and plan** → **Login with Google**.
 3. **Download the voice model** - open the **Model Manager** tab (or follow the app's prompt) and download the AI voice model (several GB, one time only). Speech-recognition models download separately the first time you use them.
-4. **Open the Read Text tab**, choose the **output language** and pick a voice from the library (30 built-in voices).
-5. Paste your text → **Add to Table** → **Start**. Preview each line, then click **Export Audio** to save the file (with an `.srt` subtitle by default).
+4. **Open the Read Text tab**, choose the **Reading language** and pick a voice from the library (30 built-in voices).
+5. Paste your text → **Add to Table** → **Generate**. Preview each line, then click **Export** to save the file (with an `.srt` subtitle by default).
 
 ---
 
@@ -102,21 +105,21 @@ Builds are distributed through the official Google Drive folders:
 - **Multilingual output** - Vietnamese, English, Chinese, Japanese, Korean, French, German, Spanish and many more.
 - **Multi-voice dialogue** - `<Name>: line` scripts, each character with its own voice and speed.
 - **Voice changer & dubbing** - load a video, recognise the speech or bring translated subtitles, and re-voice every line inside its original time slot; export audio or a video with the voice replaced, keeping the original music.
-- **Subtitle extraction** - transcribe MP3, WAV, M4A, FLAC, MP4, MOV…; export TXT or SRT with word-level timing.
-- **AI subtitle translation** *(Studio plan)* - translate or proofread `.srt`, `.vtt`, `.ass`, `.sbv`, `.txt`; timings and line count stay exactly the same.
+- **Subtitle extraction** - transcribe MP3, WAV, M4A, FLAC, MP4, MOV…; export SRT, VTT or TXT with word-level timing.
+- **AI subtitle translation** *(paid plan)* - translate or proofread `.srt`, `.vtt`, `.ass`, `.sbv`, `.txt`; timings and line count stay exactly the same.
 - **Voice library** - its own page: 30 built-in voices, save your own, preview any voice with a line you type, pin ⭐ favourites, back up / restore as `.vcp` files.
 - **Audio fine-tuning** - 6 processing modes, volume levelling, 13 expression tags, a pronunciation dictionary that remembers how to read `100%`, `25°C`, `m²`.
 - **Flexible export** - WAV or MP3, one merged file or one file per sentence, with `.srt`; download a single line with its ⬇ button.
-- **Render queue** *(Studio plan)* - queue several scripts; the app runs them one by one and saves the files.
-- **Webhook API** *(Studio plan)* - a local REST server for n8n, Make, Zapier, Python/cURL or AI agents.
+- **Render queue** *(paid plan)* - queue several scripts; the app runs them one by one and saves the files.
+- **MCP & REST API** *(paid plan)* - connect AI agents (Claude Code, Codex, Cursor, Claude Desktop...) by pasting one sentence, or call the local REST API from cURL, Python, n8n or Make.
 - **Handles your hardware** - an incompatible graphics card falls back to CPU with a clear notice; GPU memory is released automatically when idle.
-- **9 interface languages** - Tiếng Việt, English, Português, Türkçe, 简体中文, हिन्दी, বাংলা, اردو, Русский.
+- **9 interface languages** - Tiếng Việt, English, Português, Türkçe, 简体中文, हिन्दी, বাংলা, اردو, Русский. The app follows your system's light or dark theme.
 
 ---
 
 ## Pages
 
-Pages sit in the left sidebar, grouped as **Create audio** (Read Text, Group Dialogue, Voice changer) · **Subtitles** (Extract, Translate) · **Voices** (Voice Clone, Voice library) · **System** (Model Manager, Webhook API, Queue). The voice pages share one rhythm: pick the **Reading language** in the toolbar → paste text into **Source text** or **Import** a `.txt` / `.srt` → **Add to Table** (the app splits sentences the way you choose, **Smart merge** by default) → **Generate** → preview and fix single lines → **Export**.
+Pages sit in the left sidebar: Read Text, Group Dialogue, Voice changer, Extract Subtitles, Translate, Voice Clone, Voice library, Model Manager, MCP & REST API and Queue, with Settings at the bottom. The voice pages share one rhythm: pick the **Reading language** in the toolbar → paste text into **Source text** or **Import** a `.txt` / `.srt` → **Add to Table** (the app splits sentences the way you choose, **Smart merge** by default) → **Generate** → preview and fix single lines → **Export**.
 
 ### 🔊 Voice Clone
 
@@ -165,20 +168,20 @@ The monitor lets you compare **Original / New voice / New voice + bed** (the mus
 
 ![Extract Subtitles](docs/screenshots/en/asr.webp)
 
-Choose an audio/video file (MP3, WAV, M4A, FLAC, MP4, MOV…), the spoken language and a recognition model (Tiny → Large v3, each showing the VRAM it needs), then run it. Subtitle lines are built from word timestamps and break at real pauses / sentence ends / a character cap; change the *max characters, max seconds, pause threshold* boxes and the table updates instantly, no re-transcription needed. Edit right in the table and export `.txt` or `.srt`.
+Choose an audio/video file (MP3, WAV, M4A, FLAC, MP4, MOV…), the spoken language and a recognition model (Tiny → Large v3, each showing the VRAM it needs), then click **Transcribe**. Subtitle lines are built from word timestamps and break at real pauses / sentence ends / a character cap; change the **Max per line**, **Longest line** and **Break on pause** boxes and the table updates instantly, no re-transcription needed. Edit right in the table and export `.srt`, `.vtt` or `.txt`.
 
-### 🌐 Translate *(Studio plan)*
+### 🌐 Translate *(paid plan)*
 
 ![Translate](docs/screenshots/en/srt.webp)
 
 Translate subtitles into another language or proofread spelling and line breaks - **only the text changes; timings and line count stay the same**.
 
-1. One-time setup in **Model Manager → LLM**: choose **9Router** (a gateway running on your machine - enter its address + API key), **Claude CLI**, **Antigravity** (`agy`) or **Codex CLI** (install and sign in). Each row has a **Guide** button with the install command; after installing, click **Refresh list** and the app detects it and lists its models.
-2. **Import** `.srt`, `.vtt`, `.ass`, `.sbv`, `.txt` - or **From Extract Subtitles**. A `.txt` file has no timings, so the app assigns provisional ones and tells you.
-3. Recommended: **Clean up text** joins fragments split mid-sentence (common in subtitles exported from video editors), with a preview such as *"120 lines → 68 lines"* before you **Apply**.
-4. Choose **Translate**, **Edit** or **Translate + Edit**, pick the target language and model, then **Start**.
-5. A **consistency table** locks names, terms and forms of address for the whole file and is sent with every chunk; you can edit it, and optionally stop to review it before translating.
-6. Check the **Result** column (lines the AI missed are marked ⚠ and keep the original text), choose **SRT / VTT / TXT** and **Export**.
+1. One-time setup in **Model Manager → Subtitle LLM**, pick one of three ways: a **command-line tool** (Claude CLI, Antigravity CLI or Codex CLI: click **Install automatically**, then **Sign in**), **9Router** (a gateway running on your machine, needs Node.js 20 or newer: click **Install automatically**, **Start**, then connect a model source in **Open dashboard**), or **Direct API** with your own key (DeepSeek, Gemini, OpenRouter, Groq, Qwen, Kimi, Mistral: the **Guide** button shows how to get a key). Click **Refresh list** if a new model does not show up.
+2. **Open file**: `.srt`, `.vtt`, `.ass`, `.sbv`, `.txt` - or **From Extract Subtitles**. A `.txt` file has no timings, so the app assigns provisional ones and tells you.
+3. Recommended: **Tidy lines before translating** joins fragments split mid-sentence (common in subtitles exported from video editors), with a preview such as *"120 lines → 68 lines"* before you **Apply**.
+4. Choose **Translate**, **Edit** or **Translate + Edit**, pick the target language and model, then click the run button (for example **Translate · 120 lines**).
+5. The **Consistency** table locks names, terms and forms of address for the whole file and is sent with every chunk; you can edit it, and optionally stop to review it before translating.
+6. Check the result column (lines the AI missed are marked ⚠ and keep the original text), choose **SRT / VTT / TXT** and **Export**.
 
 ### 🗂️ Voice library
 
@@ -190,17 +193,23 @@ All your voices in one place: search by name / description / tags, filter **All 
 
 ![Model Manager](docs/screenshots/en/model.webp)
 
-Three sections: **AI models**, **Subtitle LLM** and **Hardware** (GPU / CPU choice, free VRAM when idle). Under AI models, one row per model with its size and status: the AI voice model and the recognition sizes (Tiny, Base, Small, Turbo, Large v3). Download only what you need and change the **model folder** (for example to drive D to spare drive C - copy the old model folder across, or let the app download again). This is also where you set up the **LLM** provider for Translate and the **Auto-unload VRAM** timer.
+Three sections: **AI models**, **Subtitle LLM** and **Hardware** (GPU / CPU choice, free VRAM when idle). Under AI models, one row per model with its size and status: the AI voice model and the recognition sizes (Tiny, Base, Small, Turbo, Large v3). Download only what you need and change the **model folder** (for example to drive D to spare drive C - copy the old model folder across, or let the app download again). This is also where you set up the **LLM** provider for Translate and the **Free GPU memory after** timer.
 
-### 🗒 Render queue *(Studio plan)*
+### 🗒 Render queue *(paid plan)*
 
 Instead of generating one script and exporting by hand, click **Add to queue** to save the current script + voice + settings as a job with **its own name and output folder**. **Run queue** and the app works through them one by one, saving the files. Each job shows `X/N sentences` so you can see which one is missing lines due to errors; **Reload** brings a job back into its tab for fixing (failed lines are marked ❌). The queue survives closing and reopening the app.
 
-### 🔗 Webhook API *(Studio plan)*
+### 🔗 MCP & REST API *(paid plan)*
 
-![Webhook API](docs/screenshots/en/webhook.webp)
+![MCP & REST API](docs/screenshots/en/webhook.webp)
 
-A local REST server so n8n, Make, Zapier, Python/cURL or AI agents can generate voice automatically. Defaults to `127.0.0.1:8766` (this computer only), with an API key, a full **URL** box with a **Copy** button, an auto-start option and a live request log. Change the IP to `0.0.0.0` / a LAN IP to let other devices call it - the API key then travels over unencrypted HTTP. Full schema: [`docs/WEBHOOK_INTEGRATION.en.md`](docs/WEBHOOK_INTEGRATION.en.md).
+Connect AI agents (Claude Code, Codex, Cursor, Claude Desktop...) over **MCP** by pasting a single sentence, or call the REST API.
+
+- **MCP:** pick your agent, click **Copy** and paste the sentence into it. The agent sets up the connection by itself, then it can list your voices and generate speech for you. The sentence contains your API key, so only paste it into your own agent.
+- **REST API:** ready-made samples for **cURL**, **Python** and **n8n / Make**, plus a sentence for an AI agent that writes the code for you.
+- **Server:** runs at `127.0.0.1:8766` by default (this computer only), with an API key, an auto-start option and a request log. If it is off, clicking **Copy** in the MCP or REST API block turns it on. Change the IP to `0.0.0.0` / a LAN IP to let other devices call it - the API key then travels over unencrypted HTTP.
+
+Full reference: [`docs/WEBHOOK_INTEGRATION.en.md`](docs/WEBHOOK_INTEGRATION.en.md).
 
 ---
 
@@ -209,7 +218,7 @@ A local REST server so n8n, Make, Zapier, Python/cURL or AI agents can generate 
 <details>
 <summary><b>Audio mastering - 6 processing modes</b></summary>
 
-In the **Audio mastering** section of the three voice tabs (change it in one tab and the others follow):
+In the **Audio tuning** section of the three voice tabs (change it in one tab and the others follow):
 
 - 📻 **Broadcast** *(default)* - radio/podcast standard, warm, compressed.
 - 🎬 **Cinematic** - spacious reverb, gentle compression.
@@ -243,14 +252,14 @@ How strongly they come through varies by language and voice - try a short senten
 <details>
 <summary><b>Pronunciation dictionary</b></summary>
 
-Text with `%`, `$`, `°C`, `m²`, brand names…? Click **Fix pronunciation** before generating: the app asks how to read each symbol/word, you type the spelling once (e.g. `%` → `percent`) and it remembers it per output language.
+Text with `%`, `$`, `°C`, `m²`, brand names…? Open **Pronunciation** in the toolbar at any time to see the dictionary and add words with **+ Add word**. The app also asks before generating when it meets a new symbol or word: you type the reading once (e.g. `%` → `percent`) and it remembers it per output language.
 
 </details>
 
 <details>
 <summary><b>Speed & subtitles on export</b></summary>
 
-- **Reading Speed** is in *Advanced Settings*; the **Speed** control on the player previews faster/slower playback, and the exported file keeps that exact speed without pitch distortion.
+- **Reading speed** is in the **Settings** tab on the right, under *Advanced settings*; in Group Dialogue each voice has its own speed. The exported file keeps that speed without pitch distortion.
 - **Also export subtitles (.srt)** writes a matching `.srt` next to the audio, with timings from each sentence's real length after the speed adjustment.
 - **Fit speech to subtitle timing**: when the script came from an `.srt`, each line is sped up (max 1.8×) to fit its cue - never slowed down.
 
@@ -259,7 +268,7 @@ Text with `%`, `$`, `°C`, `m²`, brand names…? Click **Fix pronunciation** be
 <details>
 <summary><b>Automatic memory release</b></summary>
 
-Leave the app idle for a while (5 minutes by default) and the AI model is unloaded from VRAM/RAM to lighten your machine; it reloads on your next action. Change the time or turn it off in **Model Manager → Auto-unload VRAM**.
+Leave the app idle for a while (5 minutes by default) and the AI model is unloaded from VRAM/RAM to lighten your machine; it reloads on your next action. Change the time or turn it off in **Model Manager → Hardware → Free GPU memory after**.
 
 </details>
 
@@ -284,7 +293,7 @@ Leave the app idle for a while (5 minutes by default) and the AI model is unload
 
 | What | Windows | macOS |
 |---|---|---|
-| Exported audio (default) | `output\` inside the folder you extracted the app to | `~/Documents/G-Labs Voice Studio/output` |
+| Exported audio (default) | `Documents\G-Labs Voice Studio\output` | `~/Documents/G-Labs Voice Studio/output` |
 | Settings, sign-in session | `%APPDATA%\G-Labs Voice Studio` | `~/Library/Application Support/G-Labs Voice Studio` |
 | Your voice library | `%APPDATA%\G-Labs Voice Studio\voice_studio\voices` | `~/Library/Application Support/G-Labs Voice Studio/voice_studio/voices` |
 | AI models | `%APPDATA%\G-Labs Voice Studio\voice_studio\model` (or the folder you choose) | `~/Library/Application Support/G-Labs Voice Studio/voice_studio/model` (or the folder you choose) |
@@ -304,22 +313,22 @@ To move your voice library to another computer, use **backup/restore `.vcp`** in
 
 **"Switched to CPU" notice** - your graphics card isn't compatible (e.g. GTX 10-series). Everything still works, just slower; for speed you need an NVIDIA RTX 20-series or newer, or an Apple Silicon Mac.
 
-**Only 1 row is generated at a time** - you're on the trial. Buy the Studio plan for unlimited rows.
+**Only 1 row is generated at a time** - you're on the trial. Buy the paid plan for unlimited rows.
 
 **Signed out with a message that the account logged in on another device** - one account runs on one computer at a time; sign in again on the computer you want to use.
 
 **The cloned voice says the wrong words / drifts** - the *Sample text* must match the words in the sample exactly; pick a clear sample with little noise.
 
-**Special characters are read wrong (`100%`, `25°C`…)** - add how to read them under **Fix pronunciation**.
+**Special characters are read wrong (`100%`, `25°C`…)** - add how to read them under **Pronunciation**.
 
 **Drive C is filling up with models** - change the model folder in **Model Manager**, then copy the old model folder across or let the app download again.
 
-**No models to choose in the Translate tab** - install and sign in to an LLM provider (9Router, Claude CLI, Antigravity, Codex) following its **Guide** button, then click **Refresh list**.
+**No models to choose in the Translate tab** - in **Model Manager → Subtitle LLM**, install and sign in to a command-line tool (Claude CLI, Antigravity CLI, Codex CLI), set up 9Router or enter an API key, then click **Refresh list**.
 
-**Need detailed error information** - click **Detailed Logs** in the sidebar.
+**Need detailed error information** - open **Settings → Support → Logs → Open**.
 
 ---
 
-📖 [Product page](https://duckspace.net/en/voice-studio/) · [Guide](https://duckmartians.info/voice/guide/en/) · [Changelog](CHANGELOG.md) · [Discord](https://discord.gg/munMZEBMw5)
+📖 [Product page](https://duckspace.net/en/voice-studio/) · [Changelog](CHANGELOG.md) · [Discord](https://discord.gg/munMZEBMw5)
 
 © 2026 Duck Martians AI Labs. All rights reserved.

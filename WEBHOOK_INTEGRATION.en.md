@@ -1,11 +1,11 @@
-# G-Labs Voice Studio - Webhook API Integration Guide
+# G-Labs Voice Studio - MCP & REST API Integration Guide
 
 > Audience: developers, technical integrators, and AI agents.
-> Goal: everything needed to integrate the local Voice Studio Webhook REST API
-> correctly - endpoints, auth, request/response schemas, voice presets,
+> Goal: everything needed to integrate the local Voice Studio REST API correctly
+> and to connect AI agents over MCP (section 12) - endpoints, auth, request/response schemas, voice presets,
 > parameters, error handling, and the async (submit → poll → download) workflow.
 
-This document describes the API exposed by the **Webhook** tab of the **G-Labs
+This document describes the API exposed by the **MCP & REST API** page of the **G-Labs
 Voice Studio** desktop app (a zero-shot text-to-speech / voice-cloning studio).
 It lets external tools (n8n, Make.com, Zapier, custom scripts, AI agents) generate
 speech audio from text using voices you saved in the app's **Voice Bank**.
@@ -20,16 +20,16 @@ speech audio from text using voices you saved in the app's **Voice Bank**.
 - **This machine only, by default.** The API runs on `http://<ip>:<port>` and binds to
   `127.0.0.1` (loopback) out of the box - **no** other machine can reach it. Your
   integration should run on the same machine.
-- **To let other machines call in:** change the **IP** box in the Webhook tab to
+- **To let other machines call in:** change the **IP** box on the MCP & REST API page to
   `0.0.0.0` (listen on every interface) or a specific LAN IP. ⚠️ The **API key then
   travels over plain, unencrypted HTTP** - only do this on a trusted local network; put
   it behind a TLS reverse proxy before exposing it to the internet.
-- **Default port:** `8766` (configurable in the Webhook tab).
-- **You must start the server.** Open the app → **Webhook** tab → **Start**. The control
+- **Default port:** `8766` (configurable on the MCP & REST API page).
+- **You must start the server.** Open the app → **MCP & REST API** page → **Start**. The control
   row has an **IP** box, a **Port** box, a full **URL** box with a **Copy** button, and an
   **Auto-start server when app launches** checkbox (ticking it starts the server right
   away). While the server runs, IP and Port are locked - stop it first to change them.
-- **The API key** lives on the same tab (shown masked, with Copy and Generate buttons).
+- **The API key** lives on the same page (shown masked, with Copy and Generate buttons).
 - **You must save voices first.** Generation always uses a **`preset_id`** that
   points to a voice saved in the app's **Voice Bank**. List them with
   `GET /api/voices`; create them in the Voice Studio UI.
@@ -65,7 +65,7 @@ or
 Authorization: Bearer <your-api-key>
 ```
 
-- A key is **auto-generated on first launch** and shown in the **Webhook** tab.
+- A key is **auto-generated on first launch** and shown on the **MCP & REST API** page.
 - **If the operator has not set any key, the server is open** (no auth) - but the
   default is that a key exists. Treat the key as required.
 - Wrong/missing key (when one is configured) → `401 {"error": "Invalid or missing API key"}`.
@@ -85,6 +85,9 @@ CORS is enabled (`Access-Control-Allow-Origin: *`) with `OPTIONS` preflight hand
 | `GET`  | `/api/result/{task_id}` | ✅ | Get result (only once `completed`) |
 | `GET`  | `/api/files/{name}` | ❌ | Download a generated audio file |
 | `GET`  | `/api/tasks` | ✅ | List the 50 most recent tasks |
+| `GET`  | `/api/setup?key=<key>` | ✅ | Short REST guide for AI agents (Markdown, with the key and the voice list) |
+| `POST` | `/mcp` | ✅ | MCP server, see section 12 |
+| `GET`  | `/mcp/setup?key=<key>` | ✅ | Guide an agent follows to install the MCP server (Markdown) |
 
 Trailing slashes are tolerated (e.g. `/api/health/`).
 
@@ -167,7 +170,7 @@ Trailing slashes are tolerated (e.g. `/api/health/`).
 `http://127.0.0.1:<port>/api/files/<urlencoded-name>`. `GET` it (no API key needed)
 to download the raw audio bytes. `Content-Type` is set by extension
 (`audio/wav` or `audio/mpeg`). The file is stored locally on the machine running
-the app, in the **audio** subfolder of the save folder chosen in the Webhook tab's
+the app, in the **audio** subfolder of the save folder chosen in the MCP & REST API page's
 **Result storage** block (default `output/webhook/audio/`).
 
 ---
@@ -260,6 +263,7 @@ Top-level: `{ "voices": [...], "count": <int> }`.
 | `400` | `{"error": "Empty body"}` | POST with no body |
 | `400` | `{"error": "Invalid JSON body: ..."}` | POST with malformed JSON |
 | `401` | `{"error": "Invalid or missing API key"}` | Missing/invalid key (when one is set) |
+| `413` | `{"error": "Body too large (max 1048576 bytes)"}` | Request body over 1 MB |
 | `404` | `{"error": "Not found"}` | Unknown route |
 | `404` | `{"error": "Task <id> not found"}` | Unknown task in status/result |
 | `404` | `{"error": "File not found: <name>"}` | Unknown/expired file |
@@ -302,7 +306,8 @@ HTTP-level validation errors (`400`) are returned synchronously at submit time
 - **First-call model load.** The first request after launch may take longer (model
   load / download) and can fail if no model is available.
 - **Tasks are in-memory.** Task state and the `task_id` → result mapping live in the
-  running app; they are lost if the app restarts. Submit, poll, and download within
+  running app; they are lost if the app restarts. Finished tasks are kept for 1 hour
+  (the 200 most recent). Submit, poll, and download within
   the same app session.
 - **Files are local** (`<save folder>/audio/`, default `output/webhook/audio/`). The user
   can delete them with **Clean up** or let the app auto-delete files older than N days
@@ -414,7 +419,7 @@ console.log(url);
 ## 11. Quick checklist for an integrator / AI agent
 
 1. Make sure at least one voice is saved in the app's **Voice Bank**.
-2. Start the Webhook server in the app; copy the **port** (default `8766`) and **API key**.
+2. Start the server on the app's MCP & REST API page; copy the **port** (default `8766`) and **API key**.
 3. `GET /api/voices` → choose a `preset_id`.
 4. `POST /api/voice/design` with `{ preset_id, script, ... }` (both `script` and `preset_id` required).
 5. Read `task_id` from the `202` response.
@@ -423,3 +428,33 @@ console.log(url);
 8. On `failed`: read the `error` string (e.g. preset not found, model not loaded).
 9. Remember: generation is **serialized** (one at a time), and tasks live only in
    the current app session.
+
+---
+
+## 12. MCP for AI agents
+
+MCP runs together with the REST server: same port, same API key, same queue. There is nothing extra to turn on.
+
+**Quickest way:** open the **MCP & REST API** page, pick your agent (Claude Code, Codex, Cursor, Claude Desktop or another one),
+click **Copy** next to "Paste into ..." and paste it to the agent. The agent reads `/mcp/setup` and installs it by itself. If the
+server is off, that button starts it.
+
+**Manual setup:** Streamable HTTP, address `http://127.0.0.1:8766/mcp`, header `Authorization: Bearer <api-key>`. Claude Code example:
+
+```bash
+claude mcp add --transport http --scope user glabs-voice http://127.0.0.1:8766/mcp --header "Authorization: Bearer <api-key>"
+```
+
+| Tool | Arguments | What it does |
+|---|---|---|
+| `list_voices` | `search` | Voices in the Voice Bank: id, name, tags |
+| `list_languages` | `search` | Languages it can read (without `search`: the common ones) |
+| `generate_speech` | `text`*, `voice`*, `language`, `speed`, `format`, `num_step`, `guidance_scale`, `wait_seconds` | Generates speech, waits, returns the file path on this computer |
+| `get_task` | `task_id`*, `wait_seconds` | Waits for a task and returns its result |
+| `list_tasks` | `status`, `limit` | Recent tasks |
+
+- `voice` takes an id or the exact voice name. `text` is limited to 50,000 characters. Other ranges are those of section 5, but a
+  value outside them is refused right away.
+- `wait_seconds` defaults to 40, at most 50. When the task is not done yet the answer is `pending` / `running` with its `task_id`:
+  call `get_task` again.
+- Calls to `/mcp` from a foreign web page (an `Origin` header with an outside domain) are refused with `403`.

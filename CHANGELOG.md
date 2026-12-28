@@ -1,5 +1,33 @@
 # Changelog
 
+## v2.0.7 - duckmartians
+
+### Tính năng mới
+
+- Giao diện mới gọn hơn, sáng / tối theo hệ thống, màu nhấn theo Windows; Cài đặt gom về một trang.
+- Máy chủ MCP: Claude Code, Codex, Cursor, Claude Desktop điều khiển được ứng dụng để tạo giọng, chép một câu là cài xong. REST API có sẵn mẫu cURL, Python, n8n / Make.
+- Tự cập nhật trong ứng dụng: tải ngầm bộ cài, rớt mạng thì tải tiếp, tải xong bấm "Đóng và mở bản mới" là cài.
+- Cài Claude CLI, Antigravity CLI, Codex CLI và 9Router bằng một nút để dịch phụ đề.
+
+### Cải thiện
+
+- Hộp thanh toán đơn giản hơn: chọn thời hạn, chọn cách trả, luôn thấy hạn dùng mới; tiền về được báo ngay cả khi đã sang trang khác.
+- Từ điển phát âm mở được bất cứ lúc nào và tự thêm từ.
+- Ô chọn ngôn ngữ hiện tên theo ngôn ngữ giao diện, gõ tên tiếng Anh cũng tìm được.
+- Bố cục gọn ở cửa sổ nhỏ và khi phóng to màn hình; biểu tượng và chữ thẳng hàng ở mọi trang.
+- Card đồ hoạ không tương thích thì tự chuyển sang CPU.
+
+### Sửa lỗi
+
+- Hàng chờ không còn kẹt khi mô hình không nạp được hoặc bấm Dừng lúc đang nạp.
+- Hỏi trước khi xoá các câu đã tạo giọng; chữ sửa trên bảng không còn mất.
+- Dừng hoặc lỗi giữa chừng khi xuất không còn làm hỏng tệp cũ cùng tên.
+- Dịch phụ đề: nút Dừng ngắt ngay, hỏi trước khi bỏ kết quả chưa lưu, đọc được tệp SRT thiếu dòng trống.
+- Tách câu không còn cắt giữa số như 3,5 hay 1.250.000.
+- Sao chép giọng dùng ngay kết quả tách lời khỏi nhạc; Đổi giọng nghe thử đúng âm lượng.
+- Kết quả lưu vào Tài liệu\G-Labs Voice Studio, dễ tìm hơn; thư mục đã chọn không còn thì tự về mặc định, hàng chờ báo rõ lý do lỗi.
+- Gửi bản dịch từ Dịch phụ đề sang Đổi giọng tự chọn đúng ngôn ngữ đọc.
+
 ## v2.0.3 - duckmartians
 
 Video hướng dẫn đầy đủ: https://www.youtube.com/watch?v=3J8GdUEfFlI
@@ -57,16 +85,15 @@ Video hướng dẫn đầy đủ: https://www.youtube.com/watch?v=3J8GdUEfFlI
 
 ## v2.0.0 - duckmartians
 
-### Dịch phụ đề (tab mới - gói Studio)
+### Dịch phụ đề (tab mới - gói trả phí)
 
 - **Dịch & biên tập SRT bằng LLM, khoá cứng theo cue**: LLM chỉ được đổi phần chữ; timing và số dòng bất biến. Cue nào model trả thiếu/rỗng thì giữ nguyên text gốc + cờ ⚠ (fail-per-cue, không fail cả job); mỗi chunk lỗi retry 1 lần.
 - **Nhập nhiều định dạng**: `.srt`, `.vtt` (parser SRT đã chịu được dấu thập phân `.` và header WEBVTT), `.ass`/`.ssa` (đọc dòng `Format:` trong `[Events]` thay vì đếm dấu phẩy, xử lý centisecond + `\N` + khối `{\pos}`), `.sbv`, và `.txt` thuần (sinh mốc thời gian tạm 2.5s/dòng, UI báo rõ). Đuôi tệp chỉ dùng để đoán thứ tự thử - file SRT lưu nhầm `.txt` vẫn nhận đúng.
-- **Bảng nhất quán (STORY ANCHORS)**: lượt 1 đọc toàn file (lấy mẫu đều nếu dài) chốt `{register, terms, address}`, lượt 2 nhét NGUYÊN bảng đó vào system prompt của MỌI chunk + 2 cue giáp ranh mỗi phía + 3 câu vừa dịch xong ở chunk trước. Bảng sửa được bằng bảng nhập liệu (không phải JSON thô), giữ nguyên khoá lạ do server trả về. Lượt 1 hỏng thì vẫn dịch tiếp, chỉ mất nhất quán.
+- **Bảng nhất quán (STORY ANCHORS)**: lượt 1 đọc toàn file (lấy mẫu đều nếu dài) chốt `{register, terms, address}`, lượt 2 nhét NGUYÊN bảng đó vào system prompt của MỌI chunk + 2 cue giáp ranh mỗi phía + 3 câu vừa dịch xong ở chunk trước. Bảng sửa được bằng bảng nhập liệu (không phải JSON thô). Lượt 1 hỏng thì vẫn dịch tiếp, chỉ mất nhất quán.
 - **Tuỳ chọn dừng sau bước lập bảng** để user duyệt trước khi tốn thời gian dịch cả file; không tick thì chạy liền mạch 2 lượt như cũ. Nút Chạy/Dừng gộp làm một.
 - **Chế độ Biên tập không dùng bảng nhất quán**: giấu nút bảng + ô tick, và chặn ở worker - chạy Dịch trước rồi đổi sang Biên tập thì bảng cũ KHÔNG lọt vào prompt.
 - **Tối ưu dữ liệu trước khi dịch**: gộp dòng bị ngắt giữa câu (khoảng lặng < ngưỡng **và** dòng trước chưa có dấu kết câu **và** gộp xong vẫn trong trần ký tự/thời lượng), rồi tách dòng vượt trần tại dấu kết câu → dấu phẩy → khoảng trắng, chia thời gian theo tỉ lệ ký tự. CJK nối không chèn dấu cách. Có bảng xem trước sống trong hộp thoại.
 - **Xuất SRT / VTT / TXT**, tự thêm đuôi nếu user gõ thiếu.
-- **Prompt hệ thống nằm ở server** (KV `srt_prompts`, kênh `rc` của `/login` + `/check_license`), không hardcode trong client; chỉ tài khoản gói Studio nạp được. Nút Chạy gác 2 lớp license (UI + worker).
 
 ### LLM (Quản lý Model)
 
@@ -82,7 +109,7 @@ Video hướng dẫn đầy đủ: https://www.youtube.com/watch?v=3J8GdUEfFlI
 - Thêm ô **IP** (`WebhookServer.start(host=...)`, mặc định `127.0.0.1`), ô **URL** đầy đủ dạng chỉ-đọc + nút **Sao chép**. URL xem trước theo đúng IP + cổng đang đặt (trước hardcode `127.0.0.1`).
 - **Khoá IP + Cổng khi server đang chạy** - trước đây spinbox vẫn xoay được nên URL hiện cổng khác cổng đang lắng nghe.
 - **Tick "Tự động khởi động" chạy server ngay** thay vì phải mở lại app.
-- **Autostart không còn trượt khi license về chậm**: cờ chỉ bị tiêu thụ khi thật sự khởi động, và cửa sổ chính gọi lại `try_autostart()` sau khi biết chắc tình trạng license (trước là hẹn giờ cứng 800ms).
+- **Autostart không còn trượt khi mở ứng dụng**: máy chủ luôn tự khởi động nếu đã bật tuỳ chọn này.
 
 ### Sao chép giọng nói (Voice Clone)
 

@@ -15,9 +15,9 @@
 </p>
 
 <p align="center">
-  <a href="https://drive.google.com/drive/u/0/folders/1BOH-3lF_rGu8QU4b07pt203a-WdOAb-G"><img alt="Windows için indir" src="https://img.shields.io/badge/%C4%B0ndir-Windows-0078D6?style=for-the-badge&logo=data:image/svg%2bxml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0iI2ZmZiI%2BPHBhdGggZD0iTTAgMGgxMS40djExLjRIMHpNMTIuNiAwSDI0djExLjRIMTIuNnpNMCAxMi42aDExLjRWMjRIMHpNMTIuNiAxMi42SDI0VjI0SDEyLjZ6Ii8%2BPC9zdmc%2B&logoColor=white"></a>&nbsp;
+  <a href="https://glab.duckmartians.info/download/voice/win"><img alt="Windows için indir" src="https://img.shields.io/badge/%C4%B0ndir-Windows-0078D6?style=for-the-badge&logo=data:image/svg%2bxml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0iI2ZmZiI%2BPHBhdGggZD0iTTAgMGgxMS40djExLjRIMHpNMTIuNiAwSDI0djExLjRIMTIuNnpNMCAxMi42aDExLjRWMjRIMHpNMTIuNiAxMi42SDI0VjI0SDEyLjZ6Ii8%2BPC9zdmc%2B&logoColor=white"></a>&nbsp;
   <a href="https://apps.microsoft.com/detail/XPFMB54DHFL7QS"><img alt="Microsoft Store" src="https://img.shields.io/badge/%C4%B0ndir-Microsoft%20Store-0067B8?style=for-the-badge&logo=data:image/svg%2bxml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0iI2ZmZiI%2BPHBhdGggZD0iTTAgMGgxMS40djExLjRIMHpNMTIuNiAwSDI0djExLjRIMTIuNnpNMCAxMi42aDExLjRWMjRIMHpNMTIuNiAxMi42SDI0VjI0SDEyLjZ6Ii8%2BPC9zdmc%2B&logoColor=white"></a><br>
-  <a href="https://drive.google.com/drive/u/0/folders/1iEAUo5XOcr_3VmDoqIaiuq-zG8BLnxta"><img alt="macOS (Apple Silicon) için indir" src="https://img.shields.io/badge/%C4%B0ndir-macOS%20Apple%20Silicon-000000?style=for-the-badge&logo=apple&logoColor=white"></a><br>
+  <a href="https://glab.duckmartians.info/download/voice/mac-arm64"><img alt="macOS (Apple Silicon) için indir" src="https://img.shields.io/badge/%C4%B0ndir-macOS%20Apple%20Silicon-000000?style=for-the-badge&logo=apple&logoColor=white"></a><br>
   <a href="https://www.youtube.com/watch?v=3J8GdUEfFlI"><img alt="YouTube'da eğitim videosu" src="https://img.shields.io/badge/YouTube-E%C4%9Fitim%20videosu-FF0000?style=for-the-badge&logo=youtube&logoColor=white"></a>
 </p>
 
@@ -27,12 +27,12 @@
 
 ### Adım 1 - Bilgisayarınıza uygun sürümü seçin
 
-Sürümler resmi Google Drive klasörlerinden dağıtılır:
+En son sürümü [duckspace.net](https://duckspace.net/en/voice-studio/) adresinden veya aşağıdaki bağlantılardan indirin:
 
-| Bilgisayarınız | Google Drive | Not |
+| Bilgisayarınız | İndir | Not |
 |---|---|---|
-| 🪟 **Windows 10/11 (64-bit)** | [Windows](https://drive.google.com/drive/u/0/folders/1BOH-3lF_rGu8QU4b07pt203a-WdOAb-G) | Bir `.zip` - çıkarın ve çalıştırın, kurulum yok |
-| 🍎 **Apple çipli Mac (M1/M2/M3/M4…)** | [macOS Apple Silicon](https://drive.google.com/drive/u/0/folders/1iEAUo5XOcr_3VmDoqIaiuq-zG8BLnxta) | Bir `.dmg`, macOS 12 veya üzeri gerekir |
+| 🪟 **Windows 10/11 (64-bit)** | [Windows](https://glab.duckmartians.info/download/voice/win) · [Microsoft Store](https://apps.microsoft.com/detail/XPFMB54DHFL7QS) | İmzalı yükleyici, yönetici izni gerekmez |
+| 🍎 **Apple çipli Mac (M1/M2/M3/M4…)** | [macOS Apple Silicon](https://glab.duckmartians.info/download/voice/mac-arm64) | Bir `.dmg`, macOS 12 veya üzeri gerekir |
 
 > **Intel Mac desteklenmez** - yalnızca Apple Silicon sürümü vardır. Mac'inizin çipinden emin değil misiniz?  menüsü → **Bu Mac Hakkında**: **Çip** satırında "Apple M…" yazıyorsa çalışır; **İşlemci** satırında "Intel…" yazıyorsa çalışmaz.
 
@@ -41,12 +41,13 @@ Sürümler resmi Google Drive klasörlerinden dağıtılır:
 <details open>
 <summary><b>🪟 Windows'ta</b></summary>
 
-1. Windows `.zip` dosyasını indirin (ör. `G-Labs-Voice-Studio-v2.0.3-win.zip`) ve herhangi bir klasöre **çıkarın** - sürücüde en az 10 GB boş alan olmalı (sonradan indirilen yapay zekâ modelleri birkaç GB yer kaplar).
-2. Çıkarılan klasörü açın ve **`G-Labs-Voice-Studio.exe`** dosyasını çalıştırın (exe, bu klasörde ihtiyaç duyduğu dosyaların yanında durur - bunları taşımayın veya silmeyin).
-3. `G-Labs-Voice-Studio.exe`, **DUCKMARTIANS** tarafından dijital olarak imzalandı. Yeni çıkmış bir sürümde yine de **"Windows bilgisayarınızı korudu"** (SmartScreen) çıkarsa yayıncının DUCKMARTIANS olduğunu kontrol edin, sonra **Ek bilgi** → **Yine de çalıştır**'a tıklayın.
-4. **Kısayol oluşturun:** `G-Labs-Voice-Studio.exe` üzerine sağ tıklayın → **Gönder** → **Masaüstü (kısayol oluştur)**; sonraki seferlerde hızlıca açarsınız.
+1. İndirdiğiniz **`G-Labs-Voice-Studio-setup.exe`** dosyasını açın ve kurulumu sonuna kadar tamamlayın. Yalnızca kendi Windows hesabınıza kurulur, bu yüzden yönetici izni gerekmez. Sürücüde en az 10 GB boş alan olmalı (sonradan indirilen yapay zekâ modelleri birkaç GB yer kaplar).
+2. Yükleyici **DUCKMARTIANS** tarafından dijital olarak imzalandı. Yeni çıkmış bir sürümde yine de **"Windows bilgisayarınızı korudu"** (SmartScreen) çıkarsa yayıncının DUCKMARTIANS olduğunu kontrol edin, sonra **Ek bilgi** → **Yine de çalıştır**'a tıklayın.
+3. Uygulamayı **Başlat menüsünden** açın. Masaüstü kısayolu da isterseniz yükleyicide o seçeneği işaretleyin.
 
 > ⏳ **İlk açılış 30-60 saniye sürebilir** (açılış ekranı bir süre durur), çünkü Windows uygulamayı ve grafik kitaplıklarını güvenlik taramasından geçirir. Bekleyin, kapatmayın - sonraki açılışlar daha hızlıdır.
+
+> 📦 **Eski bir zip sürümü mü kullanıyorsunuz?** Yükleyiciyi çalıştırmanız yeterli: ayarlarınız, sesleriniz ve indirdiğiniz modeller korunur. İhtiyacınız olan sesleri eski klasörün içindeki `output` klasöründen taşıyın, sonra o klasörü silebilirsiniz.
 
 </details>
 
@@ -65,17 +66,19 @@ Sürümler resmi Google Drive klasörlerinden dağıtılır:
 
 </details>
 
+> 🔄 **Güncellemeler:** 2.0.7 sürümünden itibaren uygulama yeni sürümleri arka planda indirir ve hazır olduğunda haber verir. **Kapat ve yeni sürümü aç**'a tıklayın: Windows'ta uygulama kapanır, güncellenir ve kendiliğinden yeniden açılır; macOS'ta yeni `.dmg` açılır ve eskisinin yerine geçmesi için uygulamayı Applications klasörüne sürüklersiniz. Microsoft Store sürümünü Store günceller.
+
 ### Adım 3 - Giriş yapın ve plan seçin
 
-Uygulamanın lisansınızı doğrulayabilmesi için **Google ile giriş yapmanız gerekir** (Ayarlar ⚙️ → **Lisanslı hesaplar** sekmesi → **Google ile giriş yap**). Bir hesap **aynı anda tek bilgisayarda** çalışır - başka bir cihazda giriş yapmak eski cihazdaki oturumu sonlandırır.
+Uygulamanın lisansınızı doğrulayabilmesi için **Google ile giriş yapmanız gerekir** (**Ayarlar** → **Hesap ve plan** → **Google ile giriş yap**). Bir hesap **aynı anda tek bilgisayarda** çalışır - başka bir cihazda giriş yapmak eski cihazdaki oturumu sonlandırır.
 
-| Plan | Fiyat | İçerik |
-|---|---|---|
-| **Deneme** | Ücretsiz | Üretim başına sınırlı satır (varsayılan 1) - satın almadan önce bilgisayarınızın iyi çalıştığını görmeye yeter |
-| **Studio planı** | 1 ay $5 · 6 ay $25 · 1 yıl $50 (VietQR ile 100.000đ / 500.000đ / 1.000.000đ) | Sınırsız satır, **Oluşturma kuyruğu**, **Çeviri** sekmesi, **Webhook API** |
+| Plan | İçerik |
+|---|---|
+| **Deneme** (ücretsiz) | Üretim başına sınırlı satır (varsayılan 1) - satın almadan önce bilgisayarınızın iyi çalıştığını görmeye yeter |
+| **Ücretli plan** | Sınırsız satır, **Oluşturma kuyruğu**, **Çeviri** sayfası, **MCP & REST API** |
 
-- Uygulama içinden satın alın (Ayarlar → **Lisanslı hesaplar**): **VietQR banka havalesi**, **PayPal** (uluslararası kart) veya **USDT**. Planlar süre bazlıdır, otomatik yenilenmez ve giriş yaptığınız Google hesabında etkinleşir.
-- Studio planı yalnızca Voice Studio'ya aittir ve G-Labs Studio Plus/Max'tan **ayrıdır**.
+- Fiyatlar uygulama içinde görünür ve ödeme orada yapılır: **Ayarlar** → **Hesap ve plan** → **Plan satın al**. Planlar süre bazlıdır, otomatik yenilenmez ve giriş yaptığınız Google hesabında etkinleşir.
+- Ücretli plan yalnızca Voice Studio'ya aittir ve G-Labs Studio Plus/Max'tan **ayrıdır**.
 - Ödemeden sonraki ilk **24 saat** içinde iade mümkündür - bkz. [İade politikası](https://duckspace.net/refunds.html#en). Bilgisayarınızın kaldırabildiğinden emin olmak için önce ücretsiz denemeyi çalıştırın.
 
 ---
@@ -83,10 +86,10 @@ Uygulamanın lisansınızı doğrulayabilmesi için **Google ile giriş yapmanı
 ## İlk çalıştırma
 
 1. **Uygulamayı açın ve karşılama ekranında arayüz dilini seçin** (daha sonra Ayarlar'dan değiştirebilirsiniz).
-2. **Google ile giriş yapın** - Ayarlar ⚙️ → **Lisanslı hesaplar** → **Google ile giriş yap**.
+2. **Google ile giriş yapın** - **Ayarlar** → **Hesap ve plan** → **Google ile giriş yap**.
 3. **Ses modelini indirin** - **Model Yönetimi** sekmesini açın (veya uygulamanın uyarısını izleyin) ve yapay zekâ ses modelini indirin (birkaç GB, yalnızca bir kez). Konuşma tanıma modelleri ilk kullandığınızda ayrıca indirilir.
-4. **Metin Okuma sekmesini açın**, **çıkış dilini** seçin ve kitaplıktan bir ses seçin (30 hazır ses).
-5. Metninizi yapıştırın → **Tabloya ekle** → **Başlat**. Her satırı dinleyin, ardından dosyayı kaydetmek için **Sesi dışa aktar**'a tıklayın (varsayılan olarak `.srt` altyazısıyla).
+4. **Metin Okuma sekmesini açın**, **Okuma dili**ni seçin ve kitaplıktan bir ses seçin (30 hazır ses).
+5. Metninizi yapıştırın → **Tabloya ekle** → **Üret**. Her satırı dinleyin, ardından dosyayı kaydetmek için **Dışa aktar**'a tıklayın (varsayılan olarak `.srt` altyazısıyla).
 
 ---
 
@@ -102,21 +105,21 @@ Uygulamanın lisansınızı doğrulayabilmesi için **Google ile giriş yapmanı
 - **Çok dilli çıkış** - Vietnamca, İngilizce, Çince, Japonca, Korece, Fransızca, Almanca, İspanyolca ve daha fazlası.
 - **Çok sesli diyalog** - `<Ad>: replik` biçiminde senaryolar, her karakterin kendi sesi ve hızı.
 - **Ses değiştirme ve dublaj** - bir video yükleyin, konuşmayı tanıyın veya çevrilmiş altyazıları getirin ve her satırı özgün zaman aralığı içinde yeniden seslendirin; sesi ya da sesi değiştirilmiş bir videoyu, özgün müziği koruyarak dışa aktarın.
-- **Altyazı çıkarma** - MP3, WAV, M4A, FLAC, MP4, MOV… dosyalarını yazıya döker; kelime düzeyinde zamanlamayla TXT veya SRT dışa aktarır.
-- **Yapay zekâ ile altyazı çevirisi** *(Studio planı)* - `.srt`, `.vtt`, `.ass`, `.sbv`, `.txt` dosyalarını çevirin veya düzeltin; zamanlamalar ve satır sayısı aynen korunur.
+- **Altyazı çıkarma** - MP3, WAV, M4A, FLAC, MP4, MOV… dosyalarını yazıya döker; kelime düzeyinde zamanlamayla SRT, VTT veya TXT dışa aktarır.
+- **Yapay zekâ ile altyazı çevirisi** *(ücretli plan)* - `.srt`, `.vtt`, `.ass`, `.sbv`, `.txt` dosyalarını çevirin veya düzeltin; zamanlamalar ve satır sayısı aynen korunur.
 - **Ses kitaplığı** - kendi sayfası var: 30 hazır ses, kendi seslerinizi kaydedin, yazdığınız bir cümleyle her sesi önceden dinleyin, ⭐ favorileri sabitleyin, `.vcp` dosyalarıyla yedekleyin/geri yükleyin.
 - **Ses ince ayarı** - 6 işleme modu, ses seviyesi dengeleme, 13 ifade etiketi ve `100%`, `25°C`, `m²` gibi şeylerin nasıl okunacağını hatırlayan bir telaffuz sözlüğü.
 - **Esnek dışa aktarma** - WAV veya MP3, tek birleşik dosya veya cümle başına bir dosya, `.srt` ile; tek bir satırı ⬇ düğmesiyle indirin.
-- **Oluşturma kuyruğu** *(Studio planı)* - birden çok senaryoyu sıraya koyun; uygulama bunları tek tek çalıştırır ve dosyaları kaydeder.
-- **Webhook API** *(Studio planı)* - n8n, Make, Zapier, Python/cURL veya yapay zekâ ajanları için yerel bir REST sunucusu.
+- **Oluşturma kuyruğu** *(ücretli plan)* - birden çok senaryoyu sıraya koyun; uygulama bunları tek tek çalıştırır ve dosyaları kaydeder.
+- **MCP & REST API** *(ücretli plan)* - tek bir cümle yapıştırarak yapay zekâ ajanlarını (Claude Code, Codex, Cursor, Claude Desktop...) bağlayın ya da yerel REST API'yi cURL, Python, n8n veya Make ile çağırın.
 - **Donanımınızla başa çıkar** - uyumsuz bir ekran kartı net bir bildirimle CPU'ya geçer; GPU belleği boştayken otomatik serbest bırakılır.
-- **9 arayüz dili** - Tiếng Việt, English, Português, Türkçe, 简体中文, हिन्दी, বাংলা, اردو, Русский.
+- **9 arayüz dili** - Tiếng Việt, English, Português, Türkçe, 简体中文, हिन्दी, বাংলা, اردو, Русский. Uygulama, sisteminizin açık veya koyu temasını izler.
 
 ---
 
 ## Sayfalar
 
-Sayfalar sol kenar çubuğundadır ve gruplara ayrılmıştır: **Ses üret** (Metin Okuma, Grup Diyaloğu, Ses değiştir) · **Altyazı** (Altyazı Çıkar, Çeviri) · **Sesler** (Ses Klonu, Ses kitaplığı) · **Sistem** (Model Yönetimi, Webhook API, Kuyruk). Ses sayfaları aynı akışı izler: araç çubuğundan **Okuma dili**ni seçin → metni **Kaynak metin** alanına yapıştırın veya bir `.txt` / `.srt` dosyasını **İçe aktar** ile alın → **Tabloya ekle** (uygulama cümleleri seçtiğiniz biçimde böler, varsayılan **Akıllı birleştirme**) → **Üret** → dinleyin ve tek tek satırları düzeltin → **Dışa aktar**.
+Sayfalar sol kenar çubuğundadır: Metin Okuma, Grup Diyaloğu, Ses değiştir, Altyazı Çıkar, Çeviri, Ses Klonu, Ses kitaplığı, Model Yönetimi, MCP & REST API ve Kuyruk; Ayarlar en alttadır. Ses sayfaları aynı akışı izler: araç çubuğundan **Okuma dili**ni seçin → metni **Kaynak metin** alanına yapıştırın veya bir `.txt` / `.srt` dosyasını **İçe aktar** ile alın → **Tabloya ekle** (uygulama cümleleri seçtiğiniz biçimde böler, varsayılan **Akıllı birleştirme**) → **Üret** → dinleyin ve tek tek satırları düzeltin → **Dışa aktar**.
 
 ### 🔊 Ses Klonu
 
@@ -165,20 +168,20 @@ Monitör, **Orijinal / Yeni ses / Yeni ses + fon** seçeneklerini karşılaştı
 
 ![Altyazı Çıkar](docs/screenshots/en/asr.webp)
 
-Bir ses/video dosyası (MP3, WAV, M4A, FLAC, MP4, MOV…), konuşulan dili ve bir tanıma modeli seçin (Tiny → Large v3; her biri gereken VRAM'i gösterir) ve çalıştırın. Altyazı satırları kelime zaman damgalarından oluşturulur ve gerçek duraklamalarda / cümle sonlarında / karakter sınırında bölünür; *en fazla karakter, en fazla saniye, duraklama eşiği* kutularını değiştirdiğinizde tablo anında güncellenir, yeniden yazıya dökmek gerekmez. Doğrudan tabloda düzenleyin ve `.txt` veya `.srt` olarak dışa aktarın.
+Bir ses/video dosyası (MP3, WAV, M4A, FLAC, MP4, MOV…), konuşulan dili ve bir tanıma modeli seçin (Tiny → Large v3; her biri gereken VRAM'i gösterir) ve **Yazıya dök**'e tıklayın. Altyazı satırları kelime zaman damgalarından oluşturulur ve gerçek duraklamalarda / cümle sonlarında / karakter sınırında bölünür; **Satır başına en fazla**, **En uzun satır** ve **Duraklamada böl** kutularını değiştirdiğinizde tablo anında güncellenir, yeniden yazıya dökmek gerekmez. Doğrudan tabloda düzenleyin ve `.srt`, `.vtt` veya `.txt` olarak dışa aktarın.
 
-### 🌐 Çeviri *(Studio planı)*
+### 🌐 Çeviri *(ücretli plan)*
 
 ![Çeviri](docs/screenshots/en/srt.webp)
 
 Altyazıları başka bir dile çevirin veya yazım ve satır sonlarını düzeltin - **yalnızca metin değişir; zamanlamalar ve satır sayısı aynı kalır**.
 
-1. **Model Yönetimi → LLM** bölümünde tek seferlik kurulum: **9Router** (bilgisayarınızda çalışan bir ağ geçidi - adresini ve API anahtarını girin), **Claude CLI**, **Antigravity** (`agy`) veya **Codex CLI** (kurun ve giriş yapın). Her satırda kurulum komutunu gösteren bir **Kılavuz** düğmesi vardır; kurduktan sonra **Listeyi yenile**'e tıklayın, uygulama onu algılayıp modellerini listeler.
-2. `.srt`, `.vtt`, `.ass`, `.sbv`, `.txt` dosyasını **İçe aktar** ile açın - veya **Altyazıdan Al**. `.txt` dosyasında zamanlama yoktur; uygulama geçici zamanlar atar ve bunu bildirir.
-3. Önerilir: **Metni düzenle**, cümle ortasında bölünmüş parçaları birleştirir (video düzenleyicilerden dışa aktarılan altyazılarda yaygındır); uygulamadan önce *"120 satır → 68 satır"* gibi bir önizleme gösterir.
-4. **Çeviri**, **Düzenleme** veya **Çeviri + Düzenleme** seçin, hedef dili ve modeli seçin, ardından **Başlat**.
-5. **Tutarlılık tablosu**, tüm dosya için adları, terimleri ve hitap biçimlerini sabitler ve her parçayla birlikte gönderilir; düzenleyebilir ve isterseniz çeviriden önce gözden geçirmek için durdurabilirsiniz.
-6. **Sonuç** sütununu kontrol edin (yapay zekânın atladığı satırlar ⚠ ile işaretlenir ve orijinal metni korur), **SRT / VTT / TXT** seçin ve **Dışa aktar**.
+1. **Model Yönetimi → Altyazı LLM** bölümünde tek seferlik kurulum, üç yoldan birini seçin: bir **komut satırı aracı** (Claude CLI, Antigravity CLI veya Codex CLI: **Otomatik kur**'a, sonra **Giriş yap**'a tıklayın), **9Router** (bilgisayarınızda çalışan bir ağ geçidi, Node.js 20 veya üzeri gerekir: **Otomatik kur**, **Başlat**, ardından **Paneli aç** ile bir model kaynağı bağlayın) ya da kendi anahtarınızla **Doğrudan API** (DeepSeek, Gemini, OpenRouter, Groq, Qwen, Kimi, Mistral: **Kılavuz** düğmesi anahtarın nasıl alınacağını gösterir). Yeni bir model görünmüyorsa **Listeyi yenile**'ye tıklayın.
+2. `.srt`, `.vtt`, `.ass`, `.sbv`, `.txt` dosyasını **Dosya aç** ile açın - veya **Altyazıdan Al**. `.txt` dosyasında zamanlama yoktur; uygulama geçici zamanlar atar ve bunu bildirir.
+3. Önerilir: **Çeviriden önce satırları düzenle**, cümle ortasında bölünmüş parçaları birleştirir (video düzenleyicilerden dışa aktarılan altyazılarda yaygındır); uygulamadan önce *"120 satır → 68 satır"* gibi bir önizleme gösterir.
+4. **Çeviri**, **Düzenleme** veya **Çeviri + Düzenleme** seçin, hedef dili ve modeli seçin, ardından çalıştırma düğmesine tıklayın (ör. **Çevir · 120 satır**).
+5. **Tutarlılık** tablosu, tüm dosya için adları, terimleri ve hitap biçimlerini sabitler ve her parçayla birlikte gönderilir; düzenleyebilir ve isterseniz çeviriden önce gözden geçirmek için durdurabilirsiniz.
+6. Sonuç sütununu kontrol edin (yapay zekânın atladığı satırlar ⚠ ile işaretlenir ve orijinal metni korur), **SRT / VTT / TXT** seçin ve **Dışa aktar**.
 
 ### 🗂️ Ses kitaplığı
 
@@ -190,17 +193,23 @@ Tüm sesleriniz tek yerde: ad / açıklama / etiketlere göre arayın, **Tümü 
 
 ![Model Yönetimi](docs/screenshots/en/model.webp)
 
-Üç bölüm: **Yapay zeka modelleri**, **Altyazı LLM** ve **Donanım** (GPU / CPU seçimi, boştayken VRAM'i serbest bırakma). Yapay zeka modelleri altında her model için boyut ve durumuyla bir satır: yapay zekâ ses modeli ve tanıma boyutları (Tiny, Base, Small, Turbo, Large v3). Yalnızca ihtiyacınız olanı indirin ve **model klasörünü** değiştirin (ör. C sürücüsünü rahatlatmak için D'ye - eski model klasörünü kopyalayın veya uygulamanın yeniden indirmesine izin verin). Çeviri için **LLM** sağlayıcısı ve **VRAM'i otomatik serbest bırak** zamanlayıcısı da burada ayarlanır.
+Üç bölüm: **Yapay zeka modelleri**, **Altyazı LLM** ve **Donanım** (GPU / CPU seçimi, boştayken VRAM'i serbest bırakma). Yapay zeka modelleri altında her model için boyut ve durumuyla bir satır: yapay zekâ ses modeli ve tanıma boyutları (Tiny, Base, Small, Turbo, Large v3). Yalnızca ihtiyacınız olanı indirin ve **model klasörünü** değiştirin (ör. C sürücüsünü rahatlatmak için D'ye - eski model klasörünü kopyalayın veya uygulamanın yeniden indirmesine izin verin). Çeviri için **LLM** sağlayıcısı ve **GPU belleğini boşalt** zamanlayıcısı da burada ayarlanır.
 
-### 🗒 Oluşturma kuyruğu *(Studio planı)*
+### 🗒 Oluşturma kuyruğu *(ücretli plan)*
 
 Bir senaryoyu üretip elle dışa aktarmak yerine, mevcut senaryo + ses + ayarları **kendi adı ve çıkış klasörü** olan bir iş olarak kaydetmek için **Kuyruğa ekle**'a tıklayın. **Kuyruğu çalıştır** ile uygulama işleri tek tek yapar ve dosyaları kaydeder. Her iş `X/N cümle` gösterir; böylece hangisinde hata nedeniyle satır eksik kaldığını görürsünüz; **Yeniden yükle** işi düzeltmek için sekmesine geri getirir (başarısız satırlar ❌ ile işaretlenir). Kuyruk, uygulamayı kapatıp yeniden açtığınızda da korunur.
 
-### 🔗 Webhook API *(Studio planı)*
+### 🔗 MCP & REST API *(ücretli plan)*
 
-![Webhook API](docs/screenshots/en/webhook.webp)
+![MCP & REST API](docs/screenshots/en/webhook.webp)
 
-n8n, Make, Zapier, Python/cURL veya yapay zekâ ajanlarının otomatik olarak ses üretebilmesi için yerel bir REST sunucusu. Varsayılan `127.0.0.1:8766` (yalnızca bu bilgisayar); API anahtarı, kopyalama düğmeli tam **URL** kutusu, uygulamayla birlikte otomatik başlatma seçeneği ve canlı istek günlüğü vardır. Diğer cihazların çağırabilmesi için IP'yi `0.0.0.0` / yerel ağ IP'si yapın - bu durumda API anahtarı şifrelenmemiş HTTP üzerinden gider. Tam şema: [`docs/WEBHOOK_INTEGRATION.en.md`](docs/WEBHOOK_INTEGRATION.en.md).
+Yapay zekâ ajanlarını (Claude Code, Codex, Cursor, Claude Desktop...) tek bir cümle yapıştırarak **MCP** ile bağlayın ya da REST API'yi çağırın.
+
+- **MCP:** ajanınızı seçin, **Kopyala**'ya tıklayın ve cümleyi ajana yapıştırın. Ajan bağlantıyı kendisi kurar, ardından seslerinizi listeleyebilir ve sizin için ses üretebilir. Cümle API anahtarınızı içerir, bu yüzden yalnızca kendi ajanınıza yapıştırın.
+- **REST API:** **cURL**, **Python** ve **n8n / Make** için hazır örnekler, ayrıca kodu sizin yerinize yazacak bir yapay zekâ ajanı için hazır bir cümle.
+- **Sunucu:** varsayılan olarak `127.0.0.1:8766` adresinde çalışır (yalnızca bu bilgisayar); API anahtarı, otomatik başlatma seçeneği ve istek günlüğü vardır. Kapalıysa MCP veya REST API bloğundaki **Kopyala** düğmesi onu açar. Diğer cihazların çağırabilmesi için IP'yi `0.0.0.0` / yerel ağ IP'si yapın - bu durumda API anahtarı şifrelenmemiş HTTP üzerinden gider.
+
+Tam başvuru: [`docs/WEBHOOK_INTEGRATION.en.md`](docs/WEBHOOK_INTEGRATION.en.md).
 
 ---
 
@@ -209,7 +218,7 @@ n8n, Make, Zapier, Python/cURL veya yapay zekâ ajanlarının otomatik olarak se
 <details>
 <summary><b>Ses ustalama - 6 işleme modu</b></summary>
 
-Üç ses sekmesindeki **Ses ustalama** bölümünde (birinde değiştirin, diğerleri de uyar):
+Üç ses sekmesindeki **Ses ayarı** bölümünde (birinde değiştirin, diğerleri de uyar):
 
 - 📻 **Yayın** *(varsayılan)* - radyo/podcast standardı, sıcak, sıkıştırılmış.
 - 🎬 **Sinema** - geniş yankı, hafif sıkıştırma.
@@ -243,14 +252,14 @@ Etkinin gücü dile ve sese göre değişir - önce kısa bir cümlede deneyin.
 <details>
 <summary><b>Telaffuz sözlüğü</b></summary>
 
-Metinde `%`, `$`, `°C`, `m²`, marka adları… mı var? Üretmeden önce **Telaffuzu düzelt**'a tıklayın: uygulama her sembolün/kelimenin nasıl okunacağını sorar, okunuşu bir kez yazarsınız (ör. `%` → `yüzde`) ve her çıkış dili için hatırlar.
+Metinde `%`, `$`, `°C`, `m²`, marka adları… mı var? Sözlüğü görmek ve **+ Kelime ekle** ile kelime eklemek için araç çubuğundaki **Telaffuz**'u istediğiniz zaman açın. Uygulama ayrıca yeni bir sembol veya kelimeyle karşılaştığında üretmeden önce sorar: okunuşu bir kez yazarsınız (ör. `%` → `yüzde`) ve her çıkış dili için hatırlar.
 
 </details>
 
 <details>
 <summary><b>Dışa aktarırken hız ve altyazı</b></summary>
 
-- **Okuma hızı** *Gelişmiş ayarlar* içindedir; oynatıcıdaki **Hız** denetimi daha hızlı/yavaş dinlemenizi sağlar ve dışa aktarılan dosya bu hızı perde bozulmadan korur.
+- **Okuma hızı** sağdaki **Ayarlar** sekmesinde, *Gelişmiş ayarlar* altındadır; Grup Diyaloğu'nda her sesin kendi hızı vardır. Dışa aktarılan dosya bu hızı perde bozulmadan korur.
 - **Altyazıyı da dışa aktar**, sesin yanına eşleşen bir `.srt` yazar; zamanlamalar, hız ayarından sonra her cümlenin gerçek uzunluğundan alınır.
 - **Konuşmayı altyazı zamanlamasına uydur**: senaryo bir `.srt` dosyasından geldiyse her satır kendi aralığına sığması için hızlandırılır (en fazla 1.8×) - asla yavaşlatılmaz.
 
@@ -259,7 +268,7 @@ Metinde `%`, `$`, `°C`, `m²`, marka adları… mı var? Üretmeden önce **Tel
 <details>
 <summary><b>Otomatik bellek boşaltma</b></summary>
 
-Uygulamayı bir süre boşta bırakın (varsayılan 5 dakika); yapay zekâ modeli bilgisayarınızı rahatlatmak için VRAM/RAM'den kaldırılır ve bir sonraki işleminizde yeniden yüklenir. Süreyi değiştirin veya kapatın: **Model Yönetimi → VRAM'i otomatik serbest bırak**.
+Uygulamayı bir süre boşta bırakın (varsayılan 5 dakika); yapay zekâ modeli bilgisayarınızı rahatlatmak için VRAM/RAM'den kaldırılır ve bir sonraki işleminizde yeniden yüklenir. Süreyi değiştirin veya kapatın: **Model Yönetimi → Donanım → GPU belleğini boşalt**.
 
 </details>
 
@@ -284,7 +293,7 @@ Uygulamayı bir süre boşta bırakın (varsayılan 5 dakika); yapay zekâ model
 
 | Ne | Windows | macOS |
 |---|---|---|
-| Dışa aktarılan ses (varsayılan) | Uygulamayı çıkardığınız klasörün içindeki `output\` | `~/Documents/G-Labs Voice Studio/output` |
+| Dışa aktarılan ses (varsayılan) | `Documents\G-Labs Voice Studio\output` | `~/Documents/G-Labs Voice Studio/output` |
 | Ayarlar, giriş oturumu | `%APPDATA%\G-Labs Voice Studio` | `~/Library/Application Support/G-Labs Voice Studio` |
 | Ses kitaplığınız | `%APPDATA%\G-Labs Voice Studio\voice_studio\voices` | `~/Library/Application Support/G-Labs Voice Studio/voice_studio/voices` |
 | Yapay zekâ modelleri | `%APPDATA%\G-Labs Voice Studio\voice_studio\model` (veya seçtiğiniz klasör) | `~/Library/Application Support/G-Labs Voice Studio/voice_studio/model` (veya seçtiğiniz klasör) |
@@ -304,22 +313,22 @@ Ses kitaplığınızı başka bir bilgisayara taşımak için ses kitaplığı p
 
 **CPU'ya geçildiği bildirimi** - ekran kartınız uyumlu değil (ör. GTX 10 serisi). Her şey çalışmaya devam eder, yalnızca daha yavaş; hız için NVIDIA RTX 20 serisi veya daha yenisi ya da Apple Silicon Mac gerekir.
 
-**Her seferinde yalnızca 1 satır üretiliyor** - deneme sürümündesiniz. Sınırsız satır için Studio planını satın alın.
+**Her seferinde yalnızca 1 satır üretiliyor** - deneme sürümündesiniz. Sınırsız satır için ücretli planı satın alın.
 
 **Hesabın başka cihazda giriş yaptığı mesajıyla oturum kapandı** - bir hesap aynı anda tek bilgisayarda çalışır; kullanmak istediğiniz bilgisayarda yeniden giriş yapın.
 
 **Klonlanan ses yanlış kelimeler söylüyor / kayıyor** - *Örnek metin* örnekteki sözcüklerle birebir eşleşmelidir; net ve az gürültülü bir örnek seçin.
 
-**Özel karakterler yanlış okunuyor (`100%`, `25°C`…)** - okunuşlarını **Telaffuzu düzelt** bölümüne ekleyin.
+**Özel karakterler yanlış okunuyor (`100%`, `25°C`…)** - okunuşlarını **Telaffuz** bölümüne ekleyin.
 
 **C sürücüsü modellerle doluyor** - **Model Yönetimi** içinde model klasörünü değiştirin, ardından eski klasörü kopyalayın veya uygulamanın yeniden indirmesine izin verin.
 
-**Çeviri sekmesinde seçilecek model yok** - **Kılavuz** düğmesini izleyerek bir LLM sağlayıcısı (9Router, Claude CLI, Antigravity, Codex) kurun ve giriş yapın, sonra **Listeyi yenile**'e tıklayın.
+**Çeviri sekmesinde seçilecek model yok** - **Model Yönetimi → Altyazı LLM** bölümünde bir komut satırı aracı (Claude CLI, Antigravity CLI, Codex CLI) kurup giriş yapın, 9Router'ı ayarlayın veya bir API anahtarı girin, sonra **Listeyi yenile**'ye tıklayın.
 
-**Ayrıntılı hata bilgisi gerekiyor** - kenar çubuğundaki **Ayrıntılı Günlük**'a tıklayın.
+**Ayrıntılı hata bilgisi gerekiyor** - **Ayarlar → Destek → Günlük → Aç** yolunu izleyin.
 
 ---
 
-📖 [Ürün sayfası](https://duckspace.net/en/voice-studio/) · [Kılavuz](https://duckmartians.info/voice/guide/en/) · [Değişiklik günlüğü](CHANGELOG.md) · [Discord](https://discord.gg/munMZEBMw5)
+📖 [Ürün sayfası](https://duckspace.net/en/voice-studio/) · [Değişiklik günlüğü](CHANGELOG.md) · [Discord](https://discord.gg/munMZEBMw5)
 
 © 2026 Duck Martians AI Labs. Tüm hakları saklıdır.

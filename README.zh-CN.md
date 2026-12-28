@@ -15,9 +15,9 @@
 </p>
 
 <p align="center">
-  <a href="https://drive.google.com/drive/u/0/folders/1BOH-3lF_rGu8QU4b07pt203a-WdOAb-G"><img alt="下载 Windows 版" src="https://img.shields.io/badge/%E4%B8%8B%E8%BD%BD-Windows-0078D6?style=for-the-badge&logo=data:image/svg%2bxml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0iI2ZmZiI%2BPHBhdGggZD0iTTAgMGgxMS40djExLjRIMHpNMTIuNiAwSDI0djExLjRIMTIuNnpNMCAxMi42aDExLjRWMjRIMHpNMTIuNiAxMi42SDI0VjI0SDEyLjZ6Ii8%2BPC9zdmc%2B&logoColor=white"></a>&nbsp;
+  <a href="https://glab.duckmartians.info/download/voice/win"><img alt="下载 Windows 版" src="https://img.shields.io/badge/%E4%B8%8B%E8%BD%BD-Windows-0078D6?style=for-the-badge&logo=data:image/svg%2bxml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0iI2ZmZiI%2BPHBhdGggZD0iTTAgMGgxMS40djExLjRIMHpNMTIuNiAwSDI0djExLjRIMTIuNnpNMCAxMi42aDExLjRWMjRIMHpNMTIuNiAxMi42SDI0VjI0SDEyLjZ6Ii8%2BPC9zdmc%2B&logoColor=white"></a>&nbsp;
   <a href="https://apps.microsoft.com/detail/XPFMB54DHFL7QS"><img alt="Microsoft Store" src="https://img.shields.io/badge/%E4%B8%8B%E8%BD%BD-Microsoft%20Store-0067B8?style=for-the-badge&logo=data:image/svg%2bxml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0iI2ZmZiI%2BPHBhdGggZD0iTTAgMGgxMS40djExLjRIMHpNMTIuNiAwSDI0djExLjRIMTIuNnpNMCAxMi42aDExLjRWMjRIMHpNMTIuNiAxMi42SDI0VjI0SDEyLjZ6Ii8%2BPC9zdmc%2B&logoColor=white"></a><br>
-  <a href="https://drive.google.com/drive/u/0/folders/1iEAUo5XOcr_3VmDoqIaiuq-zG8BLnxta"><img alt="下载 macOS 版（Apple Silicon）" src="https://img.shields.io/badge/%E4%B8%8B%E8%BD%BD-macOS%20Apple%20Silicon-000000?style=for-the-badge&logo=apple&logoColor=white"></a><br>
+  <a href="https://glab.duckmartians.info/download/voice/mac-arm64"><img alt="下载 macOS 版（Apple Silicon）" src="https://img.shields.io/badge/%E4%B8%8B%E8%BD%BD-macOS%20Apple%20Silicon-000000?style=for-the-badge&logo=apple&logoColor=white"></a><br>
   <a href="https://www.youtube.com/watch?v=3J8GdUEfFlI"><img alt="YouTube 教程视频" src="https://img.shields.io/badge/YouTube-%E6%95%99%E7%A8%8B%E8%A7%86%E9%A2%91-FF0000?style=for-the-badge&logo=youtube&logoColor=white"></a>
 </p>
 
@@ -27,12 +27,12 @@
 
 ### 第 1 步--为你的电脑选择正确的版本
 
-安装包通过官方 Google Drive 文件夹发布：
+请从 [duckspace.net](https://duckspace.net/en/voice-studio/) 或下方链接下载最新版本：
 
-| 你的电脑 | Google Drive | 说明 |
+| 你的电脑 | 下载 | 说明 |
 |---|---|---|
-| 🪟 **Windows 10/11（64 位）** | [Windows](https://drive.google.com/drive/u/0/folders/1BOH-3lF_rGu8QU4b07pt203a-WdOAb-G) | `.zip` 压缩包--解压即用，无需安装 |
-| 🍎 **Apple 芯片 Mac（M1/M2/M3/M4…）** | [macOS Apple Silicon](https://drive.google.com/drive/u/0/folders/1iEAUo5XOcr_3VmDoqIaiuq-zG8BLnxta) | `.dmg`，需要 macOS 12 或更高版本 |
+| 🪟 **Windows 10/11（64 位）** | [Windows](https://glab.duckmartians.info/download/voice/win) · [Microsoft Store](https://apps.microsoft.com/detail/XPFMB54DHFL7QS) | 已签名的安装程序，无需管理员权限 |
+| 🍎 **Apple 芯片 Mac（M1/M2/M3/M4…）** | [macOS Apple Silicon](https://glab.duckmartians.info/download/voice/mac-arm64) | `.dmg`，需要 macOS 12 或更高版本 |
 
 > **不支持 Intel 芯片的 Mac**--只有 Apple Silicon 版本。不确定你的 Mac 是什么芯片？点击  菜单 →**关于本机**：**芯片**一栏显示 "Apple M…" 即可使用；**处理器**一栏显示 "Intel…" 则无法使用。
 
@@ -41,12 +41,13 @@
 <details open>
 <summary><b>🪟 Windows</b></summary>
 
-1. 下载 Windows 版 `.zip`（例如 `G-Labs-Voice-Studio-v2.0.3-win.zip`），**解压**到任意文件夹--磁盘至少需要 10 GB 可用空间（之后下载的 AI 模型会占用数 GB）。
-2. 打开解压后的文件夹，运行 **`G-Labs-Voice-Studio.exe`**（exe 与它需要的文件放在这个文件夹里--请不要移动或删除它们）。
-3. `G-Labs-Voice-Studio.exe` 已由 **DUCKMARTIANS** 进行数字签名。如果刚发布的版本仍出现 **"Windows 已保护你的电脑"**（SmartScreen），请确认发布者为 DUCKMARTIANS，然后点击 **更多信息** → **仍要运行**。
-4. **创建快捷方式：**右键 `G-Labs-Voice-Studio.exe` → **发送到** → **桌面快捷方式**，以后可快速打开。
+1. 打开下载好的 **`G-Labs-Voice-Studio-setup.exe`**，按照安装程序完成安装。它只为你的 Windows 账户安装，因此无需管理员权限。磁盘至少需要 10 GB 可用空间（之后下载的 AI 模型会占用数 GB）。
+2. 安装程序已由 **DUCKMARTIANS** 进行数字签名。如果刚发布的版本仍出现 **"Windows 已保护你的电脑"**（SmartScreen），请确认发布者为 DUCKMARTIANS，然后点击 **更多信息** → **仍要运行**。
+3. 从 **开始菜单** 打开应用。如果还想要桌面快捷方式，请在安装程序中勾选该选项。
 
 > ⏳ **首次启动可能需要 30-60 秒**（启动画面会停住一段时间），因为 Windows 正在对应用和显卡库进行安全扫描。请耐心等待，不要关闭--之后的启动会更快。
+
+> 📦 **正在使用旧的 zip 版本？** 直接运行安装程序即可：设置、声音和已下载的模型都会保留。把旧解压文件夹内 `output` 文件夹里需要的音频移走后，就可以删除旧文件夹。
 
 </details>
 
@@ -65,17 +66,19 @@
 
 </details>
 
+> 🔄 **更新：** 从 2.0.7 版起，应用会在后台下载新版本，准备好后通知你。点击 **关闭并打开新版本**：在 Windows 上，应用会自动关闭、更新并重新打开；在 macOS 上，会打开新的 `.dmg`，你把应用拖入 Applications 替换旧版本即可。Microsoft Store 版本由 Store 更新。
+
 ### 第 3 步--登录并选择套餐
 
-**你需要用 Google 登录**（设置 ⚙️ → **授权账号** 选项卡 → **用 Google 登录**），以便应用验证你的许可。一个账号**同一时间只能在一台电脑上**运行--在其他设备登录会结束旧设备上的会话。
+**你需要用 Google 登录**（**设置** → **账户与套餐** → **用 Google 登录**），以便应用验证你的许可。一个账号**同一时间只能在一台电脑上**运行--在其他设备登录会结束旧设备上的会话。
 
-| 套餐 | 价格 | 包含 |
-|---|---|---|
-| **试用** | 免费 | 每次生成的行数有限（默认 1 行）--足以在购买前确认你的电脑运行流畅 |
-| **Studio 套餐** | 1 个月 $5 · 6 个月 $25 · 1 年 $50（VietQR 付款为 100,000đ / 500,000đ / 1,000,000đ） | 不限行数、**渲染队列**、**翻译字幕** 选项卡、**Webhook API** |
+| 套餐 | 包含 |
+|---|---|
+| **试用**（免费） | 每次生成的行数有限（默认 1 行）--足以在购买前确认你的电脑运行流畅 |
+| **付费套餐** | 不限行数、**渲染队列**、**翻译字幕** 页面、**MCP & REST API** |
 
-- 在应用内购买（设置 → **授权账号**），支持 **VietQR 银行转账**、**PayPal**（国际卡）或 **USDT**。套餐按时长计费，不会自动续费，并在你登录的 Google 账号上激活。
-- Studio 套餐仅属于 Voice Studio，与 G-Labs Studio 的 Plus/Max **相互独立**。
+- 价格在应用内显示并在应用内付款：**设置** → **账户与套餐** → **购买套餐**。套餐按时长计费，不会自动续费，并在你登录的 Google 账号上激活。
+- 付费套餐仅属于 Voice Studio，与 G-Labs Studio 的 Plus/Max **相互独立**。
 - 付款后 **24 小时**内可申请退款--见 [退款政策](https://duckspace.net/refunds.html#en)。请先运行免费试用，确认你的电脑能流畅运行。
 
 ---
@@ -83,10 +86,10 @@
 ## 首次运行
 
 1. **打开应用，在欢迎界面选择界面语言**（之后可在设置中更改）。
-2. **用 Google 登录**--设置 ⚙️ → **授权账号** → **用 Google 登录**。
+2. **用 Google 登录**--**设置** → **账户与套餐** → **用 Google 登录**。
 3. **下载语音模型**--打开 **模型管理** 选项卡（或按应用提示操作），下载 AI 语音模型（数 GB，只需一次）。语音识别模型会在你第一次使用时单独下载。
-4. **打开 文字转语音 选项卡**，选择**输出语言**，并从声音库中挑选一个声音（内置 30 个声音）。
-5. 粘贴文本 → **添加到表格** → **开始运行**。逐行试听，然后点击 **导出音频** 保存文件（默认附带 `.srt` 字幕）。
+4. **打开 文字转语音 选项卡**，选择**朗读语言**，并从声音库中挑选一个声音（内置 30 个声音）。
+5. 粘贴文本 → **添加到表格** → **生成**。逐行试听，然后点击 **导出** 保存文件（默认附带 `.srt` 字幕）。
 
 ---
 
@@ -102,21 +105,21 @@
 - **多语言输出**--越南语、英语、中文、日语、韩语、法语、德语、西班牙语等。
 - **多角色对话**--`<名字>: 台词` 格式的剧本，每个角色有自己的声音和语速。
 - **换声与配音**--载入视频，识别语音或导入已翻译的字幕，在原来的时间段内给每一行重新配音；可导出音频或替换了声音的视频，并保留原有音乐。
-- **字幕提取**--转写 MP3、WAV、M4A、FLAC、MP4、MOV…；导出带逐词时间轴的 TXT 或 SRT。
-- **AI 字幕翻译** *（Studio 套餐）*--翻译或校对 `.srt`、`.vtt`、`.ass`、`.sbv`、`.txt`；时间轴和行数完全不变。
+- **字幕提取**--转写 MP3、WAV、M4A、FLAC、MP4、MOV…；导出带逐词时间轴的 SRT、VTT 或 TXT。
+- **AI 字幕翻译** *（付费套餐）*--翻译或校对 `.srt`、`.vtt`、`.ass`、`.sbv`、`.txt`；时间轴和行数完全不变。
 - **声音库**--独立页面：30 个内置声音，可保存自己的声音，输入一句话即可试听任意声音，⭐ 置顶收藏，备份/恢复为 `.vcp` 文件。
 - **音频微调**--6 种处理模式、音量均衡、13 个表情标签，以及能记住 `100%`、`25°C`、`m²` 等读法的发音词典。
 - **灵活导出**--WAV 或 MP3，合并为一个文件或每句一个文件，附带 `.srt`；用 ⬇ 按钮单独下载某一行。
-- **渲染队列** *（Studio 套餐）*--把多个剧本排入队列；应用逐个运行并保存文件。
-- **Webhook API** *（Studio 套餐）*--本地 REST 服务器，供 n8n、Make、Zapier、Python/cURL 或 AI 智能体调用。
+- **渲染队列** *（付费套餐）*--把多个剧本排入队列；应用逐个运行并保存文件。
+- **MCP & REST API** *（付费套餐）*--只需粘贴一句话即可连接 AI 智能体（Claude Code、Codex、Cursor、Claude Desktop…），也可以用 cURL、Python、n8n 或 Make 调用本地 REST API。
 - **自动适配硬件**--显卡不兼容时自动切换到 CPU 并明确提示；空闲时自动释放 GPU 显存。
-- **9 种界面语言**--Tiếng Việt、English、Português、Türkçe、简体中文、हिन्दी、বাংলা、اردو、Русский。
+- **9 种界面语言**--Tiếng Việt、English、Português、Türkçe、简体中文、हिन्दी、বাংলা、اردو、Русский。界面跟随系统的浅色或深色主题。
 
 ---
 
 ## 页面
 
-页面位于左侧边栏，分为 **生成配音**（文字转语音、多人对话、换声）· **字幕**（提取字幕、翻译字幕）· **声音**（声音克隆、声音库）· **系统**（模型管理、Webhook API、队列）。语音页面的流程相同：在工具栏选择**朗读语言** → 把文本粘贴到 **原文**，或 **导入文件**（`.txt`、`.srt`）→ **添加到表格**（应用按你选择的方式拆分句子，默认 **智能合并**）→ **生成** → 试听并修改单独的行 → **导出**。
+页面位于左侧边栏：文字转语音、多人对话、换声、提取字幕、翻译字幕、声音克隆、声音库、模型管理、MCP & REST API 和队列，设置位于底部。语音页面的流程相同：在工具栏选择**朗读语言** → 把文本粘贴到 **原文**，或点击 **导入 .txt / .srt**→ **添加到表格**（应用按你选择的方式拆分句子，默认 **智能合并**）→ **生成** → 试听并修改单独的行 → **导出**。
 
 ### 🔊 声音克隆
 
@@ -165,20 +168,20 @@
 
 ![提取字幕](docs/screenshots/en/asr.webp)
 
-选择音视频文件（MP3、WAV、M4A、FLAC、MP4、MOV…）、说话语言和识别模型（Tiny → Large v3，每个都标明所需显存），然后运行。字幕行根据逐词时间戳构建，并在真实停顿 / 句末 / 字符上限处断开；修改*最大字符数、最大秒数、停顿阈值*后表格立即更新，无需重新转写。可直接在表格中编辑，并导出 `.txt` 或 `.srt`。
+选择音视频文件（MP3、WAV、M4A、FLAC、MP4、MOV…）、说话语言和识别模型（Tiny → Large v3，每个都标明所需显存），然后点击 **识别语音**。字幕行根据逐词时间戳构建，并在真实停顿 / 句末 / 字符上限处断开；修改**每句最多**、**每句最长**、**停顿时断句** 后表格立即更新，无需重新转写。可直接在表格中编辑，并导出 `.srt`、`.vtt` 或 `.txt`。
 
-### 🌐 翻译字幕 *（Studio 套餐）*
+### 🌐 翻译字幕 *（付费套餐）*
 
-![翻译字幕 （Studio 套餐）](docs/screenshots/en/srt.webp)
+![翻译字幕 （付费套餐）](docs/screenshots/en/srt.webp)
 
 把字幕翻译成其他语言，或校对拼写和断行--**只改文字，时间轴和行数保持不变**。
 
-1. 在 **模型管理 → LLM** 中一次性设置：选择 **9Router**（运行在你电脑上的网关--填写地址和 API 密钥）、**Claude CLI**、**Antigravity**（`agy`）或 **Codex CLI**（安装并登录）。每行都有 **指南** 按钮列出安装命令；安装后点击 **刷新列表**，应用会检测并列出其模型。
-2. 用 **导入文件** 打开 `.srt`、`.vtt`、`.ass`、`.sbv`、`.txt`--或使用 **从提取字幕导入**。`.txt` 没有时间轴，应用会分配临时时间并提示你。
-3. 建议：**整理文本** 会把在句中被切断的片段重新拼接（常见于视频剪辑软件导出的字幕），应用前会显示类似 *"120 行 → 68 行"* 的预览。
-4. 选择 **翻译**、**润色** 或 **翻译 + 润色**，选择目标语言和模型，然后点击 **开始运行**。
-5. **一致性表** 为整个文件统一人名、术语和称谓，并随每一段一起发送；你可以编辑它，也可以选择在翻译前暂停审阅。
-6. 检查 **结果** 列（AI 遗漏的行会标记 ⚠ 并保留原文），选择 **SRT / VTT / TXT** 并点击 **导出结果**。
+1. 在 **模型管理 → 字幕 LLM** 中一次性设置，三种方式任选其一：**命令行工具**（Claude CLI、Antigravity CLI 或 Codex CLI：点击 **自动安装**，再点击 **登录**）、**9Router**（运行在你电脑上的网关，需要 Node.js 20 或更高版本：点击 **自动安装**、**启动**，再通过 **打开控制台** 连接模型来源），或使用你自己密钥的 **直连 API**（DeepSeek、Gemini、OpenRouter、Groq、Qwen、Kimi、Mistral：**指南** 按钮会说明如何获取密钥）。如果新模型没有出现，请点击 **刷新列表**。
+2. 用 **打开文件** 打开 `.srt`、`.vtt`、`.ass`、`.sbv`、`.txt`--或使用 **从提取字幕导入**。`.txt` 没有时间轴，应用会分配临时时间并提示你。
+3. 建议：**翻译前整理句子** 会把在句中被切断的片段重新拼接（常见于视频剪辑软件导出的字幕），应用前会显示类似 *"120 行 → 68 行"* 的预览。
+4. 选择 **翻译**、**润色** 或 **翻译 + 润色**，选择目标语言和模型，然后点击运行按钮（例如 **翻译 · 120 句**）。
+5. **一致性** 表 为整个文件统一人名、术语和称谓，并随每一段一起发送；你可以编辑它，也可以选择在翻译前暂停审阅。
+6. 检查结果列（AI 遗漏的行会标记 ⚠ 并保留原文），选择 **SRT / VTT / TXT** 并点击 **导出**。
 
 ### 🗂️ 声音库
 
@@ -190,17 +193,23 @@
 
 ![模型管理](docs/screenshots/en/model.webp)
 
-分为三个部分：**AI 模型**、**字幕 LLM** 和 **硬件**（选择 GPU / CPU，空闲时释放显存）。在 AI 模型下，每个模型一行，显示大小和状态：AI 语音模型以及各识别模型（Tiny、Base、Small、Turbo、Large v3）。只下载你需要的，并可更改**模型文件夹**（例如移到 D 盘以节省 C 盘空间--把旧模型文件夹复制过去，或让应用重新下载）。翻译用的 **LLM** 服务商和 **自动释放显存** 计时器也在这里设置。
+分为三个部分：**AI 模型**、**字幕 LLM** 和 **硬件**（选择 GPU / CPU，空闲时释放显存）。在 AI 模型下，每个模型一行，显示大小和状态：AI 语音模型以及各识别模型（Tiny、Base、Small、Turbo、Large v3）。只下载你需要的，并可更改**模型文件夹**（例如移到 D 盘以节省 C 盘空间--把旧模型文件夹复制过去，或让应用重新下载）。翻译用的 **LLM** 服务商和 **闲置多久后释放显存** 计时器也在这里设置。
 
-### 🗒 渲染队列 *（Studio 套餐）*
+### 🗒 渲染队列 *（付费套餐）*
 
 不必生成一个剧本再手动导出--点击 **添加到队列**，把当前剧本 + 声音 + 设置保存为一个任务，**拥有独立名称和输出文件夹**。点击 **运行队列**，应用会逐个处理并保存文件。每个任务显示 `X/N 句`，让你看出哪个任务因出错缺句；**重新加载** 可把任务载回其选项卡进行修改（失败的行标记 ❌）。关闭并重新打开应用后队列依然保留。
 
-### 🔗 Webhook API *（Studio 套餐）*
+### 🔗 MCP & REST API *（付费套餐）*
 
-![Webhook API （Studio 套餐）](docs/screenshots/en/webhook.webp)
+![MCP & REST API （付费套餐）](docs/screenshots/en/webhook.webp)
 
-本地 REST 服务器，让 n8n、Make、Zapier、Python/cURL 或 AI 智能体自动生成语音。默认 `127.0.0.1:8766`（仅本机），带 API 密钥、带复制按钮的完整 **URL** 框、随应用自动启动选项和实时请求日志。把 IP 改为 `0.0.0.0` / 局域网 IP 可让其他设备调用--此时 API 密钥通过未加密的 HTTP 传输。完整接口说明：[`docs/WEBHOOK_INTEGRATION.en.md`](docs/WEBHOOK_INTEGRATION.en.md)。
+只需粘贴一句话，即可通过 **MCP** 连接 AI 智能体（Claude Code、Codex、Cursor、Claude Desktop…），也可以调用 REST API。
+
+- **MCP：** 选择智能体，点击 **复制**，把这句话粘贴给它。智能体会自行完成连接，之后就能列出你的声音并为你生成语音。这句话包含你的 API 密钥，请只粘贴给你自己的智能体。
+- **REST API：** 提供 **cURL**、**Python** 和 **n8n / Make** 的现成示例，还有一句话可让 AI 智能体替你写代码。
+- **服务器：** 默认运行在 `127.0.0.1:8766`（仅本机），带 API 密钥、自动启动选项和请求日志。如果服务器未启动，点击 MCP 或 REST API 区块中的 **复制** 会自动启动它。把 IP 改为 `0.0.0.0` / 局域网 IP 可让其他设备调用--此时 API 密钥通过未加密的 HTTP 传输。
+
+完整接口说明：[`docs/WEBHOOK_INTEGRATION.en.md`](docs/WEBHOOK_INTEGRATION.en.md)。
 
 ---
 
@@ -209,7 +218,7 @@
 <details>
 <summary><b>音频母带处理--6 种处理模式</b></summary>
 
-在三个语音选项卡的 **音频母带处理** 区域（在一个选项卡中修改，其他选项卡会同步）：
+在三个语音选项卡的 **音频调整** 区域（在一个选项卡中修改，其他选项卡会同步）：
 
 - 📻 **广播** *（默认）*--广播/播客标准，温暖、压缩紧凑。
 - 🎬 **电影**--宽广混响，轻度压缩。
@@ -243,14 +252,14 @@
 <details>
 <summary><b>发音词典</b></summary>
 
-文本中有 `%`、`$`、`°C`、`m²`、品牌名…？生成前点击 **调整发音**：应用会询问每个符号/词的读法，你只需输入一次（例如 `%` → `百分之`），应用会按输出语言记住。
+文本中有 `%`、`$`、`°C`、`m²`、品牌名…？随时可以打开工具栏中的 **发音词典** 查看词典，并用 **+ 添加词** 添加词语。生成前遇到新的符号或词语时，应用也会询问读法：你只需输入一次（例如 `%` → `百分之`），应用会按输出语言记住。
 
 </details>
 
 <details>
 <summary><b>导出时的语速与字幕</b></summary>
 
-- **朗读速度** 位于 *高级设置*；播放器上的 **速度** 控件可加快/放慢试听，导出的文件保持该速度且不改变音高。
+- **朗读速度** 位于右侧 **设置** 选项卡的 *高级设置* 中；在多人对话中，每个声音有各自的速度。导出的文件保持该速度且不改变音高。
 - **同时导出字幕** 会在音频旁写入同名 `.srt`，时间轴取自调整语速后每句的实际时长。
 - **语音适配字幕时间轴**：当剧本来自 `.srt` 时，每行会加速（最多 1.8×）以适配其字幕时段--绝不放慢。
 
@@ -259,7 +268,7 @@
 <details>
 <summary><b>自动释放内存</b></summary>
 
-应用空闲一段时间（默认 5 分钟）后，AI 模型会从显存/内存中卸载以减轻电脑负担；下次操作时自动重新加载。可在 **模型管理 → 自动释放显存** 中修改时间或关闭。
+应用空闲一段时间（默认 5 分钟）后，AI 模型会从显存/内存中卸载以减轻电脑负担；下次操作时自动重新加载。可在 **模型管理 → 硬件 → 闲置多久后释放显存** 中修改时间或关闭。
 
 </details>
 
@@ -284,7 +293,7 @@
 
 | 内容 | Windows | macOS |
 |---|---|---|
-| 导出的音频（默认） | 解压应用所在文件夹内的 `output\` | `~/Documents/G-Labs Voice Studio/output` |
+| 导出的音频（默认） | `Documents\G-Labs Voice Studio\output` | `~/Documents/G-Labs Voice Studio/output` |
 | 设置、登录会话 | `%APPDATA%\G-Labs Voice Studio` | `~/Library/Application Support/G-Labs Voice Studio` |
 | 你的声音库 | `%APPDATA%\G-Labs Voice Studio\voice_studio\voices` | `~/Library/Application Support/G-Labs Voice Studio/voice_studio/voices` |
 | AI 模型 | `%APPDATA%\G-Labs Voice Studio\voice_studio\model`（或你选择的文件夹） | `~/Library/Application Support/G-Labs Voice Studio/voice_studio/model`（或你选择的文件夹） |
@@ -304,22 +313,22 @@
 
 **提示已切换到 CPU 运行**--你的显卡不兼容（例如 GTX 10 系列）。所有功能照常可用，只是较慢；想要速度需要 NVIDIA RTX 20 系列或更新显卡，或 Apple Silicon Mac。
 
-**每次只生成 1 行**--你正在使用试用版。购买 Studio 套餐即可不限行数。
+**每次只生成 1 行**--你正在使用试用版。购买付费套餐即可不限行数。
 
 **被登出，提示账号已在其他设备登录**--一个账号同一时间只能在一台电脑上运行；请在你要使用的电脑上重新登录。
 
 **克隆的声音读错字 / 声音跑偏**--*样本文本* 必须与样本中的话完全一致；请选择清晰、噪音少的样本。
 
-**特殊字符读错（`100%`、`25°C`…）**--在 **调整发音** 中添加读法。
+**特殊字符读错（`100%`、`25°C`…）**--在 **发音词典** 中添加读法。
 
 **C 盘被模型占满**--在 **模型管理** 中更改模型文件夹，然后复制旧模型文件夹过去或让应用重新下载。
 
-**翻译字幕 选项卡中没有可选模型**--按照 **指南** 按钮安装并登录一个 LLM 服务商（9Router、Claude CLI、Antigravity、Codex），然后点击 **刷新列表**。
+**翻译字幕 选项卡中没有可选模型**--在 **模型管理 → 字幕 LLM** 中安装并登录一个命令行工具（Claude CLI、Antigravity CLI、Codex CLI），设置 9Router 或填写 API 密钥，然后点击 **刷新列表**。
 
-**需要查看详细错误信息**--点击侧边栏中的 **详细日志**。
+**需要查看详细错误信息**--打开 **设置 → 支持 → 日志 → 打开**。
 
 ---
 
-📖 [产品页面](https://duckspace.net/en/voice-studio/) · [使用指南](https://duckmartians.info/voice/guide/en/) · [更新日志](CHANGELOG.md) · [Discord](https://discord.gg/munMZEBMw5)
+📖 [产品页面](https://duckspace.net/en/voice-studio/) · [更新日志](CHANGELOG.md) · [Discord](https://discord.gg/munMZEBMw5)
 
 © 2026 Duck Martians AI Labs. 保留所有权利。

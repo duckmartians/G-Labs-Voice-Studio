@@ -1,11 +1,11 @@
-# G-Labs Voice Studio - Hướng dẫn tích hợp Webhook API
+# G-Labs Voice Studio - Hướng dẫn tích hợp MCP & REST API
 
 > Đối tượng đọc: lập trình viên, người tích hợp kỹ thuật, và AI agent.
-> Mục tiêu: cung cấp đầy đủ mọi thứ cần để tích hợp đúng Webhook REST API của Voice
-> Studio - endpoint, xác thực, schema request/response, voice preset, tham số, xử lý
+> Mục tiêu: cung cấp đầy đủ mọi thứ cần để tích hợp đúng REST API của Voice
+> Studio và nối AI agent qua MCP (mục 12) - endpoint, xác thực, schema request/response, voice preset, tham số, xử lý
 > lỗi, và quy trình bất đồng bộ (gửi → hỏi trạng thái → tải về).
 
-Tài liệu này mô tả API do tab **Webhook** của ứng dụng desktop **G-Labs Voice Studio**
+Tài liệu này mô tả API do trang **MCP & REST API** của ứng dụng desktop **G-Labs Voice Studio**
 (studio chuyển văn-bản-thành-giọng-nói / nhân bản giọng zero-shot) cung cấp. Nó cho
 phép các công cụ bên ngoài (n8n, Make.com, Zapier, script tự viết, AI agent) tạo audio
 giọng nói từ văn bản bằng các giọng bạn đã lưu trong **Voice Bank** của app.
@@ -20,15 +20,15 @@ giọng nói từ văn bản bằng các giọng bạn đã lưu trong **Voice B
 - **Mặc định chỉ máy này gọi được.** API chạy ở `http://<ip>:<port>`, mặc định bind vào
   `127.0.0.1` (loopback) - **không** máy nào khác gọi được. Tích hợp của bạn nên chạy
   **trên cùng máy**.
-- **Muốn máy khác gọi vào:** đổi ô **IP** trong tab Webhook sang `0.0.0.0` (nghe trên
+- **Muốn máy khác gọi vào:** đổi ô **IP** trong trang MCP & REST API sang `0.0.0.0` (nghe trên
   mọi card mạng) hoặc một IP LAN cụ thể. ⚠️ Khi đó **API key đi qua HTTP không mã hoá** -
   chỉ làm trong mạng nội bộ tin cậy, còn ra Internet thì hãy đặt sau reverse proxy có TLS.
-- **Port mặc định:** `8766` (đổi được trong tab Webhook).
-- **Bạn phải bật máy chủ.** Mở app → tab **Webhook** → **Khởi động**. Hàng điều khiển có
+- **Port mặc định:** `8766` (đổi được trong trang MCP & REST API).
+- **Bạn phải bật máy chủ.** Mở app → trang **MCP & REST API** → **Khởi động**. Hàng điều khiển có
   ô **IP**, ô **Cổng**, ô **URL** đầy đủ kèm nút **Sao chép**, và ô tích **Tự động khởi
   động server khi mở app** (tick vào là chạy ngay). Trong lúc server chạy, ô IP và Cổng
   bị khoá - muốn đổi thì dừng server trước.
-- **API key** cũng nằm ở tab này (hiện dạng che, có nút Sao chép và nút Tạo khoá mới).
+- **API key** cũng nằm ở trang này (hiện dạng che, có nút Sao chép và nút Tạo khoá mới).
 - **Phải lưu giọng trước.** Việc tạo luôn dùng một **`preset_id`** trỏ tới giọng đã
   lưu trong **Voice Bank** của app. Liệt kê bằng `GET /api/voices`; tạo giọng trong
   giao diện Voice Studio.
@@ -63,7 +63,7 @@ hoặc
 Authorization: Bearer <api-key-của-bạn>
 ```
 
-- Key được **tự sinh khi mở app lần đầu** và hiển thị trong tab **Webhook**.
+- Key được **tự sinh khi mở app lần đầu** và hiển thị trong trang **MCP & REST API**.
 - **Nếu người vận hành chưa đặt key nào, máy chủ ở chế độ mở** (không xác thực) - nhưng
   mặc định là đã có key. Hãy coi key là bắt buộc.
 - Key sai/thiếu (khi đã cấu hình) → `401 {"error": "Invalid or missing API key"}`.
@@ -83,6 +83,9 @@ CORS đã bật (`Access-Control-Allow-Origin: *`) và có xử lý preflight `O
 | `GET`  | `/api/result/{task_id}` | ✅ | Lấy kết quả (chỉ khi đã `completed`) |
 | `GET`  | `/api/files/{name}` | ❌ | Tải file audio đã tạo |
 | `GET`  | `/api/tasks` | ✅ | Liệt kê 50 task gần nhất |
+| `GET`  | `/api/setup?key=<key>` | ✅ | Hướng dẫn REST ngắn cho AI agent (Markdown, kèm khoá và danh sách giọng) |
+| `POST` | `/mcp` | ✅ | Máy chủ MCP, xem mục 12 |
+| `GET`  | `/mcp/setup?key=<key>` | ✅ | Hướng dẫn agent tự cài MCP (Markdown) |
 
 Dấu `/` ở cuối được chấp nhận (vd `/api/health/`).
 
@@ -164,7 +167,7 @@ Dấu `/` ở cuối được chấp nhận (vd `/api/health/`).
 `results` là mảng có **một** URL: `http://127.0.0.1:<port>/api/files/<tên-đã-url-encode>`.
 `GET` URL đó (không cần API key) để tải dữ liệu audio thô. `Content-Type` đặt theo phần
 mở rộng (`audio/wav` hoặc `audio/mpeg`). File lưu nội bộ trên máy chạy app, trong thư mục
-con **audio** của thư mục lưu chọn ở khối **Lưu trữ kết quả** của tab Webhook (mặc định
+con **audio** của thư mục lưu chọn ở khối **Lưu trữ kết quả** của trang MCP & REST API (mặc định
 `output/webhook/audio/`).
 
 ---
@@ -177,7 +180,7 @@ JSON body. **`script` và `preset_id` đều bắt buộc.**
 |--------|------|:--------:|----------|---------|
 | `script` | string | ✅ | - | Văn bản cần đọc. Văn bản dài được tự tách câu; đầu ra là một file audio liền mạch (các câu nối nhau, chèn khoảng lặng ~0.3 giây). |
 | `preset_id` | string | ✅ | - | Một id giọng từ `GET /api/voices` (đã lưu trong Voice Bank). id không tồn tại → task thất bại. |
-| `language` | string | ❌ | `Auto` | `Auto` = tự nhận diện, hoặc tên ngôn ngữ (vd `"english"`, `"vietnamese"`). Model hỗ trợ đa ngôn ngữ. |
+| `language` | string | ❌ | `Auto` | `Auto` = tự nhận diện, hoặc tên ngôn ngữ (vd `"english"`, `"vietnamese"`). Mô hình hỗ trợ đa ngôn ngữ. |
 | `speed` | number | ❌ | `1.0` | Hệ số tốc độ đọc. `>1.0` nhanh hơn, `<1.0` chậm hơn. |
 | `output_format` | string | ❌ | `wav` | `"wav"` (PCM 16-bit) hoặc `"mp3"` (192 kbps). Giá trị khác → `wav`. |
 | `num_step` | int | ❌ | `50` | Số bước diffusion. Cao hơn = có thể chất lượng tốt hơn nhưng chậm; thấp hơn = nhanh. |
@@ -256,6 +259,7 @@ Cấp ngoài cùng: `{ "voices": [...], "count": <int> }`.
 | `400` | `{"error": "Empty body"}` | POST không có body |
 | `400` | `{"error": "Invalid JSON body: ..."}` | POST với JSON sai định dạng |
 | `401` | `{"error": "Invalid or missing API key"}` | Thiếu/sai key (khi đã đặt key) |
+| `413` | `{"error": "Body too large (max 1048576 bytes)"}` | Body lớn hơn 1 MB |
 | `404` | `{"error": "Not found"}` | Route không tồn tại |
 | `404` | `{"error": "Task <id> not found"}` | task không tồn tại ở status/result |
 | `404` | `{"error": "File not found: <name>"}` | File không tồn tại/đã hết hạn |
@@ -296,7 +300,7 @@ bạn không cần poll để phát hiện.
 - **Nạp model ở lần gọi đầu.** Request đầu sau khi mở app có thể lâu hơn (nạp/tải model)
   và có thể thất bại nếu không có model.
 - **Task lưu trong bộ nhớ.** Trạng thái task và ánh xạ `task_id` → kết quả nằm trong app
-  đang chạy; sẽ mất nếu app khởi động lại. Hãy gửi, hỏi trạng thái và tải về trong cùng
+  đang chạy; sẽ mất nếu app khởi động lại. Task đã xong được giữ 1 giờ (200 task gần nhất). Hãy gửi, hỏi trạng thái và tải về trong cùng
   một phiên chạy app.
 - **File lưu nội bộ** (`<thư mục lưu>/audio/`, mặc định `output/webhook/audio/`). Người
   dùng có thể xoá bằng nút **Dọn dẹp** hoặc để app tự xoá file cũ hơn N ngày (khối Lưu trữ
@@ -406,7 +410,7 @@ console.log(url);
 ## 11. Checklist nhanh cho người tích hợp / AI agent
 
 1. Đảm bảo có ít nhất một giọng đã lưu trong **Voice Bank** của app.
-2. Bật máy chủ Webhook trong app; sao chép **port** (mặc định `8766`) và **API key**.
+2. Bật máy chủ ở trang MCP & REST API trong app; sao chép **port** (mặc định `8766`) và **API key**.
 3. `GET /api/voices` → chọn một `preset_id`.
 4. `POST /api/voice/design` với `{ preset_id, script, ... }` (cả `script` và `preset_id` bắt buộc).
 5. Đọc `task_id` từ response `202`.
@@ -415,4 +419,30 @@ console.log(url);
 8. Khi `failed`: đọc chuỗi `error` (vd preset không tồn tại, model chưa nạp).
 9. Nhớ: việc tạo là **tuần tự** (lần lượt từng cái), và task chỉ tồn tại trong phiên
    chạy hiện tại của app.
+
+---
+
+## 12. MCP cho AI agent
+
+MCP chạy cùng máy chủ REST: cùng cổng, cùng khoá API, cùng hàng chờ. Không cần bật riêng.
+
+**Cách nhanh nhất:** mở trang **MCP & REST API**, chọn agent (Claude Code, Codex, Cursor, Claude Desktop hoặc agent khác), bấm
+**Sao chép** ở dòng "Dán vào ..." rồi dán cho agent. Agent tự đọc `/mcp/setup` và tự cài. Máy chủ đang tắt thì nút này bật giúp.
+
+**Tự cấu hình:** Streamable HTTP, địa chỉ `http://127.0.0.1:8766/mcp`, header `Authorization: Bearer <api-key>`. Ví dụ Claude Code:
+
+```bash
+claude mcp add --transport http --scope user glabs-voice http://127.0.0.1:8766/mcp --header "Authorization: Bearer <api-key>"
 ```
+
+| Công cụ | Tham số | Việc làm |
+|---|---|---|
+| `list_voices` | `search` | Giọng trong Voice Bank: id, tên, thẻ |
+| `list_languages` | `search` | Ngôn ngữ đọc được (không có `search` thì chỉ trả các tiếng phổ biến) |
+| `generate_speech` | `text`*, `voice`*, `language`, `speed`, `format`, `num_step`, `guidance_scale`, `wait_seconds` | Tạo giọng, chờ xong rồi trả đường dẫn tệp trên máy |
+| `get_task` | `task_id`*, `wait_seconds` | Chờ và xem kết quả một tác vụ |
+| `list_tasks` | `status`, `limit` | Các tác vụ gần đây |
+
+- `voice` nhận id hoặc đúng tên giọng. `text` tối đa 50.000 ký tự. Khoảng giá trị khác giống mục 5, nhưng sai thì báo lỗi ngay.
+- `wait_seconds` mặc định 40, tối đa 50. Chưa xong thì trả `pending` / `running` kèm `task_id`: gọi `get_task` tiếp.
+- Chạm tới `/mcp` từ một trang web lạ (header `Origin` là tên miền ngoài) bị chặn với mã `403`.

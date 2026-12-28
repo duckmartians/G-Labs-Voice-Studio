@@ -15,9 +15,9 @@
 </p>
 
 <p align="center">
-  <a href="https://drive.google.com/drive/u/0/folders/1BOH-3lF_rGu8QU4b07pt203a-WdOAb-G"><img alt="Baixar para Windows" src="https://img.shields.io/badge/Baixar-Windows-0078D6?style=for-the-badge&logo=data:image/svg%2bxml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0iI2ZmZiI%2BPHBhdGggZD0iTTAgMGgxMS40djExLjRIMHpNMTIuNiAwSDI0djExLjRIMTIuNnpNMCAxMi42aDExLjRWMjRIMHpNMTIuNiAxMi42SDI0VjI0SDEyLjZ6Ii8%2BPC9zdmc%2B&logoColor=white"></a>&nbsp;
+  <a href="https://glab.duckmartians.info/download/voice/win"><img alt="Baixar para Windows" src="https://img.shields.io/badge/Baixar-Windows-0078D6?style=for-the-badge&logo=data:image/svg%2bxml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0iI2ZmZiI%2BPHBhdGggZD0iTTAgMGgxMS40djExLjRIMHpNMTIuNiAwSDI0djExLjRIMTIuNnpNMCAxMi42aDExLjRWMjRIMHpNMTIuNiAxMi42SDI0VjI0SDEyLjZ6Ii8%2BPC9zdmc%2B&logoColor=white"></a>&nbsp;
   <a href="https://apps.microsoft.com/detail/XPFMB54DHFL7QS"><img alt="Microsoft Store" src="https://img.shields.io/badge/Baixar-Microsoft%20Store-0067B8?style=for-the-badge&logo=data:image/svg%2bxml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0iI2ZmZiI%2BPHBhdGggZD0iTTAgMGgxMS40djExLjRIMHpNMTIuNiAwSDI0djExLjRIMTIuNnpNMCAxMi42aDExLjRWMjRIMHpNMTIuNiAxMi42SDI0VjI0SDEyLjZ6Ii8%2BPC9zdmc%2B&logoColor=white"></a><br>
-  <a href="https://drive.google.com/drive/u/0/folders/1iEAUo5XOcr_3VmDoqIaiuq-zG8BLnxta"><img alt="Baixar para macOS (Apple Silicon)" src="https://img.shields.io/badge/Baixar-macOS%20Apple%20Silicon-000000?style=for-the-badge&logo=apple&logoColor=white"></a><br>
+  <a href="https://glab.duckmartians.info/download/voice/mac-arm64"><img alt="Baixar para macOS (Apple Silicon)" src="https://img.shields.io/badge/Baixar-macOS%20Apple%20Silicon-000000?style=for-the-badge&logo=apple&logoColor=white"></a><br>
   <a href="https://www.youtube.com/watch?v=3J8GdUEfFlI"><img alt="Vídeo tutorial no YouTube" src="https://img.shields.io/badge/YouTube-V%C3%ADdeo%20tutorial-FF0000?style=for-the-badge&logo=youtube&logoColor=white"></a>
 </p>
 
@@ -27,12 +27,12 @@
 
 ### Passo 1 - Escolha a versão certa para o seu computador
 
-As versões são distribuídas pelas pastas oficiais do Google Drive:
+Baixe a versão mais recente em [duckspace.net](https://duckspace.net/en/voice-studio/) ou pelos links abaixo:
 
-| Seu computador | Google Drive | Observação |
+| Seu computador | Download | Observação |
 |---|---|---|
-| 🪟 **Windows 10/11 (64 bits)** | [Windows](https://drive.google.com/drive/u/0/folders/1BOH-3lF_rGu8QU4b07pt203a-WdOAb-G) | Um `.zip` - extraia e execute, sem instalador |
-| 🍎 **Mac com chip Apple (M1/M2/M3/M4…)** | [macOS Apple Silicon](https://drive.google.com/drive/u/0/folders/1iEAUo5XOcr_3VmDoqIaiuq-zG8BLnxta) | Um `.dmg`, requer macOS 12 ou mais recente |
+| 🪟 **Windows 10/11 (64 bits)** | [Windows](https://glab.duckmartians.info/download/voice/win) · [Microsoft Store](https://apps.microsoft.com/detail/XPFMB54DHFL7QS) | Instalador assinado, não precisa de direitos de administrador |
+| 🍎 **Mac com chip Apple (M1/M2/M3/M4…)** | [macOS Apple Silicon](https://glab.duckmartians.info/download/voice/mac-arm64) | Um `.dmg`, requer macOS 12 ou mais recente |
 
 > **Macs com Intel não são suportados** - só existe versão para Apple Silicon. Não sabe qual chip o seu Mac tem? Clique no menu  → **Sobre Este Mac**: uma linha **Chip** com "Apple M…" funciona; uma linha **Processador** com "Intel…" não.
 
@@ -41,12 +41,13 @@ As versões são distribuídas pelas pastas oficiais do Google Drive:
 <details open>
 <summary><b>🪟 No Windows</b></summary>
 
-1. Baixe o `.zip` do Windows (por exemplo `G-Labs-Voice-Studio-v2.0.3-win.zip`) e **extraia** para qualquer pasta - o disco precisa de pelo menos 10 GB livres (os modelos de IA baixados depois ocupam vários GB).
-2. Abra a pasta extraída e execute **`G-Labs-Voice-Studio.exe`** (o exe fica ao lado dos arquivos de que precisa nesta pasta - não os mova nem apague).
-3. O `G-Labs-Voice-Studio.exe` é assinado digitalmente por **DUCKMARTIANS**. Se uma versão recém-lançada ainda mostrar **"O Windows protegeu o computador"** (SmartScreen), confira se o editor é DUCKMARTIANS e clique em **Mais informações** → **Executar assim mesmo**.
-4. **Crie um atalho:** clique com o botão direito em `G-Labs-Voice-Studio.exe` → **Enviar para** → **Área de trabalho (criar atalho)** para abrir rápido da próxima vez.
+1. Abra o **`G-Labs-Voice-Studio-setup.exe`** baixado e siga o instalador até o fim. Ele instala só para a sua conta do Windows, então não precisa de direitos de administrador. O disco precisa de pelo menos 10 GB livres (os modelos de IA baixados depois ocupam vários GB).
+2. O instalador é assinado digitalmente por **DUCKMARTIANS**. Se uma versão recém-lançada ainda mostrar **"O Windows protegeu o computador"** (SmartScreen), confira se o editor é DUCKMARTIANS e clique em **Mais informações** → **Executar assim mesmo**.
+3. Abra o app pelo **Menu Iniciar**. Se também quiser um atalho na Área de Trabalho, marque essa opção no instalador.
 
 > ⏳ **A primeira abertura pode levar 30-60 segundos** (a tela de abertura fica parada) enquanto o Windows faz a verificação de segurança do app e das bibliotecas gráficas. Aguarde, não feche - as próximas aberturas são mais rápidas.
+
+> 📦 **Usa uma versão zip antiga?** Basta executar o instalador: suas configurações, vozes e modelos baixados são mantidos. Tire os áudios de que precisa da pasta `output` dentro da pasta extraída antiga e depois pode apagar essa pasta.
 
 </details>
 
@@ -65,17 +66,19 @@ As versões são distribuídas pelas pastas oficiais do Google Drive:
 
 </details>
 
+> 🔄 **Atualizações:** a partir da versão 2.0.7, o app baixa novas versões em segundo plano e avisa quando estão prontas. Clique em **Fechar e abrir a nova versão**: no Windows, o app fecha, atualiza e abre de novo sozinho; no macOS, o novo `.dmg` é aberto e você arrasta o app para Applications para substituir o antigo. A versão da Microsoft Store é atualizada pela Store.
+
 ### Passo 3 - Entrar e escolher um plano
 
-**Você precisa entrar com o Google** (Configurações ⚙️ → aba **Contas com licença** → **Entrar com Google**) para o app verificar sua licença. Uma conta roda em **um computador por vez** - entrar em outro dispositivo encerra a sessão no anterior.
+**Você precisa entrar com o Google** (**Configurações** → **Conta e plano** → **Entrar com Google**) para o app verificar sua licença. Uma conta roda em **um computador por vez** - entrar em outro dispositivo encerra a sessão no anterior.
 
-| Plano | Preço | Inclui |
-|---|---|---|
-| **Avaliação** | Grátis | Linhas limitadas por geração (1 por padrão) - o bastante para checar se seu computador roda bem antes de comprar |
-| **Plano Studio** | 1 mês $5 · 6 meses $25 · 1 ano $50 (100.000đ / 500.000đ / 1.000.000đ via VietQR) | Linhas ilimitadas, **Fila de renderização**, aba **Tradução**, **Webhook API** |
+| Plano | Inclui |
+|---|---|
+| **Avaliação** (grátis) | Linhas limitadas por geração (1 por padrão) - o bastante para checar se seu computador roda bem antes de comprar |
+| **Plano pago** | Linhas ilimitadas, **Fila de renderização**, página **Tradução**, **MCP & REST API** |
 
-- Compre dentro do app (Configurações → **Contas com licença**) por **transferência VietQR**, **PayPal** (cartão internacional) ou **USDT**. Os planos são por período, não renovam automaticamente e são ativados na conta Google com que você entrou.
-- O Plano Studio é só do Voice Studio e é **separado** do Plus/Max do G-Labs Studio.
+- Os preços aparecem e são pagos dentro do app: **Configurações** → **Conta e plano** → **Assinar um plano**. Os planos são por período, não renovam automaticamente e são ativados na conta Google com que você entrou.
+- O plano pago é só do Voice Studio e é **separado** do Plus/Max do G-Labs Studio.
 - Reembolso disponível nas primeiras **24 horas** após o pagamento - veja a [Política de reembolso](https://duckspace.net/refunds.html#en). Rode a avaliação grátis antes para ter certeza de que seu computador dá conta.
 
 ---
@@ -83,10 +86,10 @@ As versões são distribuídas pelas pastas oficiais do Google Drive:
 ## Primeira execução
 
 1. **Abra o app e escolha o idioma da interface** na tela de boas-vindas (dá para mudar depois nas Configurações).
-2. **Entre com o Google** - Configurações ⚙️ → **Contas com licença** → **Entrar com Google**.
+2. **Entre com o Google** - **Configurações** → **Conta e plano** → **Entrar com Google**.
 3. **Baixe o modelo de voz** - abra a aba **Gerenciar Modelos** (ou siga o aviso do app) e baixe o modelo de voz de IA (vários GB, só uma vez). Os modelos de reconhecimento de fala são baixados separadamente na primeira vez que você os usa.
-4. **Abra a aba Ler Texto**, escolha o **idioma de saída** e uma voz da biblioteca (30 vozes prontas).
-5. Cole o texto → **Adicionar à tabela** → **Iniciar**. Ouça cada linha e clique em **Exportar áudio** para salvar o arquivo (com legenda `.srt` por padrão).
+4. **Abra a aba Ler Texto**, escolha o **Idioma da leitura** e uma voz da biblioteca (30 vozes prontas).
+5. Cole o texto → **Adicionar à tabela** → **Gerar**. Ouça cada linha e clique em **Exportar** para salvar o arquivo (com legenda `.srt` por padrão).
 
 ---
 
@@ -102,21 +105,21 @@ As versões são distribuídas pelas pastas oficiais do Google Drive:
 - **Saída multilíngue** - vietnamita, inglês, chinês, japonês, coreano, francês, alemão, espanhol e muitos outros.
 - **Diálogo com várias vozes** - roteiros `<Nome>: fala`, cada personagem com sua voz e velocidade.
 - **Trocar voz e dublagem** - carregue um vídeo, reconheça a fala ou traga legendas já traduzidas e regrave cada linha dentro do seu intervalo de tempo original; exporte o áudio ou um vídeo com a voz trocada, mantendo a música original.
-- **Extração de legendas** - transcreve MP3, WAV, M4A, FLAC, MP4, MOV…; exporta TXT ou SRT com tempo por palavra.
-- **Tradução de legendas com IA** *(Plano Studio)* - traduza ou revise `.srt`, `.vtt`, `.ass`, `.sbv`, `.txt`; tempos e número de linhas ficam exatamente iguais.
+- **Extração de legendas** - transcreve MP3, WAV, M4A, FLAC, MP4, MOV…; exporta SRT, VTT ou TXT com tempo por palavra.
+- **Tradução de legendas com IA** *(plano pago)* - traduza ou revise `.srt`, `.vtt`, `.ass`, `.sbv`, `.txt`; tempos e número de linhas ficam exatamente iguais.
 - **Biblioteca de vozes** - página própria: 30 vozes prontas, salve as suas, ouça qualquer voz com uma frase que você digitar, fixe ⭐ favoritas, faça backup/restauração em arquivos `.vcp`.
 - **Ajuste fino de áudio** - 6 modos de processamento, nivelamento de volume, 13 tags de expressão e um dicionário de pronúncia que lembra como ler `100%`, `25°C`, `m²`.
 - **Exportação flexível** - WAV ou MP3, um arquivo único ou um por frase, com `.srt`; baixe uma linha só pelo botão ⬇.
-- **Fila de renderização** *(Plano Studio)* - enfileire vários roteiros; o app executa um após o outro e salva os arquivos.
-- **Webhook API** *(Plano Studio)* - servidor REST local para n8n, Make, Zapier, Python/cURL ou agentes de IA.
+- **Fila de renderização** *(plano pago)* - enfileire vários roteiros; o app executa um após o outro e salva os arquivos.
+- **MCP & REST API** *(plano pago)* - conecte agentes de IA (Claude Code, Codex, Cursor, Claude Desktop...) colando uma única frase, ou chame a REST API local por cURL, Python, n8n ou Make.
 - **Cuida do seu hardware** - placa de vídeo incompatível passa para CPU com aviso claro; a memória da GPU é liberada automaticamente quando ocioso.
-- **9 idiomas de interface** - Tiếng Việt, English, Português, Türkçe, 简体中文, हिन्दी, বাংলা, اردو, Русский.
+- **9 idiomas de interface** - Tiếng Việt, English, Português, Türkçe, 简体中文, हिन्दी, বাংলা, اردو, Русский. O app segue o tema claro ou escuro do sistema.
 
 ---
 
 ## Páginas
 
-As páginas ficam na barra lateral esquerda, agrupadas em **Criar áudio** (Ler Texto, Diálogo em Grupo, Trocar voz) · **Legendas** (Extrair Legendas, Tradução) · **Vozes** (Clonar Voz, Biblioteca de vozes) · **Sistema** (Gerenciar Modelos, Webhook API, Fila). As páginas de voz seguem o mesmo ritmo: escolha o **Idioma da leitura** na barra de ferramentas → cole o texto em **Texto original** ou use **Importar** para um `.txt` / `.srt` → **Adicionar à tabela** (o app divide as frases do jeito que você escolher, **Mesclagem inteligente** por padrão) → **Gerar** → ouça e corrija linhas individuais → **Exportar**.
+As páginas ficam na barra lateral esquerda: Ler Texto, Diálogo em Grupo, Trocar voz, Extrair Legendas, Tradução, Clonar Voz, Biblioteca de vozes, Gerenciar Modelos, MCP & REST API e Fila, com Configurações embaixo. As páginas de voz seguem o mesmo ritmo: escolha o **Idioma da leitura** na barra de ferramentas → cole o texto em **Texto original** ou use **Importar** para um `.txt` / `.srt` → **Adicionar à tabela** (o app divide as frases do jeito que você escolher, **Mesclagem inteligente** por padrão) → **Gerar** → ouça e corrija linhas individuais → **Exportar**.
 
 ### 🔊 Clonar Voz
 
@@ -133,7 +136,7 @@ Digite uma frase de teste, clique em **Iniciar**, ouça e então dê um nome à 
 
 ![Ler Texto](docs/screenshots/en/tts.webp)
 
-Na aba **Voz**, à direita, escolha uma **Voz salva** da biblioteca ou **Voz aleatória** para criar uma nova por *gênero, idade e tom* (o sotaque do inglês fica em **Configurações → Geral**). Gerar de novo uma única linha mantém a mesma voz; use **Salvar** para guardar na biblioteca as que você gostar.
+Na aba **Voz**, à direita, escolha uma **Voz salva** da biblioteca ou **Voz aleatória** para criar uma nova por *gênero, idade e tom* (o sotaque do inglês fica em **Ajustes → Geral**). Gerar de novo uma única linha mantém a mesma voz; use **Salvar** para guardar na biblioteca as que você gostar.
 
 Clique em uma linha para editar o texto, adicionar uma pausa antes dela (**Pausa antes**) ou gerar de novo só essa linha (**Gerar de novo**); a linha do tempo abaixo reproduz a peça inteira, e você arrasta o cursor de reprodução para saltar pelo áudio. **Pronúncia** ensina o app a ler coisas como `25°C` ou `100%` (fica salvo para todos os roteiros futuros); **Etiquetas de expressão** inserem `[laughter]`, `[sigh]`… no texto. A velocidade de leitura e os 6 estilos de som ficam na aba **Ajustes**.
 
@@ -165,20 +168,20 @@ O monitor permite comparar **Original / Nova voz / Nova voz + fundo** (a música
 
 ![Extrair Legendas](docs/screenshots/en/asr.webp)
 
-Escolha um arquivo de áudio/vídeo (MP3, WAV, M4A, FLAC, MP4, MOV…), o idioma falado e um modelo de reconhecimento (Tiny → Large v3, cada um mostrando a VRAM necessária) e execute. As linhas de legenda são montadas a partir do tempo de cada palavra e quebram em pausas reais / fim de frase / limite de caracteres; altere os campos *máx. de caracteres, máx. de segundos, limiar de pausa* e a tabela se atualiza na hora, sem transcrever de novo. Edite direto na tabela e exporte `.txt` ou `.srt`.
+Escolha um arquivo de áudio/vídeo (MP3, WAV, M4A, FLAC, MP4, MOV…), o idioma falado e um modelo de reconhecimento (Tiny → Large v3, cada um mostrando a VRAM necessária) e clique em **Transcrever**. As linhas de legenda são montadas a partir do tempo de cada palavra e quebram em pausas reais / fim de frase / limite de caracteres; altere os campos **Máximo por fala**, **Fala mais longa** e **Quebrar na pausa** e a tabela se atualiza na hora, sem transcrever de novo. Edite direto na tabela e exporte `.srt`, `.vtt` ou `.txt`.
 
-### 🌐 Tradução *(Plano Studio)*
+### 🌐 Tradução *(plano pago)*
 
 ![Tradução](docs/screenshots/en/srt.webp)
 
 Traduza legendas para outro idioma ou revise ortografia e quebras de linha - **só o texto muda; tempos e número de linhas ficam iguais**.
 
-1. Configuração única em **Gerenciar Modelos → LLM**: escolha **9Router** (um gateway rodando na sua máquina - informe endereço + chave de API), **Claude CLI**, **Antigravity** (`agy`) ou **Codex CLI** (instale e faça login). Cada linha tem um botão **Guia** com o comando de instalação; depois de instalar, clique em **Atualizar lista** e o app detecta e lista os modelos.
-2. **Importar** `.srt`, `.vtt`, `.ass`, `.sbv`, `.txt` - ou **Das Legendas**. Um `.txt` não tem tempos, então o app atribui tempos provisórios e avisa.
-3. Recomendado: **Organizar o texto** junta fragmentos cortados no meio da frase (comum em legendas exportadas de editores de vídeo), com prévia como *"120 linhas → 68 linhas"* antes de aplicar.
-4. Escolha **Traduzir**, **Editar** ou **Traduzir + Editar**, o idioma de destino e o modelo, e clique em **Iniciar**.
-5. A **Tabela de consistência** fixa nomes, termos e formas de tratamento para o arquivo inteiro e é enviada com cada trecho; você pode editá-la e, opcionalmente, parar para revisá-la antes de traduzir.
-6. Confira a coluna **Resultado** (linhas que a IA deixou de fora ficam marcadas com ⚠ e mantêm o texto original), escolha **SRT / VTT / TXT** e clique em **Exportar**.
+1. Configuração única em **Gerenciar Modelos → LLM de legendas**, escolha uma das três formas: uma **ferramenta de linha de comando** (Claude CLI, Antigravity CLI ou Codex CLI: clique em **Instalar automaticamente** e depois em **Entrar**), **9Router** (um gateway rodando na sua máquina, precisa do Node.js 20 ou mais recente: clique em **Instalar automaticamente**, **Iniciar** e conecte uma fonte de modelos em **Abrir painel**), ou **API direta** com a sua chave (DeepSeek, Gemini, OpenRouter, Groq, Qwen, Kimi, Mistral: o botão **Guia** mostra como obter a chave). Se um modelo novo não aparecer, clique em **Atualizar lista**.
+2. **Abrir arquivo**: `.srt`, `.vtt`, `.ass`, `.sbv`, `.txt` - ou **Das Legendas**. Um `.txt` não tem tempos, então o app atribui tempos provisórios e avisa.
+3. Recomendado: **Ajustar linhas antes de traduzir** junta fragmentos cortados no meio da frase (comum em legendas exportadas de editores de vídeo), com prévia como *"120 linhas → 68 linhas"* antes de aplicar.
+4. Escolha **Traduzir**, **Editar** ou **Traduzir + Editar**, o idioma de destino e o modelo, e clique no botão de execução (por exemplo **Traduzir · 120 linhas**).
+5. A tabela **Consistência** fixa nomes, termos e formas de tratamento para o arquivo inteiro e é enviada com cada trecho; você pode editá-la e, opcionalmente, parar para revisá-la antes de traduzir.
+6. Confira a coluna de resultado (linhas que a IA deixou de fora ficam marcadas com ⚠ e mantêm o texto original), escolha **SRT / VTT / TXT** e clique em **Exportar**.
 
 ### 🗂️ Biblioteca de vozes
 
@@ -190,17 +193,23 @@ Todas as suas vozes num só lugar: busque por nome / descrição / tags, filtre 
 
 ![Gerenciar Modelos](docs/screenshots/en/model.webp)
 
-Três seções: **Modelos de IA**, **LLM de legendas** e **Hardware** (escolha de GPU / CPU, liberar VRAM quando ocioso). Em Modelos de IA, uma linha por modelo com tamanho e status: o modelo de voz de IA e os tamanhos de reconhecimento (Tiny, Base, Small, Turbo, Large v3). Baixe só o que precisar e mude a **pasta dos modelos** (por exemplo para o disco D, poupando o C - copie a pasta antiga de modelos ou deixe o app baixar de novo). Aqui também ficam o provedor **LLM** da tradução e o temporizador **Liberar VRAM automaticamente**.
+Três seções: **Modelos de IA**, **LLM de legendas** e **Hardware** (escolha de GPU / CPU, liberar VRAM quando ocioso). Em Modelos de IA, uma linha por modelo com tamanho e status: o modelo de voz de IA e os tamanhos de reconhecimento (Tiny, Base, Small, Turbo, Large v3). Baixe só o que precisar e mude a **pasta dos modelos** (por exemplo para o disco D, poupando o C - copie a pasta antiga de modelos ou deixe o app baixar de novo). Aqui também ficam o provedor **LLM** da tradução e o temporizador **Liberar memória da GPU após**.
 
-### 🗒 Fila de renderização *(Plano Studio)*
+### 🗒 Fila de renderização *(plano pago)*
 
 Em vez de gerar um roteiro e exportar à mão, clique em **Adicionar à fila** para salvar o roteiro + voz + configurações atuais como uma tarefa com **nome e pasta de saída próprios**. Clique em **Executar fila** e o app processa uma por uma, salvando os arquivos. Cada tarefa mostra `X/N frases` para você ver qual ficou faltando linhas por erro; **Recarregar** traz a tarefa de volta à aba para corrigir (linhas com falha marcadas com ❌). A fila sobrevive a fechar e reabrir o app.
 
-### 🔗 Webhook API *(Plano Studio)*
+### 🔗 MCP & REST API *(plano pago)*
 
-![Webhook API](docs/screenshots/en/webhook.webp)
+![MCP & REST API](docs/screenshots/en/webhook.webp)
 
-Um servidor REST local para que n8n, Make, Zapier, Python/cURL ou agentes de IA gerem voz automaticamente. Padrão `127.0.0.1:8766` (só este computador), com chave de API, campo **URL** completo com botão de copiar, opção de iniciar junto com o app e log de requisições ao vivo. Troque o IP para `0.0.0.0` / IP da rede local para outros dispositivos chamarem - a chave de API então trafega por HTTP sem criptografia. Esquema completo: [`docs/WEBHOOK_INTEGRATION.en.md`](docs/WEBHOOK_INTEGRATION.en.md).
+Conecte agentes de IA (Claude Code, Codex, Cursor, Claude Desktop...) por **MCP** colando uma única frase, ou chame a REST API.
+
+- **MCP:** escolha o agente, clique em **Copiar** e cole a frase nele. O agente configura a conexão sozinho e depois pode listar suas vozes e gerar áudio para você. A frase contém sua chave de API, então cole-a apenas no seu próprio agente.
+- **REST API:** exemplos prontos para **cURL**, **Python** e **n8n / Make**, além de uma frase para um agente de IA escrever o código por você.
+- **Servidor:** roda por padrão em `127.0.0.1:8766` (só este computador), com chave de API, opção de início automático e registro de requisições. Se estiver desligado, clicar em **Copiar** no bloco MCP ou REST API o liga. Troque o IP para `0.0.0.0` / IP da rede local para outros dispositivos chamarem - a chave de API então trafega por HTTP sem criptografia.
+
+Referência completa: [`docs/WEBHOOK_INTEGRATION.en.md`](docs/WEBHOOK_INTEGRATION.en.md).
 
 ---
 
@@ -209,7 +218,7 @@ Um servidor REST local para que n8n, Make, Zapier, Python/cURL ou agentes de IA 
 <details>
 <summary><b>Masterização de áudio - 6 modos de processamento</b></summary>
 
-Na seção **Masterização de áudio** das três abas de voz (mude em uma e as outras acompanham):
+Na seção **Ajuste de áudio** das três abas de voz (mude em uma e as outras acompanham):
 
 - 📻 **Radiodifusão** *(padrão)* - padrão rádio/podcast, quente, comprimido.
 - 🎬 **Cinema** - reverberação ampla, compressão suave.
@@ -243,14 +252,14 @@ A intensidade varia conforme o idioma e a voz - teste antes numa frase curta.
 <details>
 <summary><b>Dicionário de pronúncia</b></summary>
 
-Texto com `%`, `$`, `°C`, `m²`, nomes de marcas…? Clique em **Ajustar pronúncia** antes de gerar: o app pergunta como ler cada símbolo/palavra, você digita a leitura uma vez (ex.: `%` → `por cento`) e ele lembra por idioma de saída.
+Texto com `%`, `$`, `°C`, `m²`, nomes de marcas…? Abra **Pronúncia** na barra de ferramentas a qualquer momento para ver o dicionário e adicionar palavras com **+ Adicionar palavra**. O app também pergunta antes de gerar quando encontra um símbolo ou palavra nova: você digita a leitura uma vez (ex.: `%` → `por cento`) e ele lembra por idioma de saída.
 
 </details>
 
 <details>
 <summary><b>Velocidade e legendas na exportação</b></summary>
 
-- **Velocidade de leitura** fica em *Configurações avançadas*; o controle **Velocidade** do player permite ouvir mais rápido/lento, e o arquivo exportado mantém essa velocidade sem distorcer o tom.
+- **Velocidade da leitura** fica na aba **Ajustes** à direita, em *Configurações avançadas*; no Diálogo em Grupo, cada voz tem sua própria velocidade. O arquivo exportado mantém essa velocidade sem distorcer o tom.
 - **Exportar legendas também** grava um `.srt` correspondente ao lado do áudio, com tempos tirados da duração real de cada frase após o ajuste de velocidade.
 - **Ajustar a fala ao tempo das legendas**: quando o roteiro veio de um `.srt`, cada linha é acelerada (máx. 1.8×) para caber no seu intervalo - nunca desacelerada.
 
@@ -259,7 +268,7 @@ Texto com `%`, `$`, `°C`, `m²`, nomes de marcas…? Clique em **Ajustar pronú
 <details>
 <summary><b>Liberação automática de memória</b></summary>
 
-Deixe o app ocioso por um tempo (5 minutos por padrão) e o modelo de IA é descarregado da VRAM/RAM para aliviar o computador; ele recarrega na próxima ação. Altere o tempo ou desative em **Gerenciar Modelos → Liberar VRAM automaticamente**.
+Deixe o app ocioso por um tempo (5 minutos por padrão) e o modelo de IA é descarregado da VRAM/RAM para aliviar o computador; ele recarrega na próxima ação. Altere o tempo ou desative em **Gerenciar Modelos → Hardware → Liberar memória da GPU após**.
 
 </details>
 
@@ -284,7 +293,7 @@ Deixe o app ocioso por um tempo (5 minutos por padrão) e o modelo de IA é desc
 
 | O quê | Windows | macOS |
 |---|---|---|
-| Áudio exportado (padrão) | `output\` dentro da pasta onde você extraiu o app | `~/Documents/G-Labs Voice Studio/output` |
+| Áudio exportado (padrão) | `Documents\G-Labs Voice Studio\output` | `~/Documents/G-Labs Voice Studio/output` |
 | Configurações, sessão de login | `%APPDATA%\G-Labs Voice Studio` | `~/Library/Application Support/G-Labs Voice Studio` |
 | Sua biblioteca de vozes | `%APPDATA%\G-Labs Voice Studio\voice_studio\voices` | `~/Library/Application Support/G-Labs Voice Studio/voice_studio/voices` |
 | Modelos de IA | `%APPDATA%\G-Labs Voice Studio\voice_studio\model` (ou a pasta que você escolher) | `~/Library/Application Support/G-Labs Voice Studio/voice_studio/model` (ou a pasta que você escolher) |
@@ -304,22 +313,22 @@ Para levar sua biblioteca de vozes a outro computador, use **backup/restauraçã
 
 **Aviso de que passou a rodar na CPU** - sua placa de vídeo não é compatível (ex.: série GTX 10). Tudo continua funcionando, só mais devagar; para velocidade você precisa de uma NVIDIA RTX série 20 ou mais nova, ou um Mac Apple Silicon.
 
-**Só 1 linha é gerada por vez** - você está na avaliação. Compre o Plano Studio para linhas ilimitadas.
+**Só 1 linha é gerada por vez** - você está na avaliação. Compre o plano pago para linhas ilimitadas.
 
 **Saiu da conta com aviso de login em outro dispositivo** - uma conta roda em um computador por vez; entre de novo no computador que quer usar.
 
 **A voz clonada diz palavras erradas / desvia** - o *Texto da amostra* deve corresponder exatamente às palavras da amostra; escolha uma amostra clara, com pouco ruído.
 
-**Caracteres especiais lidos errado (`100%`, `25°C`…)** - adicione a leitura em **Ajustar pronúncia**.
+**Caracteres especiais lidos errado (`100%`, `25°C`…)** - adicione a leitura em **Pronúncia**.
 
 **O disco C está enchendo com os modelos** - mude a pasta dos modelos em **Gerenciar Modelos** e depois copie a pasta antiga ou deixe o app baixar de novo.
 
-**Nenhum modelo para escolher na aba Tradução** - instale e faça login num provedor LLM (9Router, Claude CLI, Antigravity, Codex) seguindo o botão **Guia** e clique em **Atualizar lista**.
+**Nenhum modelo para escolher na aba Tradução** - em **Gerenciar Modelos → LLM de legendas**, instale e faça login numa ferramenta de linha de comando (Claude CLI, Antigravity CLI, Codex CLI), configure o 9Router ou informe uma chave de API, e clique em **Atualizar lista**.
 
-**Precisa de detalhes do erro** - clique em **Logs Detalhados** na barra lateral.
+**Precisa de detalhes do erro** - abra **Configurações → Suporte → Registros → Abrir**.
 
 ---
 
-📖 [Página do produto](https://duckspace.net/en/voice-studio/) · [Guia](https://duckmartians.info/voice/guide/en/) · [Changelog](CHANGELOG.md) · [Discord](https://discord.gg/munMZEBMw5)
+📖 [Página do produto](https://duckspace.net/en/voice-studio/) · [Changelog](CHANGELOG.md) · [Discord](https://discord.gg/munMZEBMw5)
 
 © 2026 Duck Martians AI Labs. Todos os direitos reservados.

@@ -1,5 +1,22 @@
 # Changelog
 
+## v2.0.8 - duckmartians
+
+### Tính năng mới
+
+- **Mô hình nhận dạng lời siêu nhẹ** - nay là lựa chọn mặc định ở Tách phụ đề, Đổi giọng và gợi ý lời của Sao chép giọng. Chạy bằng CPU, không chiếm bộ nhớ card đồ hoạ.
+- Mô hình này có sẵn trong bộ cài cho 18 ngôn ngữ, dùng được ngay cả khi không có mạng. Ngôn ngữ khác tải thêm khoảng 35 MB ở lần dùng đầu.
+
+### Cải thiện
+
+- Tải mô hình giọng đọc: mất mạng hay tắt ứng dụng giữa chừng thì lần sau tải tiếp phần còn lại, không phải tải lại từ đầu.
+- Tải thủ công: tải trực tiếp một tệp, không còn qua Google Drive.
+- Whisper vẫn còn trong danh sách, nên chọn khi lời nói xen nhiều từ tiếng nước ngoài. Ai đã chọn Whisper thì giữ nguyên lựa chọn.
+
+### Sửa lỗi
+
+- Mất mạng khi tải mô hình nhận dạng: thông báo hiện đúng ngôn ngữ giao diện.
+
 ## v2.0.7 - duckmartians
 
 ### Tính năng mới

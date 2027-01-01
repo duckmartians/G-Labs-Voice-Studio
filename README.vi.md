@@ -69,7 +69,7 @@ Tải bản mới nhất tại [duckspace.net](https://duckspace.net/voice-studi
 
 ### Các bước đầu tiên
 
-1. **Đăng nhập &amp; tải mô hình** - Đăng nhập Google để kiểm tra bản quyền, rồi tải mô hình giọng đọc một lần ở trang Quản lý mô hình; mô hình nhận dạng lời chỉ tải khi cần.
+1. **Đăng nhập &amp; tải mô hình** - Đăng nhập Google để kiểm tra bản quyền, rồi tải mô hình giọng đọc một lần ở trang Quản lý mô hình; mô hình nhận dạng lời đã có sẵn cho 18 ngôn ngữ.
 2. **Dán văn bản hoặc kịch bản** - Chọn thẻ Sao chép giọng, Đọc văn bản hoặc Hội thoại nhóm; dán văn bản hoặc nhập tệp .txt / .srt, rồi chọn giọng và ngôn ngữ.
 3. **Nghe thử &amp; xuất tệp** - Nghe từng dòng, chỉnh tốc độ, tải riêng từng câu hoặc xuất gộp thành một tệp kèm phụ đề .srt.
 
@@ -105,7 +105,7 @@ Nạp video, nhận dạng lời (hoặc lấy phụ đề từ thẻ Dịch) r�
 
 ### Tách phụ đề
 
-Nhận dạng lời từ MP3, WAV, M4A, FLAC, MP4, MOV…; dòng phụ đề được dựng theo mốc thời gian từng từ và ngắt ở chỗ nghỉ hơi. Chọn mô hình nhận dạng từ Tiny đến Large v3 tuỳ sức máy, xuất TXT hoặc SRT.
+Nhận dạng lời từ MP3, WAV, M4A, FLAC, MP4, MOV…; dòng phụ đề được dựng theo mốc thời gian từng từ và ngắt ở chỗ nghỉ hơi. Mặc định dùng mô hình siêu nhẹ, chạy bằng CPU và có sẵn cho 18 ngôn ngữ; cần thì chọn Whisper từ Tiny đến Large v3. Xuất TXT hoặc SRT.
 
 <img alt="G-Labs Voice Studio: Tách phụ đề" src="docs/screenshots/vi/asr.webp" width="760">
 
@@ -117,7 +117,7 @@ Dịch hoặc biên tập lại .srt, .vtt, .ass, .sbv, .txt bằng LLM bạn ch
 
 ### Quản lý mô hình
 
-Mỗi mô hình một dòng kèm dung lượng và trạng thái: mô hình giọng đọc AI và 5 cỡ mô hình nhận dạng (Tiny, Base, Small, Turbo, Large v3). Tải riêng từng mô hình, đổi được thư mục lưu.
+Mỗi mô hình một dòng kèm dung lượng và trạng thái: mô hình giọng đọc AI và 5 cỡ mô hình nhận dạng Whisper (Tiny, Base, Small, Turbo, Large v3). Mô hình nhận dạng siêu nhẹ có sẵn, không cần tải. Tải riêng từng mô hình, đổi được thư mục lưu.
 
 <img alt="G-Labs Voice Studio: Quản lý mô hình" src="docs/screenshots/vi/model.webp" width="760">
 

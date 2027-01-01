@@ -155,7 +155,7 @@ O monitor permite comparar **Original / Nova voz / Nova voz + fundo** (a música
 
 <img alt="G-Labs Voice Studio: Extrair Legendas" src="docs/screenshots/en/asr.webp" width="760">
 
-Escolha um arquivo de áudio/vídeo (MP3, WAV, M4A, FLAC, MP4, MOV…), o idioma falado e um modelo de reconhecimento (Tiny → Large v3, cada um mostrando a VRAM necessária) e clique em **Transcrever**. As linhas de legenda são montadas a partir do tempo de cada palavra e quebram em pausas reais / fim de frase / limite de caracteres; altere os campos **Máximo por fala**, **Fala mais longa** e **Quebrar na pausa** e a tabela se atualiza na hora, sem transcrever de novo. Edite direto na tabela e exporte `.srt`, `.vtt` ou `.txt`.
+Escolha um arquivo de áudio/vídeo (MP3, WAV, M4A, FLAC, MP4, MOV…), o idioma falado e um modelo de reconhecimento (o padrão é um modelo ultraleve, roda na CPU e já vem incluído para 18 idiomas; ou Whisper Tiny → Large v3, cada um mostrando a VRAM necessária) e clique em **Transcrever**. As linhas de legenda são montadas a partir do tempo de cada palavra e quebram em pausas reais / fim de frase / limite de caracteres; altere os campos **Máximo por fala**, **Fala mais longa** e **Quebrar na pausa** e a tabela se atualiza na hora, sem transcrever de novo. Edite direto na tabela e exporte `.srt`, `.vtt` ou `.txt`.
 
 ### 🌐 Tradução *(plano pago)*
 

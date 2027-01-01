@@ -155,7 +155,7 @@ Monitör, **Orijinal / Yeni ses / Yeni ses + fon** seçeneklerini karşılaştı
 
 <img alt="G-Labs Voice Studio: Altyazı Çıkar" src="docs/screenshots/en/asr.webp" width="760">
 
-Bir ses/video dosyası (MP3, WAV, M4A, FLAC, MP4, MOV…), konuşulan dili ve bir tanıma modeli seçin (Tiny → Large v3; her biri gereken VRAM'i gösterir) ve **Yazıya dök**'e tıklayın. Altyazı satırları kelime zaman damgalarından oluşturulur ve gerçek duraklamalarda / cümle sonlarında / karakter sınırında bölünür; **Satır başına en fazla**, **En uzun satır** ve **Duraklamada böl** kutularını değiştirdiğinizde tablo anında güncellenir, yeniden yazıya dökmek gerekmez. Doğrudan tabloda düzenleyin ve `.srt`, `.vtt` veya `.txt` olarak dışa aktarın.
+Bir ses/video dosyası (MP3, WAV, M4A, FLAC, MP4, MOV…), konuşulan dili ve bir tanıma modeli seçin (varsayılan model çok hafif, işlemcide çalışır, 18 dil için hazır gelir; ya da Whisper Tiny → Large v3; her biri gereken VRAM'i gösterir) ve **Yazıya dök**'e tıklayın. Altyazı satırları kelime zaman damgalarından oluşturulur ve gerçek duraklamalarda / cümle sonlarında / karakter sınırında bölünür; **Satır başına en fazla**, **En uzun satır** ve **Duraklamada böl** kutularını değiştirdiğinizde tablo anında güncellenir, yeniden yazıya dökmek gerekmez. Doğrudan tabloda düzenleyin ve `.srt`, `.vtt` veya `.txt` olarak dışa aktarın.
 
 ### 🌐 Çeviri *(ücretli plan)*
 

@@ -69,7 +69,7 @@ Get the latest version from [duckspace.net](https://duckspace.net/en/voice-studi
 
 ### First steps
 
-1. **Sign in &amp; download the model** - Sign in with Google to check your license, then download the voice model once on the Model Manager page; speech recognition models download only when you need them.
+1. **Sign in &amp; download the model** - Sign in with Google to check your license, then download the voice model once on the Model Manager page; speech recognition is built in for 18 languages.
 2. **Paste text or a script** - Pick the Voice Clone, Read Text or Group Dialogue tab; paste text or import a .txt / .srt file, then choose a voice and language.
 3. **Preview &amp; export** - Listen line by line, adjust the speed, download single lines or export one merged file with an .srt subtitle file.
 
@@ -105,7 +105,7 @@ Load a video, recognize the speech (or bring subtitles from Translate) and give 
 
 ### Extract Subtitles
 
-Transcribe MP3, WAV, M4A, FLAC, MP4, MOV…; subtitle lines are built from word timestamps and break at natural pauses. Pick a recognition model from Tiny to Large v3 to suit your machine, then export TXT or SRT.
+Transcribe MP3, WAV, M4A, FLAC, MP4, MOV…; subtitle lines are built from word timestamps and break at natural pauses. The default is an ultra-light model that runs on the CPU and is built in for 18 languages; Whisper, from Tiny to Large v3, is there when you need it. Export TXT or SRT.
 
 <img alt="G-Labs Voice Studio: Extract Subtitles" src="docs/screenshots/en/asr.webp" width="760">
 
@@ -117,7 +117,7 @@ Translate or proofread .srt, .vtt, .ass, .sbv, .txt with the LLM of your choice 
 
 ### Model Manager
 
-One row per model with its size and status: the AI voice model plus 5 recognition model sizes (Tiny, Base, Small, Turbo, Large v3). Download each one separately and choose where models are stored.
+One row per model with its size and status: the AI voice model plus 5 Whisper recognition model sizes (Tiny, Base, Small, Turbo, Large v3). The ultra-light recognition model is built in, nothing to download. Download each one separately and choose where models are stored.
 
 <img alt="G-Labs Voice Studio: Model Manager" src="docs/screenshots/en/model.webp" width="760">
 
